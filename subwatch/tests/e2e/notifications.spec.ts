@@ -459,7 +459,9 @@ test.describe('S-09 ③通知', () => {
     await notificationSwitch(page).click();
     await expect(notificationSwitch(page)).toHaveAttribute('aria-checked', 'true', { timeout: 2000 });
     await expect(page.getByText(CHANGE_FAILED)).toHaveCount(0);
-    await expect(page).toHaveURL(/\/login$/);
+    // S-02 へ移るまでに、わざと待たせる後始末（2.5秒）と logout()（最大3秒）と、next dev の S-02 の組み立てが入る。
+    // 全部のテストを続けて動かすと既定の15秒を超えることがあった（12/1。1件だけで動かすと約5秒）ので、ここだけ30秒待つ
+    await expect(page).toHaveURL(/\/login$/, { timeout: 30_000 });
     await expect(page.getByText(CHANGE_FAILED)).toHaveCount(0);
   });
 
