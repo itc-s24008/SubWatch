@@ -365,8 +365,9 @@ test.describe('S-09 ⑥⑦ と PWA のファイル', () => {
     expect(manifest.icons).toEqual([
       { src: '/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
       { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+      { src: '/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }, // Android の切り抜き用（12/1 に足した）
     ]);
-    for (const file of ['/sw.js', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png']) {
+    for (const file of ['/sw.js', '/icon-192.png', '/icon-512.png', '/icon-maskable-512.png', '/apple-touch-icon.png']) {
       expect((await request.get(file)).status(), file).toBe(200);
     }
     await page.goto('/login');
