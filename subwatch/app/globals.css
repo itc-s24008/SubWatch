@@ -6,6 +6,17 @@ html,
 body {
   background-color: #f3f5f9;
   color: #111827;
+  /* 横スクロールを出さない（画面の端で切る）。前は真ん中の列（幅480px）で切っていたが、それだと題の白い帯を
+     画面の端まで広げられないので、ここで切る。clip に対応していないブラウザは hidden */
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+/* 題の白い帯（PageTitle とホームの上）を、パソコンの幅でも画面の左右の端まで白くする（2026-12-01）。
+   中身は真ん中の列（幅480px）のまま、白い色だけを左右に伸ばす（スマホでは列＝画面なので見た目は変わらない） */
+.band-full-width {
+  box-shadow: 0 0 0 100vmax #fff;
+  clip-path: inset(0 -100vmax);
 }
 
 body {

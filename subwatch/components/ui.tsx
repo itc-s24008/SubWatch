@@ -96,7 +96,7 @@ export function Brand({ className }: { className?: string }) {
 // left?（題の左に置くもの。例：「戻る」）、right?（題の右に置くもの。例：通知のベル）
 export function PageTitle({ children, brand = false, left, right }: { children: ReactNode; brand?: boolean; left?: ReactNode; right?: ReactNode }) {
   return (
-    <header className="bg-white px-4 pb-4 pt-5">
+    <header className="band-full-width bg-white px-4 pb-4 pt-5">
       {brand && <Brand className="mb-1" />}
       <div className="flex min-h-11 items-center gap-2">
         {left}
