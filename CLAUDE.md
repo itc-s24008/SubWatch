@@ -45,7 +45,7 @@
 - アカウント削除の後片づけが3回とも失敗したら、ログに code `DELETE_CLEANUP_FAILED` だけを出す（uid は出さない。Firestore に記録しない。04-17）。残りは人が点検して消す（C-12。コードは作らない）。
 - 200件のテストデータ（No.61）は API を呼ばず Admin SDK の `scripts/seed-200.ts`（tsx で実行）で入れる（項目と値は `docs/開発ルールの詳細.md` の 3 と `バグ修正.md` の 05-05）。
 - 「前の画面へ戻る」は、`window.history.length > 1` なら `router.back()`。戻る先が無いときは、設計書の移動先へ `router.replace`。自動で S-02 へ移すとき（未ログイン・401・ログアウト・アカウント削除の後）も `router.replace`。（S-05 の編集の保存の後だけは別の判定。画面設計書 S-05 の⑱）
-- 作らないもの：メールとパスワードのログイン（C-19）、メール通知、LINE 連携、Google Calendar 連携、料金履歴（F-09・S-10）、画像のアップロード。
+- 作らないもの：メールとパスワードのログイン（C-19）、メール通知、LINE 連携、Google Calendar 連携、画像のアップロード。料金・プラン履歴（F-09・S-10）は 12/1 に作った（C-21。履歴はサブスクの項目 `priceHistory`。コレクションは増やさない）。
 - サービスのアイコンは `components/IconBadge.tsx` の `IconBadge` を使う。画面ごとに頭文字の表示を作らない（favicon は 05-07 が `IconBadge` の中に足す）。
 - ライブラリは機能設計書「0.実装構成」の版を使う（typescript は 5.9 系）。追加するときは Pull Request に書く。
 
