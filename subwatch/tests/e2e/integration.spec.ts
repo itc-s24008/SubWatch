@@ -7,7 +7,7 @@ import { addDays } from '../../lib/billing';
 import { todayJST } from '../../lib/clock';
 import { adminDb } from '../../lib/firebase-admin';
 import { seedSubscriptions } from '../emulator/helpers';
-import { callApi, fillSubscriptionForm, loginAsNewUser, signInWithGooglePopup, waitForHydration } from './helpers';
+import { callApi, fillSubscriptionForm, loginAsNewUser, mockFavicon, signInWithGooglePopup, waitForHydration } from './helpers';
 
 // S-05 で保存した後の S-06 の URL（自動の ID は英数字20文字なので、/subscriptions/new は合わない）
 const DETAIL_URL = /\/subscriptions\/[A-Za-z0-9]{20}$/;
@@ -62,6 +62,7 @@ test('統合① 本物の API で、S-01 の登録 → S-03 → S-05 の登録 �
   const email = newEmail();
   const today = todayJST();
   const firstBillingDate = addDays(today, 3); // 次の請求は3日後（S-03 の「7日以内」に入る）
+  await mockFavicon(page, 'failure'); // 05-07：loginAsNewUser を使わないので、本物の favicon.im へ通信しないように止める
 
   // ---- S-01 ユーザー登録（04-05。本物の POST /api/account/bootstrap）→ S-03 ホーム（04-09。本物の GET /api/dashboard） ----
   await page.goto('/register');

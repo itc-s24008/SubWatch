@@ -13,11 +13,12 @@
 import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Dialog } from '@/components/Dialog';
-import { IconBadge } from '@/components/IconBadge';
+import { IconBadge, useIconHint } from '@/components/IconBadge';
 import { Button, Card, FieldError, LinkButton, PageTitle, RadioGroup, Select, Switch, TextField, commonErrorMessage } from '@/components/ui';
 import { ApiClientError, api, isGateError } from '@/lib/api-client';
 import { todayJST } from '@/lib/clock';
 import { BILLING_CYCLE_LABELS, CATEGORY_LABELS } from '@/lib/format';
+import { iconCandidates, type IconService } from '@/lib/icon';
 import {
   BILLING_CYCLE_OPTIONS,
   CATEGORY_OPTIONS,
@@ -42,6 +43,7 @@ type AppRouter = ReturnType<typeof useRouter>;
 const SAVE_FAILED = '保存できませんでした。もう一度お試しください';
 const LIMIT_REACHED = '登録できるサブスクは200件までです';
 const NOT_FOUND = 'サブスクが見つかりません';
+const ICON_HINT = '公式サイトのURLを入れるとアイコンが表示されます'; // F-13 の手順6（05-07）
 
 // 欄の下にエラーを出せない項目（切替）。API がこの項目だけの 400 を返したときは「保存できませんでした…」
 const FIELDS_WITHOUT_ERROR_TEXT: readonly FormField[] = ['trialEnabled', 'subscriptionNotificationEnabled'];
@@ -138,6 +140,9 @@ export function SubscriptionForm(props: SubscriptionFormProps) {
   const saveDisabled = saving || (submitted && hasShownErrors);
   const endOfMonthChoosable = canChooseEndOfMonth(values.firstBillingDate);
   const preview = nextBillingPreview(values, todayJST());
+  // F-13（05-07）：辞書の候補（前方一致を先に最大5件）と、頭文字のときの案内
+  const candidates = useMemo(() => iconCandidates(values.serviceName), [values.serviceName]);
+  const showIconHint = useIconHint(values.serviceName, values.websiteUrl || null);
 
   function update<K extends FormField>(key: K, value: FormValues[K]) {
     setValues((previous) => {
@@ -155,6 +160,13 @@ export function SubscriptionForm(props: SubscriptionFormProps) {
       if (key === 'firstBillingDate') delete next.billingDayMode; // 請求日方式のエラーは、請求日か請求日方式を変えると消える
       return next;
     });
+  }
+
+  // 候補を選ぶと、サービス名・公式サイトURL・カテゴリーを辞書の値で置き換える（確認は出さない。後から変えられる）
+  function chooseCandidate(service: IconService) {
+    update('serviceName', service.name);
+    update('websiteUrl', `https://${service.domain}`);
+    update('category', service.category);
   }
 
   function touch(key: FormField) {
@@ -289,7 +301,7 @@ export function SubscriptionForm(props: SubscriptionFormProps) {
             if (!saveDisabled) void save(false);
           }}
         >
-          {/* ② サービス名（F-13 の候補と「公式サイトのURLを入れると…」は 05-07。アイコンは IconBadge〔頭文字〕） */}
+          {/* ② サービス名。アイコンは IconBadge。エラーの下に F-13 の案内、その下に辞書の候補（05-07） */}
           <div>
             <FieldLabel htmlFor="serviceName">
               サービス名
@@ -314,6 +326,22 @@ export function SubscriptionForm(props: SubscriptionFormProps) {
               />
             </div>
             <FieldError id="serviceName-error" message={shownErrors.serviceName} />
+            {showIconHint ? <p className="mt-1 text-sm text-gray-500">{ICON_HINT}</p> : null}
+            {candidates.length > 0 ? (
+              <ul aria-label="辞書の候補" className="mt-2 flex flex-col gap-1">
+                {candidates.map((service) => (
+                  <li key={service.name}>
+                    <button
+                      type="button"
+                      onClick={() => chooseCandidate(service)}
+                      className="flex min-h-11 w-full items-center rounded-xl bg-brand-light px-4 py-2 text-left text-sm font-bold text-brand"
+                    >
+                      候補：{service.name}　公式サイト・カテゴリーを自動入力
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </div>
 
           {/* ③ プラン名・④ 1回の請求額 */}
