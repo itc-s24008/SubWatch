@@ -294,4 +294,24 @@ test.describe('S-07 請求カレンダー', () => {
     await expect(main(page).getByRole('button', { name: '翌月' })).toBeEnabled();
     expect(calendar.calls()).toBe(1);
   });
+
+  test('幅320px（小さいスマホ）でも、日付のボタンは44px以上で、横スクロールしない。375pxでは表の左右をそろえたまま', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    const user = await loginAt(page);
+    await seedSubscriptions(user.uid, TEST_DATA_SUBSCRIPTIONS);
+    await openCalendar(page);
+    await expect(main(page).getByRole('button', { name: /請求予定\d+件$/ }).first()).toBeVisible();
+    const widths = await main(page).getByRole('button', { name: /^\d+月\d+日/ }).evaluateAll((buttons) => buttons.map((b) => b.getBoundingClientRect().width));
+    expect(widths.length).toBeGreaterThanOrEqual(28);
+    expect(Math.min(...widths)).toBeGreaterThanOrEqual(44);
+    await expectNoHorizontalScroll(page);
+    await expectTapTargets(page);
+
+    // 375px では広げない（表の左右は、ほかのカードと同じ px-4 の内側）
+    await page.setViewportSize({ width: 375, height: 812 });
+    const list = main(page).getByRole('list', { name: /のカレンダー$/ });
+    const box = await list.boundingBox();
+    expect(Math.round(box!.x)).toBe(16);
+    expect(Math.round(box!.width)).toBe(375 - 32);
+  });
 });
