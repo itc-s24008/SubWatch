@@ -5,9 +5,11 @@
 //   ② サービス名・アイコン・カテゴリー・プラン名・支払方法（入力があるときだけ）・次回請求予定（次回請求日は API の値をそのまま出す）
 //   ③ 月額換算・④ 年額換算（参考）（1件分。計算できないときは「―」）
 //   「登録情報」⑤ 無料トライアル・⑥ 公式サイト・⑦ 解約ページ（http(s) のときだけリンク。新しいタブ）・⑧ メモ（未入力・空白だけなら出さない）
+//   ③④の下に「料金・プラン履歴を見る ›」（S-10 へ。F-09・決まりの一覧 C-21）
 //   ⑨ 編集する（S-05 の編集へ）・⑩ 削除する（確認ダイアログ → DELETE → 「削除しました」を置いて S-04 へ置き換える）・⑪ 注意書き
 //   読み込み中・読み込み失敗（［再試行］）・404 の「見つかりません」と［一覧へ戻る］。
 //   Push から開いたとき（?from=push）の 404 は、「見つかりません」を出さずに「読み込み中…」のまま S-08 へ履歴を置き換えて移る
+import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Dialog } from '@/components/Dialog';
@@ -18,6 +20,7 @@ import { ApiClientError, api, isGateError } from '@/lib/api-client';
 import { todayJST } from '@/lib/clock';
 import { setFlash } from '@/lib/flash';
 import { CATEGORY_LABELS, formatMonthDay, formatYen } from '@/lib/format';
+import { HISTORY_MESSAGES } from '@/lib/price-history';
 import {
   DETAIL_MESSAGES,
   annualEquivalentOf,
@@ -112,6 +115,15 @@ function SubscriptionDetail({ subscription }: { subscription: SubscriptionDto })
           <p className="mt-2 break-all text-2xl font-bold">{annual === null ? '―' : formatYen(annual)}</p>
         </Card>
       </div>
+
+      {/* F-09：S-10 料金・プラン履歴へ（決まりの一覧 C-21） */}
+      <Link
+        href={`/subscriptions/${encodeURIComponent(subscription.subscriptionId)}/history?from=detail`}
+        className="flex min-h-11 items-center justify-between rounded-2xl border border-gray-200 bg-white px-4 py-3 font-bold text-brand hover:bg-gray-50"
+      >
+        {HISTORY_MESSAGES.openFromDetail}
+        <span aria-hidden="true">›</span>
+      </Link>
 
       {/* 登録情報：⑤ 無料トライアル・⑥ 公式サイト・⑦ 解約ページ・⑧ メモ */}
       <h2 className="mt-2 text-lg font-bold">登録情報</h2>

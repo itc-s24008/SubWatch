@@ -7,7 +7,7 @@ import { requireAuth } from '@/lib/auth';
 import { todayJST } from '@/lib/clock';
 import { HttpError } from '@/lib/errors';
 import { noContent, ok, readJsonBody, rejectUnknownKeys, withApi } from '@/lib/http';
-import { deleteSubscription, findSubscription, toSubscriptionDto, updateSubscription } from '@/lib/subscriptions';
+import { deleteSubscription, findSubscription, toPriceHistory, toSubscriptionDto, updateSubscription } from '@/lib/subscriptions';
 import type { SubscriptionResponse } from '@/lib/types';
 import { UPDATE_KEYS, validateSubscriptionFields } from '@/lib/validation';
 
@@ -17,7 +17,7 @@ export const GET = withApi<{ id: string }>(async (req, { params }) => {
   await requireInitialized(user.uid);
   const { id } = await params;
   const doc = await findSubscription(user.uid, id);
-  const data: SubscriptionResponse = { subscription: toSubscriptionDto(doc) };
+  const data: SubscriptionResponse = { subscription: { ...toSubscriptionDto(doc), priceHistory: toPriceHistory(doc) } }; // F-09（C-21）
   return ok(data);
 });
 
@@ -34,7 +34,7 @@ export const PATCH = withApi<{ id: string }>(async (req, { params }) => {
   if (errors.length > 0) throw new HttpError(400, errors[0].code, errors[0].message, { field: errors[0].field, details: errors });
   const today = todayJST();
   const doc = await updateSubscription(user.uid, id, values, { today }); // 7（項目の間の検証は transaction の中の最新の値で）と書き込み
-  const data: SubscriptionResponse = { subscription: toSubscriptionDto(doc, today) };
+  const data: SubscriptionResponse = { subscription: { ...toSubscriptionDto(doc, today), priceHistory: toPriceHistory(doc) } }; // F-09（C-21）
   return ok(data);
 });
 

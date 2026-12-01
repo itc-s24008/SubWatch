@@ -4,12 +4,13 @@
 //   toSubscriptionDto(doc, today?)：API の形にする（uid を除き、日時は ISO 文字列）。nextBillingDate は請求日と周期から計算し直す
 //     （保存された請求日・周期・請求日方式が壊れていて計算できないときは、500 にせず保存値を返す。API共通仕様 B14）
 //   createSubscription・updateSubscription・deleteSubscription：POST・PATCH・DELETE の書き込み（transaction）
+//   toPriceHistory(doc)：F-09 料金・プラン履歴の API の形（決まりの一覧 C-21。GET・PATCH /api/subscriptions/:id だけが付ける）
 import { Timestamp, type DocumentReference, type Firestore, type Transaction } from 'firebase-admin/firestore';
 import { nextBillingDate } from '@/lib/billing';
 import { todayJST } from '@/lib/clock';
 import { HttpError } from '@/lib/errors';
 import { adminDb } from '@/lib/firebase-admin';
-import type { SubscriptionDoc, SubscriptionDto } from '@/lib/types';
+import type { PriceHistoryEntryDoc, PriceHistoryItem, SubscriptionDoc, SubscriptionDto } from '@/lib/types';
 import {
   checkSubscriptionField,
   duplicateKey,
@@ -61,6 +62,43 @@ export async function listSubscriptions(uid: string, db: Firestore = adminDb()):
 
 function iso(value: unknown): string {
   return value instanceof Timestamp ? value.toDate().toISOString() : '';
+}
+
+// ---- F-09 料金・プラン履歴（決まりの一覧 C-21） ----
+// 料金・プラン名・請求周期の「変わった後の値」を、サブスクの項目 priceHistory に古い順で入れる（コレクションは増やさない）。
+// 1件のサブスクにつき最新の PRICE_HISTORY_LIMIT 件まで（古いものから消す。文書の大きさを抑えるため）
+export const PRICE_HISTORY_LIMIT = 50;
+
+type PricedFields = Pick<SubscriptionDoc, 'price' | 'planName' | 'billingCycle'>;
+
+function historyEntry(kind: PriceHistoryEntryDoc['kind'], values: PricedFields, recordedAt: Timestamp): PriceHistoryEntryDoc {
+  return { kind, price: values.price, planName: values.planName ?? null, billingCycle: values.billingCycle, recordedAt };
+}
+
+function pricedFieldsChanged(before: PricedFields, after: PricedFields): boolean {
+  return before.price !== after.price || (before.planName ?? null) !== (after.planName ?? null) || before.billingCycle !== after.billingCycle;
+}
+
+function savedHistory(doc: SubscriptionDoc): PriceHistoryEntryDoc[] | null {
+  return Array.isArray(doc.priceHistory) && doc.priceHistory.length > 0 ? doc.priceHistory : null;
+}
+
+// 履歴が無いサブスク（この機能より前に登録したもの）の、今の値を表す1件：
+// 登録した後に一度も変えていなければ「登録」（登録日時）、変えたことがあれば「記録の開始」（最後に変えた日時。それより前は分からない）
+function startingEntry(doc: SubscriptionDoc): PriceHistoryEntryDoc {
+  const neverUpdated = millis(doc.createdAt) === millis(doc.updatedAt);
+  return historyEntry(neverUpdated ? 'created' : 'baseline', doc, neverUpdated ? doc.createdAt : doc.updatedAt);
+}
+
+export function toPriceHistory(doc: SubscriptionDoc): PriceHistoryItem[] {
+  const entries = savedHistory(doc) ?? [startingEntry(doc)];
+  return entries.map((entry) => ({
+    kind: entry.kind,
+    price: entry.price,
+    planName: entry.planName ?? null,
+    billingCycle: entry.billingCycle,
+    recordedAt: iso(entry.recordedAt),
+  }));
 }
 
 export function toSubscriptionDto(doc: SubscriptionDoc, today: string = todayJST()): SubscriptionDto {
@@ -149,6 +187,7 @@ export async function createSubscription(
       createdAt: now,
       updatedAt: now,
     };
+    doc.priceHistory = [historyEntry('created', doc, now)]; // F-09：登録の1件（C-21）
     tx.set(ref, doc);
     tx.update(userRef, { subscriptionCount: existing.length + 1 }); // ずれていても直る。updatedAt は変えない
     return doc;
@@ -189,12 +228,19 @@ export async function updateSubscription(
     });
     if (crossErrors.length > 0) throw validationError(crossErrors);
 
+    const now = Timestamp.now();
     const update: Record<string, unknown> = {
       ...changes,
       trialEndDate: trialEnabled ? (merged.trialEndDate ?? null) : null, // trialEnabled=false なら、送られていても null（API共通仕様 B15）
       nextBillingDate: nextBillingDate(merged.firstBillingDate, merged.billingCycle, merged.billingDayMode, today),
-      updatedAt: Timestamp.now(), // 値が同じ項目だけを送ったときも書き込み、updatedAt を変える（API共通仕様 B20）
+      updatedAt: now, // 値が同じ項目だけを送ったときも書き込み、updatedAt を変える（API共通仕様 B20）
     };
+    // F-09：料金・プラン名・請求周期のどれかが変わったときだけ、変わった後の値を1件足す（C-21）。
+    // 履歴が無いサブスクは、先に「変える前の値」（startingEntry）を入れてから足す。同じ transaction の中なので、同時の編集でも欠けない
+    if (pricedFieldsChanged(current, merged)) {
+      const history = [...(savedHistory(current) ?? [startingEntry(current)]), historyEntry('changed', merged, now)];
+      update.priceHistory = history.slice(-PRICE_HISTORY_LIMIT);
+    }
     tx.update(ref, update);
     return { ...merged, ...(update as Partial<SubscriptionDoc>) };
   });

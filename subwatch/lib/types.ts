@@ -28,6 +28,31 @@ export interface SubscriptionDto {
   subscriptionNotificationEnabled: boolean;
   createdAt: IsoString;
   updatedAt: IsoString;
+  priceHistory?: PriceHistoryItem[]; // F-09（決まりの一覧 C-21）。GET・PATCH /api/subscriptions/:id の応答だけに付ける（一覧には付けない）
+}
+
+// ---- F-09 料金・プラン履歴（S-10。決まりの一覧 C-21） ----
+// 料金・プラン名・請求周期が「変わった後の値」を、古い順に記録する（前の値は1つ前の記録を見る）
+//   created：登録したとき。changed：編集でこの3つのどれかが変わったとき
+//   baseline：この機能を入れる前に登録したサブスクを、初めて変えたときに入れる「変える前の値」（それより前の変更は分からない）
+export type PriceHistoryKind = 'created' | 'changed' | 'baseline';
+
+// subscriptions の項目 priceHistory の1件（保存の形）
+export interface PriceHistoryEntryDoc {
+  kind: PriceHistoryKind;
+  price: number;
+  planName: string | null;
+  billingCycle: BillingCycle;
+  recordedAt: Timestamp;
+}
+
+// API の形（日時は ISO 文字列）
+export interface PriceHistoryItem {
+  kind: PriceHistoryKind;
+  price: number;
+  planName: string | null;
+  billingCycle: BillingCycle;
+  recordedAt: IsoString;
 }
 
 // POST /api/subscriptions の本文（必須: serviceName, price, billingCycle, firstBillingDate, billingDayMode, category）
@@ -226,6 +251,7 @@ export interface SubscriptionDoc {
   subscriptionNotificationEnabled: boolean;
   createdAt: Timestamp;
   updatedAt: Timestamp;
+  priceHistory?: PriceHistoryEntryDoc[]; // F-09（C-21）。古い順・最大 PRICE_HISTORY_LIMIT 件。この機能より前に登録したものには無い
 }
 
 // users/{uid}/notificationEvents/{notificationId}（DB設計書 テーブルNo.3）
