@@ -65,6 +65,16 @@ test.describe('S-03 ホーム', () => {
     await expect(page.getByRole('link', { name: '通知センター', exact: true })).toBeVisible(); // 未読0件はバッジなし
   });
 
+  test('左上の「SubWatch」は大きい文字（24px。Brand に text-2xl を渡している）', async ({ page }) => {
+    await loginAsNewUser(page);
+    await page.goto('/');
+    await expect(page.getByRole('heading', { level: 1, name: 'ホーム' })).toBeVisible();
+    const sizes = await page.evaluate(() =>
+      [...document.querySelectorAll('p')].filter((p) => p.textContent === 'SubWatch').map((p) => getComputedStyle(p).fontSize),
+    );
+    expect(sizes).toEqual(['24px']);
+  });
+
   test('テストデータの集計を表示する（次の請求カード・今後の支払い予定・未読のバッジ）', async ({ page }) => {
     await loginAsNewUser(page);
     await mockApi(page, 'GET', '/api/dashboard', { data: dashboard() });
