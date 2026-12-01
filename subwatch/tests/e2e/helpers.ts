@@ -22,6 +22,7 @@ export async function createUser({ initialized = false }: { initialized?: boolea
 // 呼んだ後、ページは /terms にいる。続けて page.goto で目的の画面を開く
 export async function loginAsNewUser(page: Page, { initialized = true }: { initialized?: boolean } = {}): Promise<TestUser> {
   const user = await createUser({ initialized });
+  await mockFavicon(page, 'failure'); // 05-07：本物の favicon.im へ通信しない（アイコンを出すテストは、この後に mockFavicon(page, 'success')）
   await page.goto('/terms');
   await page.waitForFunction(() => window.__SUBWATCH_E2E__ !== undefined);
   await page.evaluate((email) => window.__SUBWATCH_E2E__!.signIn(email), user.email);
@@ -281,3 +282,31 @@ export async function fillSubscriptionForm(page: Page, input: SubscriptionFormIn
 }
 
 // ===== 05-07：mockFavicon ここに足す =====
+
+// await mockFavicon(page, 'success' | 'failure') → { calls(), domains() }
+//   https://a.favicon.im/** の画像の要求を止め、テストの中で応答を作る（本物の favicon.im へ通信しない）
+//   'success'：1px の PNG を返す（画像が出る）。'failure'：404 を返す（throw-error-on-404=true の本物と同じ。onerror で頭文字）
+//   後から呼んだほうが使われる（loginAsNewUser の中で 'failure' にしてあるので、アイコンを出す場面はその後に 'success'）
+//   calls()：この呼び出しで応答した回数。domains()：そのドメイン（URL のパスの部分）の配列
+export interface FaviconHandle {
+  calls(): number;
+  domains(): string[];
+}
+
+const TRANSPARENT_PNG = Buffer.from(
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==',
+  'base64',
+);
+
+export async function mockFavicon(page: Page, mode: 'success' | 'failure'): Promise<FaviconHandle> {
+  const domains: string[] = [];
+  await page.route('https://a.favicon.im/**', async (route: Route) => {
+    domains.push(decodeURIComponent(new URL(route.request().url()).pathname.replace(/^\//, '')));
+    if (mode === 'success') {
+      await route.fulfill({ status: 200, contentType: 'image/png', body: TRANSPARENT_PNG });
+    } else {
+      await route.fulfill({ status: 404, contentType: 'text/plain', body: 'Not Found' });
+    }
+  });
+  return { calls: () => domains.length, domains: () => [...domains] };
+}
