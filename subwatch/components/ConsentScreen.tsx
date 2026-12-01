@@ -94,7 +94,7 @@ export function ConsentScreen({ onDone }: ConsentScreenProps) {
   return (
     <div>
       <PageTitle brand>{CONSENT_MESSAGES.title}</PageTitle>
-      <main className="px-4 pb-8">
+      <main className="px-4 pb-8 pt-4">
         <Card className="flex flex-col gap-4 p-6">
           <p className="font-bold">{CONSENT_MESSAGES.description}</p>
           <div className="flex flex-col gap-3">
