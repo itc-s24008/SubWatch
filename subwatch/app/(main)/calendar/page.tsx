@@ -69,8 +69,10 @@ function CalendarGrid({
   onSelect: (date: DateString) => void;
 }) {
   const weeks = calendarWeeks(month);
+  // 幅が360px未満（320pxなど）では、左右の余白（main の px-4）を12pxずつ使って広げる。
+  // そのままだと1列が41px（320 − 32 ÷ 7）になり、日付のボタンが44pxより狭くなるため（CLAUDE.md の「ボタンは44px以上」）
   return (
-    <div>
+    <div className="max-[359px]:-mx-3">
       <div className="grid grid-cols-7 text-center text-sm font-bold text-gray-500" aria-hidden="true">
         {WEEKDAY_HEADERS.map((label) => (
           <span key={label} className="py-2">
@@ -100,7 +102,7 @@ function CalendarGrid({
                 aria-pressed={isSelected}
                 onClick={() => onSelect(cell.date)}
                 className={[
-                  'flex h-12 w-11 flex-col items-center justify-center rounded-xl',
+                  'flex h-12 w-11 shrink-0 flex-col items-center justify-center rounded-xl',
                   isSelected ? 'bg-brand font-bold text-white' : count > 0 ? 'bg-brand-light font-bold text-gray-900' : 'text-gray-900 hover:bg-gray-100',
                 ].join(' ')}
               >
