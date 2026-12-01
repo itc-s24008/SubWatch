@@ -83,9 +83,12 @@ export function LinkButton({ danger = false, className, type = 'button', childre
 }
 
 // ---- Brand ----
-// 題の上や枠の中の「SubWatch」の文字
+// 題の上や枠の中の「SubWatch」の文字。props：className?（文字の大きさ〔text-2xl など〕を渡すと、その大きさ。渡さなければ text-sm）
+// 既定の text-sm と渡した大きさを両方付けると、CSS の並び順で text-sm が勝ってしまうため、大きさを渡したときは text-sm を付けない
+const TEXT_SIZE_CLASS = /(^|\s)text-(xs|sm|base|lg|xl|[2-9]xl)(\s|$)/;
+
 export function Brand({ className }: { className?: string }) {
-  return <p className={cx('text-sm font-bold text-brand', className)}>SubWatch</p>;
+  return <p className={cx(TEXT_SIZE_CLASS.test(className ?? '') ? null : 'text-sm', 'font-bold text-brand', className)}>SubWatch</p>;
 }
 
 // ---- PageTitle ----

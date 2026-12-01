@@ -391,4 +391,13 @@ test.describe('見た目', () => {
     await expectNoHorizontalScroll(page);
     await expectTapTargets(page);
   });
+
+  test('S-01・S-02 の白い枠の中の「SubWatch」は大きい文字（30px。題の上の小さい「SubWatch」は14px。画面設計書の図 S-01・S-02）', async ({ page }) => {
+    const brandSizes = () =>
+      page.evaluate(() => [...document.querySelectorAll('p')].filter((p) => p.textContent === 'SubWatch').map((p) => getComputedStyle(p).fontSize));
+    await openLogin(page);
+    expect(await brandSizes()).toEqual(['14px', '30px']);
+    await openRegister(page);
+    expect(await brandSizes()).toEqual(['14px', '30px']);
+  });
 });
