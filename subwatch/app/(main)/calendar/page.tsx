@@ -231,7 +231,7 @@ export default function CalendarPage() {
   return (
     <>
       <PageTitle brand>請求カレンダー</PageTitle>
-      <main className="flex flex-col gap-3 px-4 pb-4">
+      <main className="flex flex-col gap-3 px-4 pb-4 pt-4">
         {month !== null && <MonthSwitcher month={month} onShift={onShift} />}
         {state.status === 'loading' && <Loading />}
         {state.status === 'error' && month !== null && <LoadError error={state.error} message={LOAD_FAILED} onRetry={() => void open(month, { reselect: false })} />}

@@ -135,7 +135,7 @@ export default function SubscriptionsPage() {
   return (
     <>
       <PageTitle brand>サブスク一覧</PageTitle>
-      <main className="flex flex-col gap-3 px-4 pb-4">
+      <main className="flex flex-col gap-3 px-4 pb-4 pt-3">
         {flash && (
           <p role="status" className="rounded-2xl border border-blue-200 bg-blue-50 p-4 font-bold text-brand">
             {flash}

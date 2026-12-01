@@ -46,7 +46,7 @@ export default function LoginPage() {
   return (
     <>
       <PageTitle brand>ログイン</PageTitle>
-      <main className="flex flex-col gap-4 px-4 pb-8">
+      <main className="flex flex-col gap-4 px-4 pb-8 pt-4">
         {flash && (
           <p role="status" className="rounded-2xl border border-blue-200 bg-blue-50 p-4 font-bold text-brand">
             {flash}

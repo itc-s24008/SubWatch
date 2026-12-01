@@ -206,7 +206,7 @@ export default function RegisterPage() {
   return (
     <>
       <PageTitle brand>ユーザー登録</PageTitle>
-      <main className="px-4 pb-8">{content}</main>
+      <main className="px-4 pb-8 pt-4">{content}</main>
     </>
   );
 }
