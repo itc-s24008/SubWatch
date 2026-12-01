@@ -151,13 +151,13 @@ export default function HomePage() {
 
   return (
     <>
-      <div className="flex items-center justify-between bg-white px-4 pt-4">
+      <div className="band-full-width flex items-center justify-between bg-white px-4 pt-4">
         <Brand className="text-2xl" />
         <BellLink unreadCount={state.status === 'ready' ? state.data.unreadCount : 0} />
       </div>
       <PageTitle>ホーム</PageTitle>
       {/* 題の下の説明は、題と同じ白い帯の中に置く（帯の外に出ると、背景の色の境目に文字がかかって、ずれて見える） */}
-      <p className="-mt-3 bg-white px-4 pb-4 text-sm text-gray-500">請求予定をまとめて確認</p>
+      <p className="band-full-width -mt-3 bg-white px-4 pb-4 text-sm text-gray-500">請求予定をまとめて確認</p>
       <main className="flex flex-col gap-3 px-4 pb-4 pt-4">
         {state.status === 'loading' && <Loading />}
         {state.status === 'error' && <LoadError error={state.error} message={LOAD_FAILED} onRetry={() => void load()} />}

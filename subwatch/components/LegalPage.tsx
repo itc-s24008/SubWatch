@@ -72,7 +72,7 @@ export function LegalPage({ document }: { document: LegalDocument }) {
 
   return (
     <>
-      <div className="bg-white px-4 pt-3">{backButton}</div>
+      <div className="band-full-width bg-white px-4 pt-3">{backButton}</div>
       <PageTitle>{document.pageTitle}</PageTitle>
       <main className="bg-gray-50 p-4">
         <Card className="p-6">

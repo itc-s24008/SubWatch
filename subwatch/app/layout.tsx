@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="ja">
       <body>
         <AuthProvider>
-          <div className="mx-auto min-h-screen w-full max-w-app overflow-x-hidden">{children}</div>
+          <div className="mx-auto min-h-screen w-full max-w-app">{children}</div>
         </AuthProvider>
       </body>
     </html>
