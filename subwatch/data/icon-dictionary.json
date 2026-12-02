@@ -1,7 +1,7 @@
 {
- "version": "2026-11-04",
- "count": 150,
- "note": "name/aliases は正規化（NFKC・小文字・空白除去）して比べる。アイコンの自動採用は完全一致だけ。S-05 の候補は前方一致・部分一致。domain は favicon.im の入力に使う。取得失敗時は頭文字アイコン。",
+ "version": "2026-12-02",
+ "count": 1225,
+ "note": "name/aliases は正規化（NFKC・小文字・空白除去）して比べる。アイコンの自動採用は完全一致だけ。S-05 の候補は前方一致・部分一致。domain は favicon.im の入力に使う。取得失敗時は頭文字アイコン。domain の出どころと確認の結果は icon-dictionary-sources.json（決まりの一覧 C-23）。",
  "services": [
   {
    "name": "Netflix",
@@ -1171,7 +1171,11 @@
    "name": "Amazon Prime",
    "aliases": [
     "アマゾンプライム",
-    "プライム会員"
+    "プライム会員",
+    "アマプラ",
+    "Amazon",
+    "アマゾン",
+    "Amazonプライム"
    ],
    "domain": "amazon.co.jp",
    "category": "other"
@@ -1249,6 +1253,8616 @@
     "ペアーズ"
    ],
    "domain": "pairs.lv",
+   "category": "other"
+  },
+  {
+   "name": "TELASA",
+   "aliases": [
+    "テラサ",
+    "ビデオパス"
+   ],
+   "domain": "telasa.jp",
+   "category": "video"
+  },
+  {
+   "name": "NHKオンデマンド",
+   "aliases": [],
+   "domain": "www.nhk-ondemand.jp",
+   "category": "video"
+  },
+  {
+   "name": "NHK受信料",
+   "aliases": [],
+   "domain": "www.nhk-cs.jp",
+   "category": "video"
+  },
+  {
+   "name": "テレ東BIZ",
+   "aliases": [
+    "テレ東ビズ",
+    "テレビ東京ビジネスオンデマンド"
+   ],
+   "domain": "txbiz.tv-tokyo.co.jp",
+   "category": "video"
+  },
+  {
+   "name": "スカパー!",
+   "aliases": [
+    "スカパー",
+    "SKY PerfecTV!"
+   ],
+   "domain": "www.skyperfectv.co.jp",
+   "category": "video"
+  },
+  {
+   "name": "ひかりTV",
+   "aliases": [
+    "Hikari TV"
+   ],
+   "domain": "www.hikaritv.net",
+   "category": "video"
+  },
+  {
+   "name": "J:COM",
+   "aliases": [
+    "ジェイコム",
+    "J:COM STREAM",
+    "J:COM TV"
+   ],
+   "domain": "www.jcom.co.jp",
+   "category": "video"
+  },
+  {
+   "name": "バンダイチャンネル",
+   "aliases": [
+    "BANDAI CHANNEL",
+    "バンダイch"
+   ],
+   "domain": "www.b-ch.com",
+   "category": "video"
+  },
+  {
+   "name": "ゲオ宅配レンタル",
+   "aliases": [
+    "GEO宅配レンタル"
+   ],
+   "domain": "rental.geo-online.co.jp",
+   "category": "video"
+  },
+  {
+   "name": "ビデオマーケット",
+   "aliases": [
+    "VideoMarket"
+   ],
+   "domain": "www.videomarket.jp",
+   "category": "video"
+  },
+  {
+   "name": "クランクイン!ビデオ",
+   "aliases": [
+    "クランクインビデオ"
+   ],
+   "domain": "video.crank-in.net",
+   "category": "video"
+  },
+  {
+   "name": "観劇三昧",
+   "aliases": [
+    "かんげきざんまい"
+   ],
+   "domain": "kan-geki.com",
+   "category": "video"
+  },
+  {
+   "name": "TSUBURAYA IMAGINATION",
+   "aliases": [
+    "円谷イマジネーション",
+    "ツブイマ"
+   ],
+   "domain": "imagination.m-78.jp",
+   "category": "video"
+  },
+  {
+   "name": "AT-X",
+   "aliases": [
+    "エーティーエックス"
+   ],
+   "domain": "www.at-x.com",
+   "category": "video"
+  },
+  {
+   "name": "囲碁将棋チャンネル",
+   "aliases": [
+    "囲碁将棋プラス"
+   ],
+   "domain": "www.igoshogi.net",
+   "category": "video"
+  },
+  {
+   "name": "DOWNTOWN+",
+   "aliases": [
+    "ダウンタウンプラス",
+    "ダウンタウン+"
+   ],
+   "domain": "downtownplus.com",
+   "category": "video"
+  },
+  {
+   "name": "Paramount+",
+   "aliases": [
+    "パラマウントプラス",
+    "Paramount Plus"
+   ],
+   "domain": "www.paramountplus.com",
+   "category": "video"
+  },
+  {
+   "name": "MUBI",
+   "aliases": [
+    "ムビ"
+   ],
+   "domain": "mubi.com",
+   "category": "video"
+  },
+  {
+   "name": "CuriosityStream",
+   "aliases": [
+    "キュリオシティストリーム"
+   ],
+   "domain": "curiositystream.com",
+   "category": "video"
+  },
+  {
+   "name": "Vimeo",
+   "aliases": [
+    "ヴィメオ",
+    "ビメオ"
+   ],
+   "domain": "vimeo.com",
+   "category": "video"
+  },
+  {
+   "name": "Plex Pass",
+   "aliases": [
+    "Plex",
+    "プレックス"
+   ],
+   "domain": "www.plex.tv",
+   "category": "video"
+  },
+  {
+   "name": "ReelShort",
+   "aliases": [
+    "リールショート"
+   ],
+   "domain": "www.reelshort.com",
+   "category": "video"
+  },
+  {
+   "name": "DramaBox",
+   "aliases": [
+    "ドラマボックス"
+   ],
+   "domain": "www.dramaboxdb.com",
+   "category": "video"
+  },
+  {
+   "name": "ShortMax",
+   "aliases": [
+    "ショートマックス"
+   ],
+   "domain": "www.shorttv.live",
+   "category": "video"
+  },
+  {
+   "name": "GoodShort",
+   "aliases": [
+    "グッドショート"
+   ],
+   "domain": "www.goodshort.com",
+   "category": "video"
+  },
+  {
+   "name": "J SPORTSオンデマンド",
+   "aliases": [
+    "J SPORTS",
+    "ジェイスポーツ",
+    "Jスポ"
+   ],
+   "domain": "jod.jsports.co.jp",
+   "category": "video"
+  },
+  {
+   "name": "SPOTV NOW",
+   "aliases": [
+    "スポティービーナウ",
+    "SPOTV"
+   ],
+   "domain": "www.spotvnow.jp",
+   "category": "video"
+  },
+  {
+   "name": "パ・リーグTV",
+   "aliases": [
+    "パーソル パ・リーグTV",
+    "パリーグTV"
+   ],
+   "domain": "pacificleague.com",
+   "category": "video"
+  },
+  {
+   "name": "GIANTS TV",
+   "aliases": [
+    "ジャイアンツTV"
+   ],
+   "domain": "tv.giants.jp",
+   "category": "video"
+  },
+  {
+   "name": "バスケットLIVE",
+   "aliases": [
+    "バスケットライブ",
+    "basketLIVE"
+   ],
+   "domain": "basketball.mb.softbank.jp",
+   "category": "video"
+  },
+  {
+   "name": "新日本プロレスワールド",
+   "aliases": [
+    "NJPW WORLD",
+    "新日ワールド"
+   ],
+   "domain": "njpwworld.com",
+   "category": "video"
+  },
+  {
+   "name": "WRESTLE UNIVERSE",
+   "aliases": [
+    "レッスルユニバース"
+   ],
+   "domain": "www.wrestle-universe.com",
+   "category": "video"
+  },
+  {
+   "name": "STARDOM WORLD",
+   "aliases": [
+    "スターダムワールド"
+   ],
+   "domain": "www.stardom-world.com",
+   "category": "video"
+  },
+  {
+   "name": "UFC FIGHT PASS",
+   "aliases": [
+    "UFCファイトパス"
+   ],
+   "domain": "ufcfightpass.com",
+   "category": "video"
+  },
+  {
+   "name": "F1 TV",
+   "aliases": [
+    "F1 TV Pro"
+   ],
+   "domain": "f1tv.formula1.com",
+   "category": "video"
+  },
+  {
+   "name": "ツイキャス",
+   "aliases": [
+    "TwitCasting",
+    "ツイキャスメンバーシップ"
+   ],
+   "domain": "twitcasting.tv",
+   "category": "video"
+  },
+  {
+   "name": "ニコニコチャンネル",
+   "aliases": [
+    "ニコニコch"
+   ],
+   "domain": "ch.nicovideo.jp",
+   "category": "video"
+  },
+  {
+   "name": "KKBOX",
+   "aliases": [
+    "ケーケーボックス"
+   ],
+   "domain": "www.kkbox.com",
+   "category": "music"
+  },
+  {
+   "name": "USEN",
+   "aliases": [
+    "ユーセン",
+    "USEN MUSIC"
+   ],
+   "domain": "usen.com",
+   "category": "music"
+  },
+  {
+   "name": "SMART USEN",
+   "aliases": [
+    "スマートUSEN",
+    "スマートユーセン"
+   ],
+   "domain": "smart.usen.com",
+   "category": "music"
+  },
+  {
+   "name": "アニメロミックス",
+   "aliases": [
+    "animelo mix"
+   ],
+   "domain": "animelo.jp",
+   "category": "music"
+  },
+  {
+   "name": "Audiomack",
+   "aliases": [
+    "オーディオマック"
+   ],
+   "domain": "audiomack.com",
+   "category": "music"
+  },
+  {
+   "name": "Beatport",
+   "aliases": [
+    "ビートポート",
+    "Beatport Streaming"
+   ],
+   "domain": "www.beatport.com",
+   "category": "music"
+  },
+  {
+   "name": "Beatsource",
+   "aliases": [
+    "ビートソース"
+   ],
+   "domain": "www.beatsource.com",
+   "category": "music"
+  },
+  {
+   "name": "Mixcloud",
+   "aliases": [
+    "ミックスクラウド"
+   ],
+   "domain": "www.mixcloud.com",
+   "category": "music"
+  },
+  {
+   "name": "Last.fm",
+   "aliases": [
+    "ラストエフエム",
+    "Last.fm Pro"
+   ],
+   "domain": "www.last.fm",
+   "category": "music"
+  },
+  {
+   "name": "Musixmatch",
+   "aliases": [
+    "ミュージックスマッチ"
+   ],
+   "domain": "www.musixmatch.com",
+   "category": "music"
+  },
+  {
+   "name": "Soundiiz",
+   "aliases": [
+    "サウンディーズ"
+   ],
+   "domain": "soundiiz.com",
+   "category": "music"
+  },
+  {
+   "name": "TuneMyMusic",
+   "aliases": [
+    "チューンマイミュージック"
+   ],
+   "domain": "www.tunemymusic.com",
+   "category": "music"
+  },
+  {
+   "name": "Roon",
+   "aliases": [],
+   "domain": "roon.app",
+   "category": "music"
+  },
+  {
+   "name": "Digital Concert Hall",
+   "aliases": [
+    "デジタル・コンサートホール",
+    "ベルリン・フィル・デジタル・コンサートホール"
+   ],
+   "domain": "www.digitalconcerthall.com",
+   "category": "music"
+  },
+  {
+   "name": "IDAGIO",
+   "aliases": [
+    "イダジオ"
+   ],
+   "domain": "www.idagio.com",
+   "category": "music"
+  },
+  {
+   "name": "medici.tv",
+   "aliases": [
+    "メディチTV"
+   ],
+   "domain": "www.medici.tv",
+   "category": "music"
+  },
+  {
+   "name": "Smule",
+   "aliases": [
+    "スムール"
+   ],
+   "domain": "www.smule.com",
+   "category": "music"
+  },
+  {
+   "name": "JOYSOUND",
+   "aliases": [
+    "ジョイサウンド",
+    "うたスキ"
+   ],
+   "domain": "www.joysound.com",
+   "category": "music"
+  },
+  {
+   "name": "Voicy",
+   "aliases": [
+    "ボイシー"
+   ],
+   "domain": "voicy.jp",
+   "category": "music"
+  },
+  {
+   "name": "stand.fm",
+   "aliases": [
+    "スタンドエフエム",
+    "スタエフ"
+   ],
+   "domain": "stand.fm",
+   "category": "music"
+  },
+  {
+   "name": "Radiotalk",
+   "aliases": [],
+   "domain": "radiotalk.jp",
+   "category": "music"
+  },
+  {
+   "name": "音泉",
+   "aliases": [
+    "音泉プレミアム"
+   ],
+   "domain": "www.onsen.ag",
+   "category": "music"
+  },
+  {
+   "name": "QloveR",
+   "aliases": [
+    "キュラバー"
+   ],
+   "domain": "qlover.jp",
+   "category": "music"
+  },
+  {
+   "name": "TuneIn Radio",
+   "aliases": [
+    "TuneIn",
+    "チューンイン"
+   ],
+   "domain": "tunein.com",
+   "category": "music"
+  },
+  {
+   "name": "Pocket Casts",
+   "aliases": [
+    "ポケットキャスト"
+   ],
+   "domain": "pocketcasts.com",
+   "category": "music"
+  },
+  {
+   "name": "Castbox",
+   "aliases": [
+    "キャストボックス"
+   ],
+   "domain": "castbox.fm",
+   "category": "music"
+  },
+  {
+   "name": "audiobook.jp",
+   "aliases": [
+    "オーディオブックジェイピー"
+   ],
+   "domain": "audiobook.jp",
+   "category": "music"
+  },
+  {
+   "name": "kikubon",
+   "aliases": [
+    "キクボン"
+   ],
+   "domain": "kikubon.jp",
+   "category": "music"
+  },
+  {
+   "name": "Endel",
+   "aliases": [
+    "エンデル"
+   ],
+   "domain": "endel.io",
+   "category": "music"
+  },
+  {
+   "name": "Brain.fm",
+   "aliases": [
+    "ブレインエフエム"
+   ],
+   "domain": "www.brain.fm",
+   "category": "music"
+  },
+  {
+   "name": "Noisli",
+   "aliases": [
+    "ノイズリ"
+   ],
+   "domain": "www.noisli.com",
+   "category": "music"
+  },
+  {
+   "name": "rekordbox",
+   "aliases": [
+    "レコードボックス"
+   ],
+   "domain": "rekordbox.com",
+   "category": "music"
+  },
+  {
+   "name": "Serato",
+   "aliases": [
+    "セラート",
+    "Serato DJ"
+   ],
+   "domain": "serato.com",
+   "category": "music"
+  },
+  {
+   "name": "VirtualDJ",
+   "aliases": [
+    "バーチャルDJ"
+   ],
+   "domain": "www.virtualdj.com",
+   "category": "music"
+  },
+  {
+   "name": "djay Pro",
+   "aliases": [
+    "djay",
+    "ディージェイ"
+   ],
+   "domain": "www.algoriddim.com",
+   "category": "music"
+  },
+  {
+   "name": "Loopcloud",
+   "aliases": [
+    "ループクラウド"
+   ],
+   "domain": "www.loopcloud.com",
+   "category": "music"
+  },
+  {
+   "name": "LANDR",
+   "aliases": [
+    "ランダー"
+   ],
+   "domain": "www.landr.com",
+   "category": "music"
+  },
+  {
+   "name": "BandLab",
+   "aliases": [
+    "バンドラボ"
+   ],
+   "domain": "www.bandlab.com",
+   "category": "music"
+  },
+  {
+   "name": "Soundtrap",
+   "aliases": [
+    "サウンドトラップ"
+   ],
+   "domain": "www.soundtrap.com",
+   "category": "music"
+  },
+  {
+   "name": "Roland Cloud",
+   "aliases": [
+    "ローランドクラウド"
+   ],
+   "domain": "www.roland.com",
+   "category": "music"
+  },
+  {
+   "name": "Pro Tools",
+   "aliases": [
+    "プロツールス",
+    "Avid Pro Tools"
+   ],
+   "domain": "www.avid.com",
+   "category": "music"
+  },
+  {
+   "name": "Sibelius",
+   "aliases": [
+    "シベリウス"
+   ],
+   "domain": "www.avid.com",
+   "category": "music"
+  },
+  {
+   "name": "Slate Digital",
+   "aliases": [
+    "スレートデジタル",
+    "Slate All Access"
+   ],
+   "domain": "slatedigital.com",
+   "category": "music"
+  },
+  {
+   "name": "Plugin Alliance",
+   "aliases": [
+    "プラグインアライアンス"
+   ],
+   "domain": "www.plugin-alliance.com",
+   "category": "music"
+  },
+  {
+   "name": "iZotope",
+   "aliases": [
+    "アイゾトープ"
+   ],
+   "domain": "www.izotope.com",
+   "category": "music"
+  },
+  {
+   "name": "UAD Spark",
+   "aliases": [
+    "Universal Audio"
+   ],
+   "domain": "www.uaudio.com",
+   "category": "music"
+  },
+  {
+   "name": "Antares Auto-Tune",
+   "aliases": [
+    "Auto-Tune Unlimited",
+    "オートチューン"
+   ],
+   "domain": "www.antarestech.com",
+   "category": "music"
+  },
+  {
+   "name": "Reason+",
+   "aliases": [
+    "リーズンプラス"
+   ],
+   "domain": "www.reasonstudios.com",
+   "category": "music"
+  },
+  {
+   "name": "FL Cloud",
+   "aliases": [
+    "FL Studio"
+   ],
+   "domain": "www.image-line.com",
+   "category": "music"
+  },
+  {
+   "name": "MuseScore",
+   "aliases": [
+    "ミューズスコア",
+    "MuseScore Pro"
+   ],
+   "domain": "musescore.com",
+   "category": "music"
+  },
+  {
+   "name": "Moises",
+   "aliases": [
+    "モイセス"
+   ],
+   "domain": "moises.ai",
+   "category": "music"
+  },
+  {
+   "name": "DistroKid",
+   "aliases": [
+    "ディストロキッド"
+   ],
+   "domain": "distrokid.com",
+   "category": "music"
+  },
+  {
+   "name": "TuneCore Japan",
+   "aliases": [
+    "チューンコア",
+    "TuneCore"
+   ],
+   "domain": "www.tunecore.co.jp",
+   "category": "music"
+  },
+  {
+   "name": "Epidemic Sound",
+   "aliases": [
+    "エピデミックサウンド"
+   ],
+   "domain": "www.epidemicsound.com",
+   "category": "music"
+  },
+  {
+   "name": "Artlist",
+   "aliases": [
+    "アートリスト"
+   ],
+   "domain": "artlist.io",
+   "category": "music"
+  },
+  {
+   "name": "Musicbed",
+   "aliases": [
+    "ミュージックベッド"
+   ],
+   "domain": "www.musicbed.com",
+   "category": "music"
+  },
+  {
+   "name": "Soundstripe",
+   "aliases": [
+    "サウンドストライプ"
+   ],
+   "domain": "www.soundstripe.com",
+   "category": "music"
+  },
+  {
+   "name": "Tracklib",
+   "aliases": [
+    "トラックリブ"
+   ],
+   "domain": "www.tracklib.com",
+   "category": "music"
+  },
+  {
+   "name": "SOUNDRAW",
+   "aliases": [
+    "サウンドロー"
+   ],
+   "domain": "soundraw.io",
+   "category": "ai"
+  },
+  {
+   "name": "Udio",
+   "aliases": [
+    "ユーディオ"
+   ],
+   "domain": "www.udio.com",
+   "category": "ai"
+  },
+  {
+   "name": "U-FRET",
+   "aliases": [
+    "ユーフレット"
+   ],
+   "domain": "www.ufret.jp",
+   "category": "music"
+  },
+  {
+   "name": "@ELISE",
+   "aliases": [
+    "アットエリーゼ"
+   ],
+   "domain": "www.at-elise.com",
+   "category": "music"
+  },
+  {
+   "name": "Ultimate Guitar",
+   "aliases": [
+    "アルティメットギター",
+    "Ultimate Guitar Pro"
+   ],
+   "domain": "www.ultimate-guitar.com",
+   "category": "music"
+  },
+  {
+   "name": "Songsterr",
+   "aliases": [
+    "ソングスター"
+   ],
+   "domain": "www.songsterr.com",
+   "category": "music"
+  },
+  {
+   "name": "Chordify",
+   "aliases": [
+    "コーディファイ"
+   ],
+   "domain": "chordify.net",
+   "category": "music"
+  },
+  {
+   "name": "Yousician",
+   "aliases": [
+    "ユージシャン"
+   ],
+   "domain": "yousician.com",
+   "category": "learning"
+  },
+  {
+   "name": "flowkey",
+   "aliases": [
+    "フローキー"
+   ],
+   "domain": "www.flowkey.com",
+   "category": "learning"
+  },
+  {
+   "name": "Melodics",
+   "aliases": [
+    "メロディクス"
+   ],
+   "domain": "melodics.com",
+   "category": "learning"
+  },
+  {
+   "name": "Fender Play",
+   "aliases": [
+    "フェンダープレイ"
+   ],
+   "domain": "www.fender.com",
+   "category": "learning"
+  },
+  {
+   "name": "Weverse",
+   "aliases": [
+    "ウィバース"
+   ],
+   "domain": "weverse.io",
+   "category": "music"
+  },
+  {
+   "name": "Fanicon",
+   "aliases": [
+    "ファニコン"
+   ],
+   "domain": "fanicon.net",
+   "category": "other"
+  },
+  {
+   "name": "Bitfan",
+   "aliases": [
+    "ビットファン"
+   ],
+   "domain": "bitfan.id",
+   "category": "other"
+  },
+  {
+   "name": "Patreon",
+   "aliases": [
+    "パトレオン"
+   ],
+   "domain": "www.patreon.com",
+   "category": "other"
+  },
+  {
+   "name": "StarMaker",
+   "aliases": [
+    "スターメーカー"
+   ],
+   "domain": "www.starmakerstudios.com",
+   "category": "music"
+  },
+  {
+   "name": "Skoove",
+   "aliases": [
+    "スクーブ"
+   ],
+   "domain": "www.skoove.com",
+   "category": "learning"
+  },
+  {
+   "name": "Streamlabs",
+   "aliases": [
+    "ストリームラボ",
+    "Streamlabs Ultra"
+   ],
+   "domain": "streamlabs.com",
+   "category": "work"
+  },
+  {
+   "name": "Restream",
+   "aliases": [
+    "リストリーム"
+   ],
+   "domain": "restream.io",
+   "category": "work"
+  },
+  {
+   "name": "QQEnglish",
+   "aliases": [
+    "キューキューイングリッシュ"
+   ],
+   "domain": "www.qqeng.com",
+   "category": "learning"
+  },
+  {
+   "name": "ベストティーチャー",
+   "aliases": [
+    "Best Teacher"
+   ],
+   "domain": "www.best-teacher-inc.com",
+   "category": "learning"
+  },
+  {
+   "name": "Bizmates",
+   "aliases": [
+    "ビズメイツ"
+   ],
+   "domain": "www.bizmates.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Kimini英会話",
+   "aliases": [
+    "キミニ英会話"
+   ],
+   "domain": "kimini.online",
+   "category": "learning"
+  },
+  {
+   "name": "hanaso",
+   "aliases": [
+    "ハナソ"
+   ],
+   "domain": "www.hanaso.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Cambly",
+   "aliases": [
+    "キャンブリー"
+   ],
+   "domain": "www.cambly.com",
+   "category": "learning"
+  },
+  {
+   "name": "EF English Live",
+   "aliases": [
+    "EFイングリッシュライブ"
+   ],
+   "domain": "englishlive.ef.com",
+   "category": "learning"
+  },
+  {
+   "name": "ECCオンラインレッスン",
+   "aliases": [],
+   "domain": "online.ecc.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "エイゴックス",
+   "aliases": [
+    "Eigox"
+   ],
+   "domain": "www.eigox.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Engoo",
+   "aliases": [
+    "エングー"
+   ],
+   "domain": "engoo.com",
+   "category": "learning"
+  },
+  {
+   "name": "Weblio英会話",
+   "aliases": [
+    "ウェブリオ英会話"
+   ],
+   "domain": "eikaiwa.weblio.jp",
+   "category": "learning"
+  },
+  {
+   "name": "ベルリッツ",
+   "aliases": [
+    "Berlitz"
+   ],
+   "domain": "www.berlitz.com",
+   "category": "learning"
+  },
+  {
+   "name": "Gaba",
+   "aliases": [],
+   "domain": "www.gaba.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "イーオン",
+   "aliases": [
+    "イーオン英会話"
+   ],
+   "domain": "www.aeonet.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "ECC外語学院",
+   "aliases": [],
+   "domain": "www.ecc.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Lingoda",
+   "aliases": [
+    "リンゴダ"
+   ],
+   "domain": "www.lingoda.com",
+   "category": "learning"
+  },
+  {
+   "name": "italki",
+   "aliases": [
+    "アイトーキー"
+   ],
+   "domain": "www.italki.com",
+   "category": "learning"
+  },
+  {
+   "name": "Preply",
+   "aliases": [
+    "プレプリー"
+   ],
+   "domain": "preply.com",
+   "category": "learning"
+  },
+  {
+   "name": "Busuu",
+   "aliases": [],
+   "domain": "www.busuu.com",
+   "category": "learning"
+  },
+  {
+   "name": "Memrise",
+   "aliases": [
+    "メムライズ"
+   ],
+   "domain": "www.memrise.com",
+   "category": "learning"
+  },
+  {
+   "name": "ELSA Speak",
+   "aliases": [
+    "エルサスピーク"
+   ],
+   "domain": "elsaspeak.com",
+   "category": "learning"
+  },
+  {
+   "name": "スタディサプリENGLISH",
+   "aliases": [
+    "スタサプENGLISH",
+    "スタディサプリイングリッシュ"
+   ],
+   "domain": "eigosapuri.jp",
+   "category": "learning"
+  },
+  {
+   "name": "abceed",
+   "aliases": [
+    "エービーシード"
+   ],
+   "domain": "www.abceed.com",
+   "category": "learning"
+  },
+  {
+   "name": "スピークバディ",
+   "aliases": [
+    "SpeakBuddy"
+   ],
+   "domain": "www.speakbuddy.me",
+   "category": "learning"
+  },
+  {
+   "name": "英辞郎 on the WEB Pro",
+   "aliases": [
+    "英辞郎Pro"
+   ],
+   "domain": "eowp.alc.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "LingoDeer",
+   "aliases": [
+    "リンゴディア"
+   ],
+   "domain": "www.lingodeer.com",
+   "category": "learning"
+  },
+  {
+   "name": "Mondly",
+   "aliases": [
+    "モンドリー"
+   ],
+   "domain": "www.mondly.com",
+   "category": "learning"
+  },
+  {
+   "name": "Pimsleur",
+   "aliases": [
+    "ピンズラー"
+   ],
+   "domain": "www.pimsleur.com",
+   "category": "learning"
+  },
+  {
+   "name": "HelloTalk",
+   "aliases": [
+    "ハロートーク"
+   ],
+   "domain": "www.hellotalk.com",
+   "category": "learning"
+  },
+  {
+   "name": "Lingvist",
+   "aliases": [
+    "リングビスト"
+   ],
+   "domain": "lingvist.com",
+   "category": "learning"
+  },
+  {
+   "name": "Glossika",
+   "aliases": [
+    "グロッシカ"
+   ],
+   "domain": "glossika.com",
+   "category": "learning"
+  },
+  {
+   "name": "LingQ",
+   "aliases": [],
+   "domain": "www.lingq.com",
+   "category": "learning"
+  },
+  {
+   "name": "Clozemaster",
+   "aliases": [
+    "クローズマスター"
+   ],
+   "domain": "www.clozemaster.com",
+   "category": "learning"
+  },
+  {
+   "name": "Promova",
+   "aliases": [
+    "プロモバ"
+   ],
+   "domain": "promova.com",
+   "category": "learning"
+  },
+  {
+   "name": "HelloChinese",
+   "aliases": [
+    "ハローチャイニーズ"
+   ],
+   "domain": "www.hellochinese.cc",
+   "category": "learning"
+  },
+  {
+   "name": "トライズ",
+   "aliases": [
+    "TORAIZ"
+   ],
+   "domain": "www.toraiz.jp",
+   "category": "learning"
+  },
+  {
+   "name": "プログリット",
+   "aliases": [
+    "PROGRIT"
+   ],
+   "domain": "www.progrit.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "ENGLISH COMPANY",
+   "aliases": [
+    "イングリッシュカンパニー"
+   ],
+   "domain": "englishcompany.jp",
+   "category": "learning"
+  },
+  {
+   "name": "GLOBAL CROWN",
+   "aliases": [
+    "グローバルクラウン"
+   ],
+   "domain": "www.global-crown.com",
+   "category": "learning"
+  },
+  {
+   "name": "Lingokids",
+   "aliases": [
+    "リンゴキッズ"
+   ],
+   "domain": "lingokids.com",
+   "category": "learning"
+  },
+  {
+   "name": "こどもちゃれんじ",
+   "aliases": [
+    "しまじろう",
+    "こどもチャレンジ"
+   ],
+   "domain": "shimajiro.benesse.ne.jp",
+   "category": "learning"
+  },
+  {
+   "name": "スマイルゼミ",
+   "aliases": [
+    "Smile Zemi"
+   ],
+   "domain": "smile-zemi.jp",
+   "category": "learning"
+  },
+  {
+   "name": "RISU算数",
+   "aliases": [
+    "RISU",
+    "リス算数"
+   ],
+   "domain": "www.risu-japan.com",
+   "category": "learning"
+  },
+  {
+   "name": "すらら",
+   "aliases": [
+    "Surala"
+   ],
+   "domain": "surala.jp",
+   "category": "learning"
+  },
+  {
+   "name": "月刊ポピー",
+   "aliases": [
+    "小学ポピー",
+    "中学ポピー"
+   ],
+   "domain": "www.popy.jp",
+   "category": "learning"
+  },
+  {
+   "name": "公文式",
+   "aliases": [
+    "KUMON",
+    "くもん"
+   ],
+   "domain": "www.kumon.ne.jp",
+   "category": "learning"
+  },
+  {
+   "name": "そろタッチ",
+   "aliases": [],
+   "domain": "sorotouch.jp",
+   "category": "learning"
+  },
+  {
+   "name": "東進ハイスクール",
+   "aliases": [
+    "東進",
+    "東進衛星予備校"
+   ],
+   "domain": "www.toshin.com",
+   "category": "learning"
+  },
+  {
+   "name": "河合塾",
+   "aliases": [
+    "カワイジュク"
+   ],
+   "domain": "www.kawai-juku.ac.jp",
+   "category": "learning"
+  },
+  {
+   "name": "駿台予備学校",
+   "aliases": [
+    "駿台"
+   ],
+   "domain": "www2.sundai.ac.jp",
+   "category": "learning"
+  },
+  {
+   "name": "代々木ゼミナール",
+   "aliases": [
+    "代ゼミ"
+   ],
+   "domain": "www.yozemi.ac.jp",
+   "category": "learning"
+  },
+  {
+   "name": "四谷大塚",
+   "aliases": [],
+   "domain": "www.yotsuyaotsuka.com",
+   "category": "learning"
+  },
+  {
+   "name": "SAPIX",
+   "aliases": [
+    "サピックス"
+   ],
+   "domain": "www.sapix.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "日能研",
+   "aliases": [
+    "ニチノウケン"
+   ],
+   "domain": "www.nichinoken.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "早稲田アカデミー",
+   "aliases": [
+    "早稲アカ"
+   ],
+   "domain": "www.waseda-ac.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "栄光ゼミナール",
+   "aliases": [
+    "栄光ゼミ"
+   ],
+   "domain": "www.eikoh.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "明光義塾",
+   "aliases": [
+    "メイコウギジュク"
+   ],
+   "domain": "www.meikogijuku.jp",
+   "category": "learning"
+  },
+  {
+   "name": "東京個別指導学院",
+   "aliases": [],
+   "domain": "www.kobetsu.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "家庭教師のトライ",
+   "aliases": [
+    "個別教室のトライ"
+   ],
+   "domain": "www.trygroup.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "スクールIE",
+   "aliases": [
+    "スクールアイイー"
+   ],
+   "domain": "www.schoolie-net.jp",
+   "category": "learning"
+  },
+  {
+   "name": "武田塾",
+   "aliases": [
+    "タケダジュク"
+   ],
+   "domain": "www.takeda.tv",
+   "category": "learning"
+  },
+  {
+   "name": "森塾",
+   "aliases": [
+    "個別指導の森塾"
+   ],
+   "domain": "www.morijuku.com",
+   "category": "learning"
+  },
+  {
+   "name": "市進学院",
+   "aliases": [
+    "市進"
+   ],
+   "domain": "www.ichishin.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "浜学園",
+   "aliases": [],
+   "domain": "www.hamagakuen.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "馬渕教室",
+   "aliases": [],
+   "domain": "www.mabuchi.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "臨海セミナー",
+   "aliases": [],
+   "domain": "www.rinkaiseminar.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "マナリンク",
+   "aliases": [
+    "Manalink"
+   ],
+   "domain": "manalink.jp",
+   "category": "learning"
+  },
+  {
+   "name": "N予備校",
+   "aliases": [
+    "エヌヨビ"
+   ],
+   "domain": "www.nnn.ed.nico",
+   "category": "learning"
+  },
+  {
+   "name": "atama+",
+   "aliases": [
+    "アタマプラス"
+   ],
+   "domain": "www.atama.plus",
+   "category": "learning"
+  },
+  {
+   "name": "ユーキャン",
+   "aliases": [
+    "U-CAN"
+   ],
+   "domain": "www.u-can.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "フォーサイト",
+   "aliases": [
+    "資格のフォーサイト"
+   ],
+   "domain": "www.foresight.jp",
+   "category": "learning"
+  },
+  {
+   "name": "スタディング",
+   "aliases": [],
+   "domain": "studying.jp",
+   "category": "learning"
+  },
+  {
+   "name": "アガルートアカデミー",
+   "aliases": [
+    "アガルート",
+    "AGAROOT"
+   ],
+   "domain": "www.agaroot.jp",
+   "category": "learning"
+  },
+  {
+   "name": "資格の学校TAC",
+   "aliases": [
+    "TAC",
+    "タック"
+   ],
+   "domain": "www.tac-school.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "LEC東京リーガルマインド",
+   "aliases": [
+    "LEC",
+    "レック"
+   ],
+   "domain": "www.lec-jp.com",
+   "category": "learning"
+  },
+  {
+   "name": "資格の大原",
+   "aliases": [],
+   "domain": "www.o-hara.jp",
+   "category": "learning"
+  },
+  {
+   "name": "伊藤塾",
+   "aliases": [],
+   "domain": "www.itojuku.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "クレアール",
+   "aliases": [
+    "Crear"
+   ],
+   "domain": "www.crear-ac.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "日建学院",
+   "aliases": [],
+   "domain": "www.ksknet.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "総合資格学院",
+   "aliases": [],
+   "domain": "www.shikaku.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "資格スクエア",
+   "aliases": [],
+   "domain": "shikaku.gakken.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "オンスク.JP",
+   "aliases": [
+    "オンスク"
+   ],
+   "domain": "onsuku.jp",
+   "category": "learning"
+  },
+  {
+   "name": "キャリカレ",
+   "aliases": [
+    "キャリアカレッジジャパン"
+   ],
+   "domain": "www.c-c-j.com",
+   "category": "learning"
+  },
+  {
+   "name": "がくぶん",
+   "aliases": [
+    "がくぶん総合教育センター"
+   ],
+   "domain": "www.gakubun.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "ヒューマンアカデミー",
+   "aliases": [
+    "Human Academy"
+   ],
+   "domain": "haa.athuman.com",
+   "category": "learning"
+  },
+  {
+   "name": "CPA会計学院",
+   "aliases": [],
+   "domain": "cpa-net.jp",
+   "category": "learning"
+  },
+  {
+   "name": "辰已法律研究所",
+   "aliases": [
+    "辰已"
+   ],
+   "domain": "www.tatsumi.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "ネットスクール",
+   "aliases": [],
+   "domain": "www.net-school.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Ping-t",
+   "aliases": [
+    "ピンティー"
+   ],
+   "domain": "ping-t.com",
+   "category": "learning"
+  },
+  {
+   "name": "NHK学園",
+   "aliases": [],
+   "domain": "www.n-gaku.jp",
+   "category": "learning"
+  },
+  {
+   "name": "NHK文化センター",
+   "aliases": [
+    "NHKカルチャー"
+   ],
+   "domain": "www.nhk-cul.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "グロービス学び放題",
+   "aliases": [
+    "GLOBIS学び放題"
+   ],
+   "domain": "globis.jp",
+   "category": "learning"
+  },
+  {
+   "name": "ビジネス・ブレークスルー",
+   "aliases": [
+    "BBT"
+   ],
+   "domain": "aoba-bbt.com",
+   "category": "learning"
+  },
+  {
+   "name": "デジタルハリウッド",
+   "aliases": [
+    "デジハリ"
+   ],
+   "domain": "www.dhw.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "インターネット・アカデミー",
+   "aliases": [
+    "Internet Academy"
+   ],
+   "domain": "www.internetacademy.jp",
+   "category": "learning"
+  },
+  {
+   "name": "TechAcademy",
+   "aliases": [
+    "テックアカデミー"
+   ],
+   "domain": "techacademy.jp",
+   "category": "learning"
+  },
+  {
+   "name": "侍エンジニア",
+   "aliases": [
+    "SAMURAI ENGINEER",
+    "侍エンジニア塾"
+   ],
+   "domain": "www.sejuku.net",
+   "category": "learning"
+  },
+  {
+   "name": "RUNTEQ",
+   "aliases": [
+    "ランテック"
+   ],
+   "domain": "runteq.jp",
+   "category": "learning"
+  },
+  {
+   "name": "デイトラ",
+   "aliases": [
+    "Daily Trial"
+   ],
+   "domain": "www.daily-trial.com",
+   "category": "learning"
+  },
+  {
+   "name": "ポテパンキャンプ",
+   "aliases": [],
+   "domain": "camp.potepan.com",
+   "category": "learning"
+  },
+  {
+   "name": "paiza",
+   "aliases": [
+    "パイザ"
+   ],
+   "domain": "paiza.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Aidemy",
+   "aliases": [
+    "アイデミー"
+   ],
+   "domain": "aidemy.net",
+   "category": "learning"
+  },
+  {
+   "name": "キカガク",
+   "aliases": [
+    "KIKAGAKU"
+   ],
+   "domain": "www.kikagaku.co.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Life is Tech!",
+   "aliases": [
+    "ライフイズテック"
+   ],
+   "domain": "life-is-tech.com",
+   "category": "learning"
+  },
+  {
+   "name": "QUREO",
+   "aliases": [
+    "キュレオ"
+   ],
+   "domain": "qureo.jp",
+   "category": "learning"
+  },
+  {
+   "name": "LITALICOワンダー",
+   "aliases": [
+    "リタリコワンダー"
+   ],
+   "domain": "wonder.litalico.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Tech Kids School",
+   "aliases": [
+    "テックキッズスクール"
+   ],
+   "domain": "techkidsschool.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Udacity",
+   "aliases": [
+    "ユダシティ"
+   ],
+   "domain": "www.udacity.com",
+   "category": "learning"
+  },
+  {
+   "name": "Codecademy",
+   "aliases": [
+    "コードアカデミー"
+   ],
+   "domain": "www.codecademy.com",
+   "category": "learning"
+  },
+  {
+   "name": "DataCamp",
+   "aliases": [
+    "データキャンプ"
+   ],
+   "domain": "www.datacamp.com",
+   "category": "learning"
+  },
+  {
+   "name": "Pluralsight",
+   "aliases": [
+    "プルーラルサイト"
+   ],
+   "domain": "www.pluralsight.com",
+   "category": "learning"
+  },
+  {
+   "name": "O'Reilly Learning",
+   "aliases": [
+    "オライリー",
+    "O'Reilly"
+   ],
+   "domain": "www.oreilly.com",
+   "category": "learning"
+  },
+  {
+   "name": "Laracasts",
+   "aliases": [
+    "ララキャスト"
+   ],
+   "domain": "laracasts.com",
+   "category": "learning"
+  },
+  {
+   "name": "LeetCode",
+   "aliases": [
+    "リートコード"
+   ],
+   "domain": "leetcode.com",
+   "category": "learning"
+  },
+  {
+   "name": "AlgoExpert",
+   "aliases": [
+    "アルゴエキスパート"
+   ],
+   "domain": "www.algoexpert.io",
+   "category": "learning"
+  },
+  {
+   "name": "Scrimba",
+   "aliases": [
+    "スクリンバ"
+   ],
+   "domain": "scrimba.com",
+   "category": "learning"
+  },
+  {
+   "name": "Boot.dev",
+   "aliases": [],
+   "domain": "www.boot.dev",
+   "category": "learning"
+  },
+  {
+   "name": "KodeKloud",
+   "aliases": [],
+   "domain": "kodekloud.com",
+   "category": "learning"
+  },
+  {
+   "name": "Zero To Mastery",
+   "aliases": [
+    "ZTM"
+   ],
+   "domain": "zerotomastery.io",
+   "category": "learning"
+  },
+  {
+   "name": "edX",
+   "aliases": [
+    "エデックス"
+   ],
+   "domain": "www.edx.org",
+   "category": "learning"
+  },
+  {
+   "name": "FutureLearn",
+   "aliases": [
+    "フューチャーラーン"
+   ],
+   "domain": "www.futurelearn.com",
+   "category": "learning"
+  },
+  {
+   "name": "Domestika",
+   "aliases": [
+    "ドメスティカ"
+   ],
+   "domain": "www.domestika.org",
+   "category": "learning"
+  },
+  {
+   "name": "Tynker",
+   "aliases": [],
+   "domain": "www.tynker.com",
+   "category": "learning"
+  },
+  {
+   "name": "Blinkist",
+   "aliases": [
+    "ブリンキスト"
+   ],
+   "domain": "www.blinkist.com",
+   "category": "learning"
+  },
+  {
+   "name": "Lumosity",
+   "aliases": [
+    "ルモシティ"
+   ],
+   "domain": "www.lumosity.com",
+   "category": "learning"
+  },
+  {
+   "name": "Quizlet",
+   "aliases": [
+    "クイズレット"
+   ],
+   "domain": "quizlet.com",
+   "category": "learning"
+  },
+  {
+   "name": "Photomath",
+   "aliases": [
+    "フォトマス"
+   ],
+   "domain": "photomath.com",
+   "category": "learning"
+  },
+  {
+   "name": "Mathway",
+   "aliases": [
+    "マスウェイ"
+   ],
+   "domain": "www.mathway.com",
+   "category": "learning"
+  },
+  {
+   "name": "Chegg",
+   "aliases": [
+    "チェグ"
+   ],
+   "domain": "www.chegg.com",
+   "category": "learning"
+  },
+  {
+   "name": "Studyplus",
+   "aliases": [
+    "スタディプラス"
+   ],
+   "domain": "www.studyplus.jp",
+   "category": "learning"
+  },
+  {
+   "name": "Monoxer",
+   "aliases": [],
+   "domain": "monoxer.com",
+   "category": "learning"
+  },
+  {
+   "name": "QANDA",
+   "aliases": [
+    "クァンダ"
+   ],
+   "domain": "qanda.ai",
+   "category": "learning"
+  },
+  {
+   "name": "東京新聞",
+   "aliases": [
+    "東京新聞デジタル"
+   ],
+   "domain": "www.tokyo-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "中日新聞",
+   "aliases": [
+    "中日新聞Web",
+    "中日新聞デジタル"
+   ],
+   "domain": "www.chunichi.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "北海道新聞",
+   "aliases": [
+    "道新",
+    "北海道新聞デジタル"
+   ],
+   "domain": "www.hokkaido-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "西日本新聞",
+   "aliases": [
+    "西日本新聞me"
+   ],
+   "domain": "www.nishinippon.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "河北新報",
+   "aliases": [
+    "河北新報オンライン"
+   ],
+   "domain": "kahoku.news",
+   "category": "news"
+  },
+  {
+   "name": "神戸新聞",
+   "aliases": [
+    "神戸新聞NEXT"
+   ],
+   "domain": "www.kobe-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "京都新聞",
+   "aliases": [],
+   "domain": "www.kyoto-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "静岡新聞",
+   "aliases": [
+    "あなたの静岡新聞"
+   ],
+   "domain": "www.at-s.com",
+   "category": "news"
+  },
+  {
+   "name": "新潟日報",
+   "aliases": [
+    "新潟日報デジタルプラス"
+   ],
+   "domain": "www.niigata-nippo.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "信濃毎日新聞",
+   "aliases": [
+    "信毎",
+    "信毎デジタル"
+   ],
+   "domain": "www.shinmai.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "中国新聞",
+   "aliases": [
+    "中国新聞デジタル"
+   ],
+   "domain": "www.chugoku-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "山陽新聞",
+   "aliases": [
+    "山陽新聞デジタル"
+   ],
+   "domain": "www.sanyonews.jp",
+   "category": "news"
+  },
+  {
+   "name": "南日本新聞",
+   "aliases": [
+    "373news"
+   ],
+   "domain": "373news.com",
+   "category": "news"
+  },
+  {
+   "name": "沖縄タイムス",
+   "aliases": [
+    "沖縄タイムス＋プラス"
+   ],
+   "domain": "www.okinawatimes.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "琉球新報",
+   "aliases": [
+    "琉球新報デジタル"
+   ],
+   "domain": "ryukyushimpo.jp",
+   "category": "news"
+  },
+  {
+   "name": "熊本日日新聞",
+   "aliases": [
+    "熊日",
+    "くまにちコム"
+   ],
+   "domain": "kumanichi.com",
+   "category": "news"
+  },
+  {
+   "name": "高知新聞",
+   "aliases": [],
+   "domain": "www.kochinews.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "愛媛新聞",
+   "aliases": [
+    "愛媛新聞ONLINE"
+   ],
+   "domain": "www.ehime-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "徳島新聞",
+   "aliases": [],
+   "domain": "www.topics.or.jp",
+   "category": "news"
+  },
+  {
+   "name": "四国新聞",
+   "aliases": [],
+   "domain": "www.shikoku-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "岐阜新聞",
+   "aliases": [],
+   "domain": "www.gifu-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "上毛新聞",
+   "aliases": [],
+   "domain": "www.jomo-news.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "下野新聞",
+   "aliases": [
+    "下野新聞SOON"
+   ],
+   "domain": "www.shimotsuke.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "茨城新聞",
+   "aliases": [],
+   "domain": "ibarakinews.jp",
+   "category": "news"
+  },
+  {
+   "name": "埼玉新聞",
+   "aliases": [],
+   "domain": "www.saitama-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "千葉日報",
+   "aliases": [],
+   "domain": "www.chibanippo.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "神奈川新聞",
+   "aliases": [
+    "カナロコ"
+   ],
+   "domain": "www.kanaloco.jp",
+   "category": "news"
+  },
+  {
+   "name": "山梨日日新聞",
+   "aliases": [],
+   "domain": "www.sannichi.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "北國新聞",
+   "aliases": [
+    "北国新聞"
+   ],
+   "domain": "www.hokkoku.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "北日本新聞",
+   "aliases": [
+    "webun"
+   ],
+   "domain": "webun.jp",
+   "category": "news"
+  },
+  {
+   "name": "福井新聞",
+   "aliases": [],
+   "domain": "www.fukuishimbun.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "福島民報",
+   "aliases": [],
+   "domain": "www.minpo.jp",
+   "category": "news"
+  },
+  {
+   "name": "福島民友",
+   "aliases": [
+    "福島民友新聞"
+   ],
+   "domain": "www.minyu-net.com",
+   "category": "news"
+  },
+  {
+   "name": "山形新聞",
+   "aliases": [],
+   "domain": "www.yamagata-np.jp",
+   "category": "news"
+  },
+  {
+   "name": "秋田魁新報",
+   "aliases": [],
+   "domain": "www.sakigake.jp",
+   "category": "news"
+  },
+  {
+   "name": "岩手日報",
+   "aliases": [],
+   "domain": "www.iwate-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "東奥日報",
+   "aliases": [],
+   "domain": "www.toonippo.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "デーリー東北",
+   "aliases": [],
+   "domain": "www.daily-tohoku.news",
+   "category": "news"
+  },
+  {
+   "name": "大分合同新聞",
+   "aliases": [],
+   "domain": "www.oita-press.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "宮崎日日新聞",
+   "aliases": [
+    "宮日"
+   ],
+   "domain": "www.the-miyanichi.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "長崎新聞",
+   "aliases": [],
+   "domain": "www.nagasaki-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "佐賀新聞",
+   "aliases": [],
+   "domain": "www.saga-s.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "山陰中央新報",
+   "aliases": [],
+   "domain": "www.sanin-chuo.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "日本海新聞",
+   "aliases": [],
+   "domain": "www.nnn.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "奈良新聞",
+   "aliases": [],
+   "domain": "www.nara-np.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "紀伊民報",
+   "aliases": [
+    "AGARA"
+   ],
+   "domain": "www.agara.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "山口新聞",
+   "aliases": [],
+   "domain": "www.minato-yamaguchi.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "十勝毎日新聞",
+   "aliases": [
+    "勝毎"
+   ],
+   "domain": "kachimai.jp",
+   "category": "news"
+  },
+  {
+   "name": "中部経済新聞",
+   "aliases": [],
+   "domain": "www.chukei-news.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "日経ビジネス電子版",
+   "aliases": [
+    "日経ビジネス"
+   ],
+   "domain": "business.nikkei.com",
+   "category": "news"
+  },
+  {
+   "name": "日経クロステック",
+   "aliases": [
+    "日経xTECH",
+    "xTECH"
+   ],
+   "domain": "xtech.nikkei.com",
+   "category": "news"
+  },
+  {
+   "name": "日経クロストレンド",
+   "aliases": [
+    "日経xTREND"
+   ],
+   "domain": "xtrend.nikkei.com",
+   "category": "news"
+  },
+  {
+   "name": "日経テレコン",
+   "aliases": [
+    "日経テレコン21"
+   ],
+   "domain": "t21.nikkei.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "Nikkei Asia",
+   "aliases": [
+    "日経アジア"
+   ],
+   "domain": "asia.nikkei.com",
+   "category": "news"
+  },
+  {
+   "name": "The Japan Times",
+   "aliases": [
+    "ジャパンタイムズ"
+   ],
+   "domain": "www.japantimes.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "The Japan News",
+   "aliases": [
+    "ジャパンニューズ"
+   ],
+   "domain": "japannews.yomiuri.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "時事ドットコム",
+   "aliases": [
+    "時事通信"
+   ],
+   "domain": "www.jiji.com",
+   "category": "news"
+  },
+  {
+   "name": "日刊工業新聞",
+   "aliases": [
+    "ニュースイッチ"
+   ],
+   "domain": "www.nikkan.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "日本農業新聞",
+   "aliases": [],
+   "domain": "www.agrinews.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "日刊ゲンダイ",
+   "aliases": [
+    "日刊ゲンダイDIGITAL"
+   ],
+   "domain": "www.nikkan-gendai.com",
+   "category": "news"
+  },
+  {
+   "name": "電気新聞",
+   "aliases": [],
+   "domain": "www.denkishimbun.com",
+   "category": "news"
+  },
+  {
+   "name": "繊研新聞",
+   "aliases": [
+    "繊研plus"
+   ],
+   "domain": "senken.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "WWDJAPAN",
+   "aliases": [],
+   "domain": "www.wwdjapan.com",
+   "category": "news"
+  },
+  {
+   "name": "日刊自動車新聞",
+   "aliases": [],
+   "domain": "www.netdenjd.com",
+   "category": "news"
+  },
+  {
+   "name": "日刊スポーツ",
+   "aliases": [],
+   "domain": "www.nikkansports.com",
+   "category": "news"
+  },
+  {
+   "name": "会社四季報オンライン",
+   "aliases": [
+    "四季報オンライン",
+    "会社四季報"
+   ],
+   "domain": "shikiho.toyokeizai.net",
+   "category": "news"
+  },
+  {
+   "name": "プレジデントオンライン",
+   "aliases": [
+    "PRESIDENT Online"
+   ],
+   "domain": "president.jp",
+   "category": "news"
+  },
+  {
+   "name": "週刊エコノミスト Online",
+   "aliases": [
+    "週刊エコノミスト"
+   ],
+   "domain": "weekly-economist.mainichi.jp",
+   "category": "news"
+  },
+  {
+   "name": "Forbes JAPAN",
+   "aliases": [
+    "フォーブスジャパン"
+   ],
+   "domain": "forbesjapan.com",
+   "category": "news"
+  },
+  {
+   "name": "WIRED.jp",
+   "aliases": [
+    "ワイアード"
+   ],
+   "domain": "wired.jp",
+   "category": "news"
+  },
+  {
+   "name": "MITテクノロジーレビュー",
+   "aliases": [
+    "MIT Technology Review"
+   ],
+   "domain": "www.technologyreview.jp",
+   "category": "news"
+  },
+  {
+   "name": "ニューズウィーク日本版",
+   "aliases": [
+    "Newsweek日本版"
+   ],
+   "domain": "www.newsweekjapan.jp",
+   "category": "news"
+  },
+  {
+   "name": "週刊文春電子版",
+   "aliases": [
+    "文春オンライン",
+    "週刊文春"
+   ],
+   "domain": "bunshun.jp",
+   "category": "news"
+  },
+  {
+   "name": "FACTA",
+   "aliases": [
+    "ファクタ"
+   ],
+   "domain": "facta.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "現代ビジネス",
+   "aliases": [
+    "現代ビジネスプレミアム"
+   ],
+   "domain": "gendai.media",
+   "category": "news"
+  },
+  {
+   "name": "JBpress",
+   "aliases": [
+    "ジェイビープレス"
+   ],
+   "domain": "jbpress.ismedia.jp",
+   "category": "news"
+  },
+  {
+   "name": "Wedge ONLINE",
+   "aliases": [],
+   "domain": "wedge.ismedia.jp",
+   "category": "news"
+  },
+  {
+   "name": "クーリエ・ジャポン",
+   "aliases": [
+    "COURRiER Japon"
+   ],
+   "domain": "courrier.jp",
+   "category": "news"
+  },
+  {
+   "name": "致知",
+   "aliases": [
+    "月刊致知"
+   ],
+   "domain": "www.chichi.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "Number Web",
+   "aliases": [
+    "Number PREMIER",
+    "スポーツ雑誌Number"
+   ],
+   "domain": "number.bunshun.jp",
+   "category": "news"
+  },
+  {
+   "name": "DIAMONDハーバード・ビジネス・レビュー",
+   "aliases": [
+    "DHBR"
+   ],
+   "domain": "dhbr.diamond.jp",
+   "category": "news"
+  },
+  {
+   "name": "ナショナル ジオグラフィック日本版",
+   "aliases": [
+    "ナショジオ"
+   ],
+   "domain": "natgeo.nikkeibp.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "dマガジン",
+   "aliases": [
+    "ディーマガジン"
+   ],
+   "domain": "dmagazine.docomo.ne.jp",
+   "category": "news"
+  },
+  {
+   "name": "楽天マガジン",
+   "aliases": [
+    "Rakuten Magazine"
+   ],
+   "domain": "magazine.rakuten.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "Fujisan.co.jp",
+   "aliases": [
+    "富士山マガジンサービス"
+   ],
+   "domain": "www.fujisan.co.jp",
+   "category": "news"
+  },
+  {
+   "name": "PressReader",
+   "aliases": [
+    "プレスリーダー"
+   ],
+   "domain": "www.pressreader.com",
+   "category": "news"
+  },
+  {
+   "name": "株探プレミアム",
+   "aliases": [
+    "株探",
+    "かぶたん"
+   ],
+   "domain": "kabutan.jp",
+   "category": "news"
+  },
+  {
+   "name": "みんかぶプレミアム",
+   "aliases": [
+    "みんかぶ"
+   ],
+   "domain": "minkabu.jp",
+   "category": "news"
+  },
+  {
+   "name": "Slow News",
+   "aliases": [
+    "スローニュース"
+   ],
+   "domain": "slownews.com",
+   "category": "news"
+  },
+  {
+   "name": "Feedly",
+   "aliases": [
+    "フィードリー"
+   ],
+   "domain": "feedly.com",
+   "category": "news"
+  },
+  {
+   "name": "Inoreader",
+   "aliases": [
+    "イノリーダー"
+   ],
+   "domain": "www.inoreader.com",
+   "category": "news"
+  },
+  {
+   "name": "Ground News",
+   "aliases": [
+    "グラウンドニュース"
+   ],
+   "domain": "ground.news",
+   "category": "news"
+  },
+  {
+   "name": "The Atlantic",
+   "aliases": [
+    "アトランティック"
+   ],
+   "domain": "www.theatlantic.com",
+   "category": "news"
+  },
+  {
+   "name": "The New Yorker",
+   "aliases": [
+    "ニューヨーカー"
+   ],
+   "domain": "www.newyorker.com",
+   "category": "news"
+  },
+  {
+   "name": "The Guardian",
+   "aliases": [
+    "ガーディアン"
+   ],
+   "domain": "www.theguardian.com",
+   "category": "news"
+  },
+  {
+   "name": "The Telegraph",
+   "aliases": [
+    "テレグラフ"
+   ],
+   "domain": "www.telegraph.co.uk",
+   "category": "news"
+  },
+  {
+   "name": "Reuters",
+   "aliases": [
+    "ロイター"
+   ],
+   "domain": "www.reuters.com",
+   "category": "news"
+  },
+  {
+   "name": "Le Monde",
+   "aliases": [
+    "ル・モンド"
+   ],
+   "domain": "www.lemonde.fr",
+   "category": "news"
+  },
+  {
+   "name": "Der Spiegel",
+   "aliases": [
+    "シュピーゲル"
+   ],
+   "domain": "www.spiegel.de",
+   "category": "news"
+  },
+  {
+   "name": "Die Zeit",
+   "aliases": [],
+   "domain": "www.zeit.de",
+   "category": "news"
+  },
+  {
+   "name": "Frankfurter Allgemeine Zeitung",
+   "aliases": [
+    "FAZ",
+    "フランクフルター・アルゲマイネ"
+   ],
+   "domain": "www.faz.net",
+   "category": "news"
+  },
+  {
+   "name": "El País",
+   "aliases": [
+    "エル・パイス"
+   ],
+   "domain": "elpais.com",
+   "category": "news"
+  },
+  {
+   "name": "Foreign Affairs",
+   "aliases": [
+    "フォーリン・アフェアーズ"
+   ],
+   "domain": "www.foreignaffairs.com",
+   "category": "news"
+  },
+  {
+   "name": "Stratechery",
+   "aliases": [],
+   "domain": "stratechery.com",
+   "category": "news"
+  },
+  {
+   "name": "Harvard Business Review",
+   "aliases": [
+    "HBR",
+    "ハーバード・ビジネス・レビュー"
+   ],
+   "domain": "hbr.org",
+   "category": "news"
+  },
+  {
+   "name": "National Geographic",
+   "aliases": [
+    "ナショナルジオグラフィック"
+   ],
+   "domain": "www.nationalgeographic.com",
+   "category": "news"
+  },
+  {
+   "name": "Scientific American",
+   "aliases": [
+    "サイエンティフィック・アメリカン"
+   ],
+   "domain": "www.scientificamerican.com",
+   "category": "news"
+  },
+  {
+   "name": "New Scientist",
+   "aliases": [
+    "ニューサイエンティスト"
+   ],
+   "domain": "www.newscientist.com",
+   "category": "news"
+  },
+  {
+   "name": "Newsweek",
+   "aliases": [
+    "ニューズウィーク"
+   ],
+   "domain": "www.newsweek.com",
+   "category": "news"
+  },
+  {
+   "name": "The Athletic",
+   "aliases": [
+    "ジ・アスレチック"
+   ],
+   "domain": "www.nytimes.com",
+   "category": "news"
+  },
+  {
+   "name": "Barron's",
+   "aliases": [
+    "バロンズ"
+   ],
+   "domain": "www.barrons.com",
+   "category": "news"
+  },
+  {
+   "name": "Business Insider",
+   "aliases": [
+    "ビジネスインサイダー"
+   ],
+   "domain": "www.businessinsider.jp",
+   "category": "news"
+  },
+  {
+   "name": "The Verge",
+   "aliases": [
+    "ザ・バージ"
+   ],
+   "domain": "www.theverge.com",
+   "category": "news"
+  },
+  {
+   "name": "Los Angeles Times",
+   "aliases": [
+    "LA Times",
+    "ロサンゼルス・タイムズ"
+   ],
+   "domain": "www.latimes.com",
+   "category": "news"
+  },
+  {
+   "name": "The Boston Globe",
+   "aliases": [
+    "ボストン・グローブ"
+   ],
+   "domain": "www.bostonglobe.com",
+   "category": "news"
+  },
+  {
+   "name": "South China Morning Post",
+   "aliases": [
+    "SCMP",
+    "サウスチャイナ・モーニング・ポスト"
+   ],
+   "domain": "www.scmp.com",
+   "category": "news"
+  },
+  {
+   "name": "CNN",
+   "aliases": [
+    "シーエヌエヌ",
+    "CNN All Access"
+   ],
+   "domain": "www.cnn.com",
+   "category": "news"
+  },
+  {
+   "name": "Seeking Alpha",
+   "aliases": [
+    "シーキングアルファ"
+   ],
+   "domain": "seekingalpha.com",
+   "category": "news"
+  },
+  {
+   "name": "まぐまぐ!",
+   "aliases": [
+    "まぐまぐ",
+    "mag2"
+   ],
+   "domain": "www.mag2.com",
+   "category": "news"
+  },
+  {
+   "name": "foomii",
+   "aliases": [
+    "フーミー"
+   ],
+   "domain": "foomii.com",
+   "category": "news"
+  },
+  {
+   "name": "codoc",
+   "aliases": [
+    "コードック"
+   ],
+   "domain": "codoc.jp",
+   "category": "news"
+  },
+  {
+   "name": "pixivFANBOX",
+   "aliases": [
+    "FANBOX",
+    "ファンボックス"
+   ],
+   "domain": "www.fanbox.cc",
+   "category": "news"
+  },
+  {
+   "name": "Buy Me a Coffee",
+   "aliases": [
+    "バイミーアコーヒー"
+   ],
+   "domain": "buymeacoffee.com",
+   "category": "news"
+  },
+  {
+   "name": "Lenny's Newsletter",
+   "aliases": [
+    "レニーズニュースレター"
+   ],
+   "domain": "www.lennysnewsletter.com",
+   "category": "news"
+  },
+  {
+   "name": "Character.AI",
+   "aliases": [
+    "キャラクターAI",
+    "キャラAI"
+   ],
+   "domain": "character.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Replika",
+   "aliases": [],
+   "domain": "replika.com",
+   "category": "ai"
+  },
+  {
+   "name": "Hugging Face",
+   "aliases": [
+    "ハギングフェイス"
+   ],
+   "domain": "huggingface.co",
+   "category": "ai"
+  },
+  {
+   "name": "Google Colab",
+   "aliases": [
+    "Colab Pro",
+    "グーグルコラボ"
+   ],
+   "domain": "colab.research.google.com",
+   "category": "ai"
+  },
+  {
+   "name": "Felo",
+   "aliases": [
+    "Felo AI"
+   ],
+   "domain": "felo.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Genspark",
+   "aliases": [
+    "ジェンスパーク"
+   ],
+   "domain": "genspark.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Manus",
+   "aliases": [
+    "マナス"
+   ],
+   "domain": "manus.im",
+   "category": "ai"
+  },
+  {
+   "name": "You.com",
+   "aliases": [
+    "ユードットコム"
+   ],
+   "domain": "you.com",
+   "category": "ai"
+  },
+  {
+   "name": "Paperpal",
+   "aliases": [
+    "ペーパーパル"
+   ],
+   "domain": "paperpal.com",
+   "category": "ai"
+  },
+  {
+   "name": "ChatPDF",
+   "aliases": [],
+   "domain": "chatpdf.com",
+   "category": "ai"
+  },
+  {
+   "name": "Napkin AI",
+   "aliases": [
+    "ナプキンAI"
+   ],
+   "domain": "napkin.ai",
+   "category": "ai"
+  },
+  {
+   "name": "イルシル",
+   "aliases": [
+    "Irusiru"
+   ],
+   "domain": "irusiru.jp",
+   "category": "ai"
+  },
+  {
+   "name": "Dify",
+   "aliases": [
+    "ディファイ"
+   ],
+   "domain": "dify.ai",
+   "category": "ai"
+  },
+  {
+   "name": "n8n",
+   "aliases": [
+    "エヌエイトエヌ"
+   ],
+   "domain": "n8n.io",
+   "category": "work"
+  },
+  {
+   "name": "Devin",
+   "aliases": [
+    "デヴィン"
+   ],
+   "domain": "devin.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Bolt.new",
+   "aliases": [],
+   "domain": "bolt.new",
+   "category": "ai"
+  },
+  {
+   "name": "Augment Code",
+   "aliases": [
+    "オーグメントコード"
+   ],
+   "domain": "augmentcode.com",
+   "category": "ai"
+  },
+  {
+   "name": "CodeRabbit",
+   "aliases": [
+    "コードラビット"
+   ],
+   "domain": "coderabbit.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Trae",
+   "aliases": [
+    "Trae AI"
+   ],
+   "domain": "trae.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Leonardo.Ai",
+   "aliases": [
+    "Leonardo AI",
+    "レオナルドAI"
+   ],
+   "domain": "leonardo.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Krea",
+   "aliases": [
+    "Krea AI"
+   ],
+   "domain": "krea.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Magnific",
+   "aliases": [
+    "Magnific AI",
+    "マグニフィック"
+   ],
+   "domain": "www.magnific.com",
+   "category": "ai"
+  },
+  {
+   "name": "NovelAI",
+   "aliases": [
+    "ノベルAI"
+   ],
+   "domain": "novelai.net",
+   "category": "ai"
+  },
+  {
+   "name": "Recraft",
+   "aliases": [
+    "リクラフト"
+   ],
+   "domain": "recraft.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Remini",
+   "aliases": [
+    "レミニ"
+   ],
+   "domain": "remini.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Photoroom",
+   "aliases": [
+    "フォトルーム"
+   ],
+   "domain": "photoroom.com",
+   "category": "ai"
+  },
+  {
+   "name": "Topaz Labs",
+   "aliases": [
+    "Topaz Photo AI",
+    "Topaz Video AI"
+   ],
+   "domain": "topazlabs.com",
+   "category": "ai"
+  },
+  {
+   "name": "Dreamina",
+   "aliases": [
+    "ドリーミナ"
+   ],
+   "domain": "dreamina.capcut.com",
+   "category": "ai"
+  },
+  {
+   "name": "Luma AI",
+   "aliases": [
+    "Luma Dream Machine",
+    "ルマAI"
+   ],
+   "domain": "lumalabs.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling",
+    "クリングAI"
+   ],
+   "domain": "kling.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Hailuo AI",
+   "aliases": [
+    "Hailuo",
+    "ハイルオ"
+   ],
+   "domain": "hailuoai.video",
+   "category": "ai"
+  },
+  {
+   "name": "Higgsfield",
+   "aliases": [
+    "Higgsfield AI",
+    "ヒッグスフィールド"
+   ],
+   "domain": "higgsfield.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Hedra",
+   "aliases": [
+    "Hedra AI"
+   ],
+   "domain": "hedra.com",
+   "category": "ai"
+  },
+  {
+   "name": "HeyGen",
+   "aliases": [
+    "ヘイジェン"
+   ],
+   "domain": "heygen.com",
+   "category": "ai"
+  },
+  {
+   "name": "Synthesia",
+   "aliases": [
+    "シンセシア"
+   ],
+   "domain": "synthesia.io",
+   "category": "ai"
+  },
+  {
+   "name": "D-ID",
+   "aliases": [
+    "ディーアイディー"
+   ],
+   "domain": "d-id.com",
+   "category": "ai"
+  },
+  {
+   "name": "Opus Clip",
+   "aliases": [
+    "オーパスクリップ"
+   ],
+   "domain": "opus.pro",
+   "category": "ai"
+  },
+  {
+   "name": "InVideo",
+   "aliases": [
+    "インビデオ"
+   ],
+   "domain": "invideo.io",
+   "category": "ai"
+  },
+  {
+   "name": "Pictory",
+   "aliases": [
+    "ピクトリー"
+   ],
+   "domain": "pictory.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Meshy",
+   "aliases": [
+    "Meshy AI"
+   ],
+   "domain": "meshy.ai",
+   "category": "ai"
+  },
+  {
+   "name": "AIVA",
+   "aliases": [],
+   "domain": "aiva.ai",
+   "category": "ai"
+  },
+  {
+   "name": "LALAL.AI",
+   "aliases": [
+    "ララルAI"
+   ],
+   "domain": "lalal.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Murf AI",
+   "aliases": [
+    "Murf",
+    "マーフ"
+   ],
+   "domain": "murf.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Speechify",
+   "aliases": [
+    "スピーチファイ"
+   ],
+   "domain": "speechify.com",
+   "category": "ai"
+  },
+  {
+   "name": "Voicemod",
+   "aliases": [
+    "ボイスモッド"
+   ],
+   "domain": "voicemod.net",
+   "category": "ai"
+  },
+  {
+   "name": "CoeFont",
+   "aliases": [
+    "コエフォント"
+   ],
+   "domain": "coefont.cloud",
+   "category": "ai"
+  },
+  {
+   "name": "Fish Audio",
+   "aliases": [
+    "フィッシュオーディオ"
+   ],
+   "domain": "fish.audio",
+   "category": "ai"
+  },
+  {
+   "name": "音読さん",
+   "aliases": [
+    "Ondoku"
+   ],
+   "domain": "ondoku3.com",
+   "category": "ai"
+  },
+  {
+   "name": "Krisp",
+   "aliases": [],
+   "domain": "krisp.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Otter.ai",
+   "aliases": [],
+   "domain": "otter.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Fireflies.ai",
+   "aliases": [
+    "ファイヤーフライズ"
+   ],
+   "domain": "fireflies.ai",
+   "category": "ai"
+  },
+  {
+   "name": "tl;dv",
+   "aliases": [
+    "tldv"
+   ],
+   "domain": "tldv.io",
+   "category": "ai"
+  },
+  {
+   "name": "Notta",
+   "aliases": [
+    "ノッタ"
+   ],
+   "domain": "notta.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Rimo Voice",
+   "aliases": [
+    "Rimo",
+    "リモボイス"
+   ],
+   "domain": "rimo.app",
+   "category": "ai"
+  },
+  {
+   "name": "PLAUD",
+   "aliases": [
+    "PLAUD NOTE",
+    "プラウドノート"
+   ],
+   "domain": "plaud.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Superwhisper",
+   "aliases": [
+    "スーパーウィスパー"
+   ],
+   "domain": "superwhisper.com",
+   "category": "ai"
+  },
+  {
+   "name": "Wispr Flow",
+   "aliases": [
+    "ウィスパーフロー"
+   ],
+   "domain": "wisprflow.ai",
+   "category": "ai"
+  },
+  {
+   "name": "Copy.ai",
+   "aliases": [
+    "コピーAI"
+   ],
+   "domain": "copy.ai",
+   "category": "ai"
+  },
+  {
+   "name": "AIのべりすと",
+   "aliases": [
+    "AIノベリスト",
+    "AI Novelist"
+   ],
+   "domain": "ai-novel.com",
+   "category": "ai"
+  },
+  {
+   "name": "Wordtune",
+   "aliases": [
+    "ワードチューン"
+   ],
+   "domain": "wordtune.com",
+   "category": "ai"
+  },
+  {
+   "name": "QuillBot",
+   "aliases": [
+    "クイルボット"
+   ],
+   "domain": "quillbot.com",
+   "category": "ai"
+  },
+  {
+   "name": "LanguageTool",
+   "aliases": [
+    "ランゲージツール"
+   ],
+   "domain": "languagetool.org",
+   "category": "ai"
+  },
+  {
+   "name": "Transcope",
+   "aliases": [
+    "トランスコープ"
+   ],
+   "domain": "transcope.io",
+   "category": "ai"
+  },
+  {
+   "name": "みらい翻訳",
+   "aliases": [
+    "Mirai Translate",
+    "ミライ翻訳"
+   ],
+   "domain": "miraitranslate.com",
+   "category": "ai"
+  },
+  {
+   "name": "Immersive Translate",
+   "aliases": [
+    "イマーシブトランスレート"
+   ],
+   "domain": "immersivetranslate.com",
+   "category": "ai"
+  },
+  {
+   "name": "Adobe Photoshop",
+   "aliases": [
+    "Photoshop",
+    "フォトショップ",
+    "フォトショ"
+   ],
+   "domain": "adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe Illustrator",
+   "aliases": [
+    "イラレ",
+    "アドビイラストレーター"
+   ],
+   "domain": "adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe Premiere Pro",
+   "aliases": [
+    "Premiere Pro",
+    "プレミアプロ"
+   ],
+   "domain": "adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe After Effects",
+   "aliases": [
+    "アフターエフェクト"
+   ],
+   "domain": "adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe Lightroom",
+   "aliases": [
+    "Lightroom",
+    "ライトルーム"
+   ],
+   "domain": "adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe InDesign",
+   "aliases": [
+    "InDesign",
+    "インデザイン"
+   ],
+   "domain": "adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe Firefly",
+   "aliases": [
+    "アドビファイアフライ"
+   ],
+   "domain": "firefly.adobe.com",
+   "category": "ai"
+  },
+  {
+   "name": "Adobe Express",
+   "aliases": [
+    "アドビエクスプレス"
+   ],
+   "domain": "express.adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe Fonts",
+   "aliases": [
+    "アドビフォント"
+   ],
+   "domain": "fonts.adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "Adobe Acrobat",
+   "aliases": [
+    "Acrobat Pro",
+    "アクロバットプロ"
+   ],
+   "domain": "acrobat.adobe.com",
+   "category": "work"
+  },
+  {
+   "name": "CLIP STUDIO PAINT",
+   "aliases": [
+    "クリスタ",
+    "クリップスタジオ",
+    "CLIP STUDIO"
+   ],
+   "domain": "www.clipstudio.net",
+   "category": "work"
+  },
+  {
+   "name": "MediBang Paint",
+   "aliases": [
+    "メディバンペイント",
+    "メディバン"
+   ],
+   "domain": "medibangpaint.com",
+   "category": "work"
+  },
+  {
+   "name": "ibisPaint",
+   "aliases": [
+    "アイビスペイント",
+    "アイビス"
+   ],
+   "domain": "ibispaint.com",
+   "category": "work"
+  },
+  {
+   "name": "Luminar Neo",
+   "aliases": [
+    "ルミナーネオ"
+   ],
+   "domain": "skylum.com",
+   "category": "work"
+  },
+  {
+   "name": "Capture One",
+   "aliases": [
+    "キャプチャーワン"
+   ],
+   "domain": "captureone.com",
+   "category": "work"
+  },
+  {
+   "name": "VSCO",
+   "aliases": [
+    "ヴィスコ"
+   ],
+   "domain": "vsco.co",
+   "category": "work"
+  },
+  {
+   "name": "Picsart",
+   "aliases": [
+    "ピクサート"
+   ],
+   "domain": "picsart.com",
+   "category": "work"
+  },
+  {
+   "name": "Fotor",
+   "aliases": [
+    "フォター"
+   ],
+   "domain": "fotor.com",
+   "category": "work"
+  },
+  {
+   "name": "CapCut",
+   "aliases": [
+    "キャップカット"
+   ],
+   "domain": "capcut.com",
+   "category": "work"
+  },
+  {
+   "name": "Filmora",
+   "aliases": [
+    "フィモーラ",
+    "Wondershare Filmora"
+   ],
+   "domain": "filmora.wondershare.jp",
+   "category": "work"
+  },
+  {
+   "name": "PDFelement",
+   "aliases": [
+    "PDFエレメント"
+   ],
+   "domain": "pdf.wondershare.jp",
+   "category": "work"
+  },
+  {
+   "name": "PowerDirector",
+   "aliases": [
+    "パワーディレクター"
+   ],
+   "domain": "jp.cyberlink.com",
+   "category": "work"
+  },
+  {
+   "name": "Vrew",
+   "aliases": [
+    "ブリュー"
+   ],
+   "domain": "vrew.ai",
+   "category": "work"
+  },
+  {
+   "name": "Clipchamp",
+   "aliases": [
+    "クリップチャンプ"
+   ],
+   "domain": "clipchamp.com",
+   "category": "work"
+  },
+  {
+   "name": "Movavi",
+   "aliases": [
+    "モバビ"
+   ],
+   "domain": "movavi.com",
+   "category": "work"
+  },
+  {
+   "name": "Descript",
+   "aliases": [
+    "ディスクリプト"
+   ],
+   "domain": "descript.com",
+   "category": "work"
+  },
+  {
+   "name": "VEED",
+   "aliases": [
+    "VEED.IO",
+    "ヴィード"
+   ],
+   "domain": "veed.io",
+   "category": "work"
+  },
+  {
+   "name": "Kapwing",
+   "aliases": [
+    "カプウィング"
+   ],
+   "domain": "kapwing.com",
+   "category": "work"
+  },
+  {
+   "name": "Vyond",
+   "aliases": [],
+   "domain": "vyond.com",
+   "category": "work"
+  },
+  {
+   "name": "Camtasia",
+   "aliases": [
+    "カムタジア"
+   ],
+   "domain": "techsmith.com",
+   "category": "work"
+  },
+  {
+   "name": "Snagit",
+   "aliases": [
+    "スナグイット"
+   ],
+   "domain": "techsmith.com",
+   "category": "work"
+  },
+  {
+   "name": "StreamYard",
+   "aliases": [
+    "ストリームヤード"
+   ],
+   "domain": "streamyard.com",
+   "category": "work"
+  },
+  {
+   "name": "Frame.io",
+   "aliases": [
+    "フレームIO"
+   ],
+   "domain": "frame.io",
+   "category": "work"
+  },
+  {
+   "name": "Envato Elements",
+   "aliases": [
+    "Envato",
+    "エンバト"
+   ],
+   "domain": "elements.envato.com",
+   "category": "work"
+  },
+  {
+   "name": "Shutterstock",
+   "aliases": [
+    "シャッターストック"
+   ],
+   "domain": "shutterstock.com",
+   "category": "work"
+  },
+  {
+   "name": "iStock",
+   "aliases": [
+    "アイストック",
+    "iStockphoto"
+   ],
+   "domain": "istockphoto.com",
+   "category": "work"
+  },
+  {
+   "name": "PIXTA",
+   "aliases": [
+    "ピクスタ"
+   ],
+   "domain": "pixta.jp",
+   "category": "work"
+  },
+  {
+   "name": "イラストAC",
+   "aliases": [],
+   "domain": "ac-illust.com",
+   "category": "work"
+  },
+  {
+   "name": "Freepik",
+   "aliases": [
+    "フリーピック"
+   ],
+   "domain": "www.magnific.com",
+   "category": "work"
+  },
+  {
+   "name": "Flaticon",
+   "aliases": [
+    "フラットアイコン"
+   ],
+   "domain": "flaticon.com",
+   "category": "work"
+  },
+  {
+   "name": "Unsplash+",
+   "aliases": [
+    "Unsplash",
+    "アンスプラッシュ"
+   ],
+   "domain": "unsplash.com",
+   "category": "work"
+  },
+  {
+   "name": "Cinema 4D",
+   "aliases": [
+    "C4D",
+    "シネマ4D"
+   ],
+   "domain": "maxon.net",
+   "category": "work"
+  },
+  {
+   "name": "AutoCAD",
+   "aliases": [
+    "オートキャド"
+   ],
+   "domain": "autodesk.com",
+   "category": "work"
+  },
+  {
+   "name": "Autodesk Fusion",
+   "aliases": [
+    "Fusion 360",
+    "フュージョン360"
+   ],
+   "domain": "autodesk.com",
+   "category": "work"
+  },
+  {
+   "name": "Autodesk Maya",
+   "aliases": [
+    "オートデスクマヤ"
+   ],
+   "domain": "autodesk.com",
+   "category": "work"
+  },
+  {
+   "name": "3ds Max",
+   "aliases": [
+    "スリーディーエスマックス"
+   ],
+   "domain": "autodesk.com",
+   "category": "work"
+  },
+  {
+   "name": "SketchUp",
+   "aliases": [
+    "スケッチアップ"
+   ],
+   "domain": "sketchup.trimble.com",
+   "category": "work"
+  },
+  {
+   "name": "Shapr3D",
+   "aliases": [
+    "シェイパー3D"
+   ],
+   "domain": "shapr3d.com",
+   "category": "work"
+  },
+  {
+   "name": "CorelDRAW",
+   "aliases": [
+    "コーレルドロー"
+   ],
+   "domain": "coreldraw.com",
+   "category": "work"
+  },
+  {
+   "name": "Lucidchart",
+   "aliases": [
+    "ルシッドチャート"
+   ],
+   "domain": "lucid.co",
+   "category": "work"
+  },
+  {
+   "name": "Cacoo",
+   "aliases": [
+    "カクー"
+   ],
+   "domain": "cacoo.com",
+   "category": "work"
+  },
+  {
+   "name": "Prezi",
+   "aliases": [
+    "プレジ"
+   ],
+   "domain": "prezi.com",
+   "category": "work"
+  },
+  {
+   "name": "Slido",
+   "aliases": [],
+   "domain": "slido.com",
+   "category": "work"
+  },
+  {
+   "name": "Padlet",
+   "aliases": [
+    "パドレット"
+   ],
+   "domain": "padlet.com",
+   "category": "work"
+  },
+  {
+   "name": "Hotjar",
+   "aliases": [
+    "ホットジャー"
+   ],
+   "domain": "contentsquare.com",
+   "category": "work"
+  },
+  {
+   "name": "Semrush",
+   "aliases": [
+    "セムラッシュ"
+   ],
+   "domain": "semrush.com",
+   "category": "work"
+  },
+  {
+   "name": "Ahrefs",
+   "aliases": [
+    "エイチレフス"
+   ],
+   "domain": "ahrefs.com",
+   "category": "work"
+  },
+  {
+   "name": "ラッコキーワード",
+   "aliases": [
+    "Rakko Keyword"
+   ],
+   "domain": "rakkokeyword.com",
+   "category": "work"
+  },
+  {
+   "name": "Hootsuite",
+   "aliases": [
+    "フートスイート"
+   ],
+   "domain": "hootsuite.com",
+   "category": "work"
+  },
+  {
+   "name": "SocialDog",
+   "aliases": [
+    "ソーシャルドッグ"
+   ],
+   "domain": "social-dog.net",
+   "category": "work"
+  },
+  {
+   "name": "Linktree",
+   "aliases": [
+    "リンクツリー"
+   ],
+   "domain": "linktr.ee",
+   "category": "work"
+  },
+  {
+   "name": "lit.link",
+   "aliases": [
+    "リットリンク"
+   ],
+   "domain": "lit.link",
+   "category": "work"
+  },
+  {
+   "name": "Bitly",
+   "aliases": [
+    "ビットリー"
+   ],
+   "domain": "bitly.com",
+   "category": "work"
+  },
+  {
+   "name": "HubSpot",
+   "aliases": [
+    "ハブスポット"
+   ],
+   "domain": "hubspot.jp",
+   "category": "work"
+  },
+  {
+   "name": "Zendesk",
+   "aliases": [
+    "ゼンデスク"
+   ],
+   "domain": "www.zendesk.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "Webflow",
+   "aliases": [
+    "ウェブフロー"
+   ],
+   "domain": "webflow.com",
+   "category": "work"
+  },
+  {
+   "name": "Wix",
+   "aliases": [
+    "ウィックス"
+   ],
+   "domain": "wix.com",
+   "category": "work"
+  },
+  {
+   "name": "Jimdo",
+   "aliases": [
+    "ジンドゥー"
+   ],
+   "domain": "jimdo.com",
+   "category": "work"
+  },
+  {
+   "name": "Squarespace",
+   "aliases": [
+    "スクエアスペース"
+   ],
+   "domain": "squarespace.com",
+   "category": "work"
+  },
+  {
+   "name": "WordPress.com",
+   "aliases": [
+    "ワードプレス"
+   ],
+   "domain": "wordpress.com",
+   "category": "work"
+  },
+  {
+   "name": "Elementor",
+   "aliases": [
+    "エレメンター"
+   ],
+   "domain": "elementor.com",
+   "category": "work"
+  },
+  {
+   "name": "ペライチ",
+   "aliases": [
+    "Peraichi"
+   ],
+   "domain": "peraichi.com",
+   "category": "work"
+  },
+  {
+   "name": "グーペ",
+   "aliases": [
+    "Goope"
+   ],
+   "domain": "goope.jp",
+   "category": "work"
+  },
+  {
+   "name": "はてなブログPro",
+   "aliases": [
+    "はてなブログ",
+    "Hatena Blog"
+   ],
+   "domain": "hatena.blog",
+   "category": "work"
+  },
+  {
+   "name": "Shopify",
+   "aliases": [
+    "ショッピファイ"
+   ],
+   "domain": "shopify.com",
+   "category": "work"
+  },
+  {
+   "name": "カラーミーショップ",
+   "aliases": [
+    "カラーミー",
+    "Color Me Shop"
+   ],
+   "domain": "shop-pro.jp",
+   "category": "work"
+  },
+  {
+   "name": "MakeShop",
+   "aliases": [
+    "メイクショップ"
+   ],
+   "domain": "makeshop.jp",
+   "category": "work"
+  },
+  {
+   "name": "Mailchimp",
+   "aliases": [
+    "メールチンプ"
+   ],
+   "domain": "mailchimp.com",
+   "category": "work"
+  },
+  {
+   "name": "配配メール",
+   "aliases": [
+    "Haihai Mail"
+   ],
+   "domain": "hai2mail.jp",
+   "category": "work"
+  },
+  {
+   "name": "ブラストメール",
+   "aliases": [
+    "blastmail"
+   ],
+   "domain": "blastmail.jp",
+   "category": "work"
+  },
+  {
+   "name": "Benchmark Email",
+   "aliases": [
+    "ベンチマークEメール"
+   ],
+   "domain": "benchmarkemail.com",
+   "category": "work"
+  },
+  {
+   "name": "SendGrid",
+   "aliases": [
+    "センドグリッド"
+   ],
+   "domain": "www.twilio.com",
+   "category": "work"
+  },
+  {
+   "name": "MailerLite",
+   "aliases": [
+    "メーラーライト"
+   ],
+   "domain": "mailerlite.com",
+   "category": "work"
+  },
+  {
+   "name": "Brevo",
+   "aliases": [
+    "ブレヴォ",
+    "Sendinblue"
+   ],
+   "domain": "brevo.com",
+   "category": "work"
+  },
+  {
+   "name": "beehiiv",
+   "aliases": [],
+   "domain": "beehiiv.com",
+   "category": "work"
+  },
+  {
+   "name": "Lステップ",
+   "aliases": [
+    "エルステップ",
+    "L Step"
+   ],
+   "domain": "linestep.jp",
+   "category": "work"
+  },
+  {
+   "name": "エルメ",
+   "aliases": [
+    "L Message",
+    "エルメッセージ"
+   ],
+   "domain": "lme.jp",
+   "category": "work"
+  },
+  {
+   "name": "Typeform",
+   "aliases": [
+    "タイプフォーム"
+   ],
+   "domain": "typeform.com",
+   "category": "work"
+  },
+  {
+   "name": "Jotform",
+   "aliases": [
+    "ジョットフォーム"
+   ],
+   "domain": "jotform.com",
+   "category": "work"
+  },
+  {
+   "name": "formrun",
+   "aliases": [
+    "フォームラン"
+   ],
+   "domain": "form.run",
+   "category": "work"
+  },
+  {
+   "name": "SurveyMonkey",
+   "aliases": [
+    "サーベイモンキー"
+   ],
+   "domain": "surveymonkey.com",
+   "category": "work"
+  },
+  {
+   "name": "Questant",
+   "aliases": [
+    "クエスタント"
+   ],
+   "domain": "questant.jp",
+   "category": "work"
+  },
+  {
+   "name": "フォームメーラー",
+   "aliases": [
+    "Formmailer"
+   ],
+   "domain": "form-mailer.jp",
+   "category": "work"
+  },
+  {
+   "name": "Calendly",
+   "aliases": [
+    "カレンドリー"
+   ],
+   "domain": "calendly.com",
+   "category": "work"
+  },
+  {
+   "name": "TimeRex",
+   "aliases": [
+    "タイムレックス"
+   ],
+   "domain": "timerex.net",
+   "category": "work"
+  },
+  {
+   "name": "Spir",
+   "aliases": [],
+   "domain": "spirinc.com",
+   "category": "work"
+  },
+  {
+   "name": "eeasy",
+   "aliases": [],
+   "domain": "eeasy.jp",
+   "category": "work"
+  },
+  {
+   "name": "Jicoo",
+   "aliases": [
+    "ジクー"
+   ],
+   "domain": "jicoo.com",
+   "category": "work"
+  },
+  {
+   "name": "Cal.com",
+   "aliases": [],
+   "domain": "cal.com",
+   "category": "work"
+  },
+  {
+   "name": "TimeTree",
+   "aliases": [
+    "タイムツリー"
+   ],
+   "domain": "timetreeapp.com",
+   "category": "work"
+  },
+  {
+   "name": "Reclaim.ai",
+   "aliases": [
+    "リクレイム"
+   ],
+   "domain": "reclaim.ai",
+   "category": "work"
+  },
+  {
+   "name": "クラウドサイン",
+   "aliases": [
+    "CloudSign"
+   ],
+   "domain": "cloudsign.jp",
+   "category": "work"
+  },
+  {
+   "name": "GMOサイン",
+   "aliases": [
+    "電子印鑑GMOサイン",
+    "GMO Sign"
+   ],
+   "domain": "gmosign.com",
+   "category": "work"
+  },
+  {
+   "name": "DocuSign",
+   "aliases": [
+    "ドキュサイン"
+   ],
+   "domain": "docusign.com",
+   "category": "work"
+  },
+  {
+   "name": "Dropbox Sign",
+   "aliases": [
+    "HelloSign"
+   ],
+   "domain": "sign.dropbox.com",
+   "category": "work"
+  },
+  {
+   "name": "Sansan",
+   "aliases": [
+    "サンサン"
+   ],
+   "domain": "jp.sansan.com",
+   "category": "work"
+  },
+  {
+   "name": "freee会計",
+   "aliases": [
+    "フリー会計",
+    "freee Accounting"
+   ],
+   "domain": "freee.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "freee人事労務",
+   "aliases": [
+    "フリー人事労務"
+   ],
+   "domain": "freee.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "Misoca",
+   "aliases": [
+    "ミソカ"
+   ],
+   "domain": "www.yayoi-kk.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "MakeLeaps",
+   "aliases": [
+    "メイクリープス"
+   ],
+   "domain": "www.makeleaps.com",
+   "category": "work"
+  },
+  {
+   "name": "INVOY",
+   "aliases": [
+    "インボイ"
+   ],
+   "domain": "invoy.jp",
+   "category": "work"
+  },
+  {
+   "name": "楽楽精算",
+   "aliases": [
+    "らくらく精算"
+   ],
+   "domain": "www.rakus.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "ジョブカン",
+   "aliases": [
+    "Jobcan"
+   ],
+   "domain": "jobcan.ne.jp",
+   "category": "work"
+  },
+  {
+   "name": "SmartHR",
+   "aliases": [
+    "スマートHR"
+   ],
+   "domain": "smarthr.jp",
+   "category": "work"
+  },
+  {
+   "name": "KING OF TIME",
+   "aliases": [
+    "キングオブタイム"
+   ],
+   "domain": "kingoftime.jp",
+   "category": "work"
+  },
+  {
+   "name": "カオナビ",
+   "aliases": [
+    "kaonavi"
+   ],
+   "domain": "kaonavi.jp",
+   "category": "work"
+  },
+  {
+   "name": "スマレジ",
+   "aliases": [
+    "Smaregi"
+   ],
+   "domain": "smaregi.jp",
+   "category": "work"
+  },
+  {
+   "name": "kintone",
+   "aliases": [
+    "キントーン"
+   ],
+   "domain": "kintone.cybozu.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "サイボウズ Office",
+   "aliases": [
+    "サイボウズオフィス",
+    "Cybozu Office"
+   ],
+   "domain": "office.cybozu.co.jp",
+   "category": "work"
+  },
+  {
+   "name": "desknet's NEO",
+   "aliases": [
+    "デスクネッツネオ",
+    "デスクネッツ"
+   ],
+   "domain": "desknets.com",
+   "category": "work"
+  },
+  {
+   "name": "LINE WORKS",
+   "aliases": [
+    "ラインワークス"
+   ],
+   "domain": "line-works.com",
+   "category": "work"
+  },
+  {
+   "name": "Talknote",
+   "aliases": [
+    "トークノート"
+   ],
+   "domain": "talknote.com",
+   "category": "work"
+  },
+  {
+   "name": "Webex",
+   "aliases": [
+    "ウェベックス"
+   ],
+   "domain": "webex.com",
+   "category": "work"
+  },
+  {
+   "name": "oVice",
+   "aliases": [
+    "オヴィス"
+   ],
+   "domain": "ovice.com",
+   "category": "work"
+  },
+  {
+   "name": "TeamViewer",
+   "aliases": [
+    "チームビューアー"
+   ],
+   "domain": "teamviewer.com",
+   "category": "work"
+  },
+  {
+   "name": "AnyDesk",
+   "aliases": [
+    "エニーデスク"
+   ],
+   "domain": "anydesk.com",
+   "category": "work"
+  },
+  {
+   "name": "Parallels Desktop",
+   "aliases": [
+    "パラレルスデスクトップ"
+   ],
+   "domain": "parallels.com",
+   "category": "work"
+  },
+  {
+   "name": "Jooto",
+   "aliases": [
+    "ジョートー"
+   ],
+   "domain": "jooto.com",
+   "category": "work"
+  },
+  {
+   "name": "Wrike",
+   "aliases": [],
+   "domain": "wrike.com",
+   "category": "work"
+  },
+  {
+   "name": "monday.com",
+   "aliases": [
+    "マンデードットコム"
+   ],
+   "domain": "monday.com",
+   "category": "work"
+  },
+  {
+   "name": "ClickUp",
+   "aliases": [
+    "クリックアップ"
+   ],
+   "domain": "clickup.com",
+   "category": "work"
+  },
+  {
+   "name": "Jira",
+   "aliases": [
+    "ジラ"
+   ],
+   "domain": "atlassian.com",
+   "category": "work"
+  },
+  {
+   "name": "Smartsheet",
+   "aliases": [
+    "スマートシート"
+   ],
+   "domain": "smartsheet.com",
+   "category": "work"
+  },
+  {
+   "name": "Zoho",
+   "aliases": [
+    "ゾーホー"
+   ],
+   "domain": "zoho.com",
+   "category": "work"
+  },
+  {
+   "name": "TickTick",
+   "aliases": [
+    "ティックティック"
+   ],
+   "domain": "ticktick.com",
+   "category": "work"
+  },
+  {
+   "name": "Any.do",
+   "aliases": [
+    "エニードゥ"
+   ],
+   "domain": "any.do",
+   "category": "work"
+  },
+  {
+   "name": "Goodnotes",
+   "aliases": [
+    "グッドノート"
+   ],
+   "domain": "goodnotes.com",
+   "category": "work"
+  },
+  {
+   "name": "Cosense",
+   "aliases": [
+    "Scrapbox",
+    "スクラップボックス",
+    "コセンス"
+   ],
+   "domain": "scrapbox.io",
+   "category": "work"
+  },
+  {
+   "name": "Roam Research",
+   "aliases": [
+    "ロームリサーチ"
+   ],
+   "domain": "roamresearch.com",
+   "category": "work"
+  },
+  {
+   "name": "Heptabase",
+   "aliases": [
+    "ヘプタベース"
+   ],
+   "domain": "heptabase.com",
+   "category": "work"
+  },
+  {
+   "name": "UpNote",
+   "aliases": [
+    "アップノート"
+   ],
+   "domain": "getupnote.com",
+   "category": "work"
+  },
+  {
+   "name": "Kibela",
+   "aliases": [
+    "キベラ"
+   ],
+   "domain": "kibe.la",
+   "category": "work"
+  },
+  {
+   "name": "DocBase",
+   "aliases": [
+    "ドックベース"
+   ],
+   "domain": "docbase.io",
+   "category": "work"
+  },
+  {
+   "name": "NotePM",
+   "aliases": [
+    "ノートPM"
+   ],
+   "domain": "notepm.jp",
+   "category": "work"
+  },
+  {
+   "name": "HackMD",
+   "aliases": [
+    "ハックMD"
+   ],
+   "domain": "hackmd.io",
+   "category": "work"
+  },
+  {
+   "name": "Toggl Track",
+   "aliases": [
+    "Toggl"
+   ],
+   "domain": "toggl.com",
+   "category": "work"
+  },
+  {
+   "name": "Xmind",
+   "aliases": [
+    "エックスマインド"
+   ],
+   "domain": "xmind.com",
+   "category": "work"
+  },
+  {
+   "name": "MindMeister",
+   "aliases": [
+    "マインドマイスター"
+   ],
+   "domain": "mindmeister.com",
+   "category": "work"
+  },
+  {
+   "name": "Raindrop.io",
+   "aliases": [],
+   "domain": "raindrop.io",
+   "category": "work"
+  },
+  {
+   "name": "Readwise",
+   "aliases": [
+    "リードワイズ"
+   ],
+   "domain": "readwise.io",
+   "category": "work"
+  },
+  {
+   "name": "Zotero",
+   "aliases": [
+    "ゾテロ"
+   ],
+   "domain": "zotero.org",
+   "category": "work"
+  },
+  {
+   "name": "Overleaf",
+   "aliases": [
+    "オーバーリーフ"
+   ],
+   "domain": "overleaf.com",
+   "category": "work"
+  },
+  {
+   "name": "Ulysses",
+   "aliases": [
+    "ユリシーズ"
+   ],
+   "domain": "ulysses.app",
+   "category": "work"
+  },
+  {
+   "name": "ATOK Passport",
+   "aliases": [
+    "ATOK",
+    "エイトック"
+   ],
+   "domain": "atok.com",
+   "category": "work"
+  },
+  {
+   "name": "TextExpander",
+   "aliases": [
+    "テキストエキスパンダー"
+   ],
+   "domain": "textexpander.com",
+   "category": "work"
+  },
+  {
+   "name": "Raycast",
+   "aliases": [
+    "レイキャスト"
+   ],
+   "domain": "raycast.com",
+   "category": "work"
+  },
+  {
+   "name": "Setapp",
+   "aliases": [],
+   "domain": "setapp.com",
+   "category": "work"
+  },
+  {
+   "name": "CleanShot X",
+   "aliases": [
+    "CleanShot",
+    "クリーンショット"
+   ],
+   "domain": "cleanshot.com",
+   "category": "work"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [
+    "ギットラボ"
+   ],
+   "domain": "gitlab.com",
+   "category": "work"
+  },
+  {
+   "name": "Bitbucket",
+   "aliases": [
+    "ビットバケット"
+   ],
+   "domain": "bitbucket.org",
+   "category": "work"
+  },
+  {
+   "name": "JetBrains",
+   "aliases": [
+    "ジェットブレインズ",
+    "All Products Pack"
+   ],
+   "domain": "jetbrains.com",
+   "category": "work"
+  },
+  {
+   "name": "IntelliJ IDEA",
+   "aliases": [
+    "IntelliJ",
+    "インテリJ"
+   ],
+   "domain": "jetbrains.com",
+   "category": "work"
+  },
+  {
+   "name": "PyCharm",
+   "aliases": [
+    "パイチャーム"
+   ],
+   "domain": "jetbrains.com",
+   "category": "work"
+  },
+  {
+   "name": "Apple Developer Program",
+   "aliases": [
+    "Apple Developer",
+    "アップルデベロッパー"
+   ],
+   "domain": "developer.apple.com",
+   "category": "work"
+  },
+  {
+   "name": "TablePlus",
+   "aliases": [
+    "テーブルプラス"
+   ],
+   "domain": "tableplus.com",
+   "category": "work"
+  },
+  {
+   "name": "GitKraken",
+   "aliases": [
+    "ギットクラーケン"
+   ],
+   "domain": "gitkraken.com",
+   "category": "work"
+  },
+  {
+   "name": "ngrok",
+   "aliases": [
+    "エングロック"
+   ],
+   "domain": "ngrok.com",
+   "category": "work"
+  },
+  {
+   "name": "CodeSandbox",
+   "aliases": [
+    "コードサンドボックス"
+   ],
+   "domain": "codesandbox.io",
+   "category": "work"
+  },
+  {
+   "name": "StackBlitz",
+   "aliases": [
+    "スタックブリッツ"
+   ],
+   "domain": "stackblitz.com",
+   "category": "work"
+  },
+  {
+   "name": "Adalo",
+   "aliases": [
+    "アダロ"
+   ],
+   "domain": "adalo.com",
+   "category": "work"
+  },
+  {
+   "name": "FlutterFlow",
+   "aliases": [
+    "フラッターフロー"
+   ],
+   "domain": "flutterflow.io",
+   "category": "work"
+  },
+  {
+   "name": "IFTTT",
+   "aliases": [
+    "イフト"
+   ],
+   "domain": "ifttt.ai",
+   "category": "work"
+  },
+  {
+   "name": "Smallpdf",
+   "aliases": [
+    "スモールPDF"
+   ],
+   "domain": "smallpdf.com",
+   "category": "work"
+  },
+  {
+   "name": "iLovePDF",
+   "aliases": [
+    "アイラブPDF"
+   ],
+   "domain": "ilovepdf.com",
+   "category": "work"
+  },
+  {
+   "name": "PDF Expert",
+   "aliases": [
+    "PDFエキスパート"
+   ],
+   "domain": "pdfexpert.com",
+   "category": "work"
+  },
+  {
+   "name": "Foxit PDF Editor",
+   "aliases": [
+    "Foxit",
+    "フォクシット"
+   ],
+   "domain": "foxit.com",
+   "category": "work"
+  },
+  {
+   "name": "Nitro PDF",
+   "aliases": [
+    "Nitro PDF Pro"
+   ],
+   "domain": "gonitro.com",
+   "category": "work"
+  },
+  {
+   "name": "UPDF",
+   "aliases": [
+    "ユーPDF"
+   ],
+   "domain": "updf.com",
+   "category": "work"
+  },
+  {
+   "name": "Weglot",
+   "aliases": [
+    "ウェグロット"
+   ],
+   "domain": "weglot.com",
+   "category": "work"
+  },
+  {
+   "name": "CyberGhost VPN",
+   "aliases": [
+    "サイバーゴースト",
+    "CyberGhost"
+   ],
+   "domain": "cyberghostvpn.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Private Internet Access",
+   "aliases": [
+    "PIA VPN"
+   ],
+   "domain": "privateinternetaccess.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Proton VPN",
+   "aliases": [
+    "プロトンVPN"
+   ],
+   "domain": "protonvpn.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Mullvad VPN",
+   "aliases": [
+    "Mullvad",
+    "マルバッド"
+   ],
+   "domain": "mullvad.net",
+   "category": "cloud"
+  },
+  {
+   "name": "IPVanish",
+   "aliases": [
+    "アイピーバニッシュ"
+   ],
+   "domain": "ipvanish.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Windscribe",
+   "aliases": [
+    "ウィンドスクライブ"
+   ],
+   "domain": "windscribe.com",
+   "category": "cloud"
+  },
+  {
+   "name": "TunnelBear",
+   "aliases": [
+    "トンネルベア"
+   ],
+   "domain": "tunnelbear.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Hotspot Shield",
+   "aliases": [
+    "ホットスポットシールド"
+   ],
+   "domain": "hotspotshield.com",
+   "category": "cloud"
+  },
+  {
+   "name": "PureVPN",
+   "aliases": [
+    "ピュアVPN"
+   ],
+   "domain": "purevpn.com",
+   "category": "cloud"
+  },
+  {
+   "name": "VyprVPN",
+   "aliases": [],
+   "domain": "vyprvpn.com",
+   "category": "cloud"
+  },
+  {
+   "name": "MillenVPN",
+   "aliases": [
+    "ミレンVPN"
+   ],
+   "domain": "millenvpn.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "hide.me VPN",
+   "aliases": [
+    "hide.me"
+   ],
+   "domain": "hide.me",
+   "category": "cloud"
+  },
+  {
+   "name": "Astrill VPN",
+   "aliases": [
+    "Astrill"
+   ],
+   "domain": "astrill.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Hola VPN",
+   "aliases": [
+    "ホラVPN"
+   ],
+   "domain": "hola.org",
+   "category": "cloud"
+  },
+  {
+   "name": "VPN Unlimited",
+   "aliases": [
+    "KeepSolid VPN Unlimited"
+   ],
+   "domain": "vpnunlimited.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Speedify",
+   "aliases": [
+    "スピーディファイ"
+   ],
+   "domain": "speedify.com",
+   "category": "cloud"
+  },
+  {
+   "name": "X-VPN",
+   "aliases": [],
+   "domain": "xvpn.io",
+   "category": "cloud"
+  },
+  {
+   "name": "Tailscale",
+   "aliases": [
+    "テイルスケール"
+   ],
+   "domain": "tailscale.com",
+   "category": "cloud"
+  },
+  {
+   "name": "WARP+",
+   "aliases": [
+    "1.1.1.1",
+    "Cloudflare WARP"
+   ],
+   "domain": "one.one.one.one",
+   "category": "cloud"
+  },
+  {
+   "name": "AdGuard",
+   "aliases": [
+    "アドガード"
+   ],
+   "domain": "adguard.com",
+   "category": "cloud"
+  },
+  {
+   "name": "NextDNS",
+   "aliases": [],
+   "domain": "nextdns.io",
+   "category": "cloud"
+  },
+  {
+   "name": "ノートン",
+   "aliases": [
+    "Norton",
+    "ノートン360",
+    "Norton 360"
+   ],
+   "domain": "norton.com",
+   "category": "cloud"
+  },
+  {
+   "name": "ウイルスバスター",
+   "aliases": [
+    "ウイルスバスタークラウド",
+    "Virus Buster"
+   ],
+   "domain": "trendmicro.com",
+   "category": "cloud"
+  },
+  {
+   "name": "McAfee",
+   "aliases": [
+    "マカフィー",
+    "McAfee+"
+   ],
+   "domain": "mcafee.com",
+   "category": "cloud"
+  },
+  {
+   "name": "ESET",
+   "aliases": [
+    "イーセット"
+   ],
+   "domain": "eset.com",
+   "category": "cloud"
+  },
+  {
+   "name": "カスペルスキー",
+   "aliases": [
+    "Kaspersky"
+   ],
+   "domain": "kaspersky.co.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "Bitdefender",
+   "aliases": [
+    "ビットディフェンダー"
+   ],
+   "domain": "bitdefender.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Malwarebytes",
+   "aliases": [
+    "マルウェアバイト"
+   ],
+   "domain": "malwarebytes.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Avira",
+   "aliases": [
+    "アビラ"
+   ],
+   "domain": "avira.com",
+   "category": "cloud"
+  },
+  {
+   "name": "F-Secure",
+   "aliases": [
+    "エフセキュア"
+   ],
+   "domain": "f-secure.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Sophos Home",
+   "aliases": [
+    "ソフォスホーム"
+   ],
+   "domain": "home.sophos.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Webroot",
+   "aliases": [
+    "ウェブルート"
+   ],
+   "domain": "webroot.com",
+   "category": "cloud"
+  },
+  {
+   "name": "TotalAV",
+   "aliases": [
+    "トータルAV"
+   ],
+   "domain": "totalav.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Intego",
+   "aliases": [
+    "インテゴ"
+   ],
+   "domain": "intego.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Panda Dome",
+   "aliases": [
+    "パンダドーム"
+   ],
+   "domain": "pandasecurity.com",
+   "category": "cloud"
+  },
+  {
+   "name": "i-フィルター",
+   "aliases": [
+    "iフィルター",
+    "i-FILTER"
+   ],
+   "domain": "www.daj.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "Dashlane",
+   "aliases": [
+    "ダッシュレーン"
+   ],
+   "domain": "dashlane.com",
+   "category": "cloud"
+  },
+  {
+   "name": "RoboForm",
+   "aliases": [
+    "ロボフォーム"
+   ],
+   "domain": "roboform.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Enpass",
+   "aliases": [
+    "エンパス"
+   ],
+   "domain": "enpass.io",
+   "category": "cloud"
+  },
+  {
+   "name": "NordPass",
+   "aliases": [
+    "ノードパス"
+   ],
+   "domain": "nordpass.com",
+   "category": "cloud"
+  },
+  {
+   "name": "mSecure",
+   "aliases": [],
+   "domain": "msecure.com",
+   "category": "cloud"
+  },
+  {
+   "name": "SafeInCloud",
+   "aliases": [],
+   "domain": "safe-in-cloud.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Sync.com",
+   "aliases": [],
+   "domain": "sync.com",
+   "category": "cloud"
+  },
+  {
+   "name": "IDrive",
+   "aliases": [
+    "アイドライブ"
+   ],
+   "domain": "idrive.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Carbonite",
+   "aliases": [
+    "カーボナイト"
+   ],
+   "domain": "carbonite.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Acronis True Image",
+   "aliases": [
+    "アクロニス",
+    "Acronis Cyber Protect Home Office"
+   ],
+   "domain": "acronis.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Icedrive",
+   "aliases": [
+    "アイスドライブ"
+   ],
+   "domain": "icedrive.net",
+   "category": "cloud"
+  },
+  {
+   "name": "Tresorit",
+   "aliases": [
+    "トレゾリット"
+   ],
+   "domain": "tresorit.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Koofr",
+   "aliases": [],
+   "domain": "koofr.eu",
+   "category": "cloud"
+  },
+  {
+   "name": "Jottacloud",
+   "aliases": [
+    "ヨッタクラウド"
+   ],
+   "domain": "jottacloud.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Degoo",
+   "aliases": [
+    "デグー"
+   ],
+   "domain": "degoo.com",
+   "category": "cloud"
+  },
+  {
+   "name": "TeraBox",
+   "aliases": [
+    "テラボックス"
+   ],
+   "domain": "terabox.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Filen",
+   "aliases": [],
+   "domain": "filen.io",
+   "category": "cloud"
+  },
+  {
+   "name": "Internxt",
+   "aliases": [],
+   "domain": "internxt.com",
+   "category": "cloud"
+  },
+  {
+   "name": "NordLocker",
+   "aliases": [
+    "ノードロッカー"
+   ],
+   "domain": "nordlocker.com",
+   "category": "cloud"
+  },
+  {
+   "name": "CrashPlan",
+   "aliases": [
+    "クラッシュプラン"
+   ],
+   "domain": "crashplan.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Livedrive",
+   "aliases": [],
+   "domain": "livedrive.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Arq Backup",
+   "aliases": [
+    "Arq"
+   ],
+   "domain": "arqbackup.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Flickr",
+   "aliases": [
+    "フリッカー",
+    "Flickr Pro"
+   ],
+   "domain": "flickr.com",
+   "category": "cloud"
+  },
+  {
+   "name": "SmugMug",
+   "aliases": [
+    "スマグマグ"
+   ],
+   "domain": "smugmug.com",
+   "category": "cloud"
+  },
+  {
+   "name": "家族アルバム みてね",
+   "aliases": [
+    "みてね",
+    "みてねプレミアム",
+    "Mitene"
+   ],
+   "domain": "mitene.us",
+   "category": "cloud"
+  },
+  {
+   "name": "Ente Photos",
+   "aliases": [
+    "Ente"
+   ],
+   "domain": "ente.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Mylio Photos",
+   "aliases": [
+    "Mylio"
+   ],
+   "domain": "mylio.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Fastmail",
+   "aliases": [
+    "ファストメール"
+   ],
+   "domain": "fastmail.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Tuta",
+   "aliases": [
+    "Tutanota",
+    "トゥータ"
+   ],
+   "domain": "tuta.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Posteo",
+   "aliases": [],
+   "domain": "posteo.de",
+   "category": "cloud"
+  },
+  {
+   "name": "StartMail",
+   "aliases": [],
+   "domain": "startmail.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Spark Mail",
+   "aliases": [
+    "Spark メール"
+   ],
+   "domain": "sparkmailapp.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Canary Mail",
+   "aliases": [],
+   "domain": "canarymail.io",
+   "category": "cloud"
+  },
+  {
+   "name": "SimpleLogin",
+   "aliases": [],
+   "domain": "simplelogin.io",
+   "category": "cloud"
+  },
+  {
+   "name": "addy.io",
+   "aliases": [
+    "AnonAddy"
+   ],
+   "domain": "addy.io",
+   "category": "cloud"
+  },
+  {
+   "name": "Zoho Mail",
+   "aliases": [
+    "ゾーホーメール"
+   ],
+   "domain": "www.zoho.com",
+   "category": "cloud"
+  },
+  {
+   "name": "エックスサーバー",
+   "aliases": [
+    "Xserver",
+    "エックスサーバ"
+   ],
+   "domain": "www.xserver.ne.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "XServer VPS",
+   "aliases": [
+    "エックスサーバーVPS"
+   ],
+   "domain": "vps.xserver.ne.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "Xserverドメイン",
+   "aliases": [
+    "エックスサーバードメイン"
+   ],
+   "domain": "www.xdomain.ne.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "シンレンタルサーバー",
+   "aliases": [
+    "シンサーバー"
+   ],
+   "domain": "www.shin-server.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "ConoHa",
+   "aliases": [
+    "ConoHa WING",
+    "ConoHa VPS"
+   ],
+   "domain": "www.conoha.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "さくらのレンタルサーバ",
+   "aliases": [
+    "さくらのレンタルサーバー"
+   ],
+   "domain": "rs.sakura.ad.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "さくらのVPS",
+   "aliases": [],
+   "domain": "vps.sakura.ad.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "さくらのクラウド",
+   "aliases": [],
+   "domain": "cloud.sakura.ad.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "ロリポップ!",
+   "aliases": [
+    "ロリポップ",
+    "Lolipop"
+   ],
+   "domain": "lolipop.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "ムームードメイン",
+   "aliases": [
+    "muumuu-domain"
+   ],
+   "domain": "muumuu-domain.com",
+   "category": "cloud"
+  },
+  {
+   "name": "お名前.com",
+   "aliases": [
+    "お名前ドットコム",
+    "onamae.com"
+   ],
+   "domain": "www.onamae.com",
+   "category": "cloud"
+  },
+  {
+   "name": "heteml",
+   "aliases": [
+    "ヘテムル"
+   ],
+   "domain": "heteml.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "ColorfulBox",
+   "aliases": [
+    "カラフルボックス"
+   ],
+   "domain": "colorfulbox.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "mixhost",
+   "aliases": [
+    "ミックスホスト"
+   ],
+   "domain": "mixhost.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "ABLENET",
+   "aliases": [
+    "エイブルネット"
+   ],
+   "domain": "www.ablenet.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "KAGOYA",
+   "aliases": [
+    "カゴヤ",
+    "カゴヤ・ジャパン"
+   ],
+   "domain": "www.kagoya.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "CORESERVER",
+   "aliases": [
+    "コアサーバー"
+   ],
+   "domain": "www.coreserver.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "XREA",
+   "aliases": [
+    "エクスリア"
+   ],
+   "domain": "www.xrea.com",
+   "category": "cloud"
+  },
+  {
+   "name": "バリュードメイン",
+   "aliases": [
+    "Value-Domain",
+    "VALUE DOMAIN"
+   ],
+   "domain": "www.value-domain.com",
+   "category": "cloud"
+  },
+  {
+   "name": "IDCFクラウド",
+   "aliases": [
+    "IDCF Cloud"
+   ],
+   "domain": "www.idcf.jp",
+   "category": "cloud"
+  },
+  {
+   "name": "GoDaddy",
+   "aliases": [
+    "ゴーダディ"
+   ],
+   "domain": "godaddy.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Namecheap",
+   "aliases": [
+    "ネームチープ"
+   ],
+   "domain": "namecheap.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Cloudflare",
+   "aliases": [
+    "クラウドフレア"
+   ],
+   "domain": "cloudflare.com",
+   "category": "cloud"
+  },
+  {
+   "name": "DigitalOcean",
+   "aliases": [
+    "デジタルオーシャン"
+   ],
+   "domain": "digitalocean.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Linode",
+   "aliases": [
+    "リノード",
+    "Akamai Cloud"
+   ],
+   "domain": "linode.com",
+   "category": "cloud"
+  },
+  {
+   "name": "AWS",
+   "aliases": [
+    "Amazon Web Services",
+    "アマゾンウェブサービス"
+   ],
+   "domain": "aws.amazon.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Google Cloud",
+   "aliases": [
+    "GCP",
+    "グーグルクラウド"
+   ],
+   "domain": "cloud.google.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Microsoft Azure",
+   "aliases": [
+    "アジュール"
+   ],
+   "domain": "azure.microsoft.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Netlify",
+   "aliases": [
+    "ネットリファイ"
+   ],
+   "domain": "netlify.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Heroku",
+   "aliases": [
+    "ヘロク"
+   ],
+   "domain": "heroku.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Fly.io",
+   "aliases": [],
+   "domain": "fly.io",
+   "category": "cloud"
+  },
+  {
+   "name": "Supabase",
+   "aliases": [
+    "スーパーベース"
+   ],
+   "domain": "supabase.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Firebase",
+   "aliases": [
+    "ファイアベース"
+   ],
+   "domain": "firebase.google.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Hostinger",
+   "aliases": [
+    "ホスティンガー"
+   ],
+   "domain": "hostinger.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Bluehost",
+   "aliases": [
+    "ブルーホスト"
+   ],
+   "domain": "bluehost.com",
+   "category": "cloud"
+  },
+  {
+   "name": "SiteGround",
+   "aliases": [
+    "サイトグラウンド"
+   ],
+   "domain": "siteground.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Kinsta",
+   "aliases": [
+    "キンスタ"
+   ],
+   "domain": "kinsta.com",
+   "category": "cloud"
+  },
+  {
+   "name": "WP Engine",
+   "aliases": [],
+   "domain": "wpengine.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Hetzner",
+   "aliases": [
+    "ヘッツナー"
+   ],
+   "domain": "hetzner.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Porkbun",
+   "aliases": [],
+   "domain": "porkbun.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Gandi",
+   "aliases": [
+    "ガンディ"
+   ],
+   "domain": "gandi.net",
+   "category": "cloud"
+  },
+  {
+   "name": "Neocities",
+   "aliases": [
+    "ネオシティーズ"
+   ],
+   "domain": "neocities.org",
+   "category": "cloud"
+  },
+  {
+   "name": "Docker",
+   "aliases": [
+    "ドッカー",
+    "Docker Pro"
+   ],
+   "domain": "docker.com",
+   "category": "cloud"
+  },
+  {
+   "name": "Prime Gaming",
+   "aliases": [
+    "プライムゲーミング"
+   ],
+   "domain": "gaming.amazon.com",
+   "category": "game"
+  },
+  {
+   "name": "Viveport Infinity",
+   "aliases": [
+    "Viveport",
+    "バイブポート"
+   ],
+   "domain": "viveport.com",
+   "category": "game"
+  },
+  {
+   "name": "Boosteroid",
+   "aliases": [
+    "ブースターロイド"
+   ],
+   "domain": "boosteroid.com",
+   "category": "game"
+  },
+  {
+   "name": "Antstream Arcade",
+   "aliases": [
+    "Antstream"
+   ],
+   "domain": "antstream.com",
+   "category": "game"
+  },
+  {
+   "name": "GTA+",
+   "aliases": [
+    "GTAプラス"
+   ],
+   "domain": "rockstargames.com",
+   "category": "game"
+  },
+  {
+   "name": "World of Warcraft",
+   "aliases": [
+    "ワールド・オブ・ウォークラフト"
+   ],
+   "domain": "worldofwarcraft.blizzard.com",
+   "category": "game"
+  },
+  {
+   "name": "ESO Plus",
+   "aliases": [
+    "エルダー・スクロールズ・オンライン",
+    "The Elder Scrolls Online"
+   ],
+   "domain": "elderscrollsonline.com",
+   "category": "game"
+  },
+  {
+   "name": "ファンタシースターオンライン2 ニュージェネシス",
+   "aliases": [
+    "PSO2",
+    "PSO2NGS"
+   ],
+   "domain": "pso2.jp",
+   "category": "game"
+  },
+  {
+   "name": "黒い砂漠",
+   "aliases": [
+    "Black Desert",
+    "黒い砂漠オンライン"
+   ],
+   "domain": "blackdesert.pearlabyss.com",
+   "category": "game"
+  },
+  {
+   "name": "ラグナロクオンライン",
+   "aliases": [
+    "Ragnarok Online"
+   ],
+   "domain": "ragnarokonline.gungho.jp",
+   "category": "game"
+  },
+  {
+   "name": "ファイナルファンタジーXI",
+   "aliases": [
+    "FF11",
+    "FFXI"
+   ],
+   "domain": "www.playonline.com",
+   "category": "game"
+  },
+  {
+   "name": "マビノギ",
+   "aliases": [
+    "Mabinogi"
+   ],
+   "domain": "mabinogi.nexon.co.jp",
+   "category": "game"
+  },
+  {
+   "name": "RuneScape",
+   "aliases": [
+    "ルーンスケープ",
+    "Old School RuneScape"
+   ],
+   "domain": "runescape.com",
+   "category": "game"
+  },
+  {
+   "name": "EVE Online",
+   "aliases": [
+    "イブオンライン"
+   ],
+   "domain": "eveonline.com",
+   "category": "game"
+  },
+  {
+   "name": "Albion Online",
+   "aliases": [
+    "アルビオンオンライン"
+   ],
+   "domain": "albiononline.com",
+   "category": "game"
+  },
+  {
+   "name": "Ultima Online",
+   "aliases": [
+    "ウルティマオンライン"
+   ],
+   "domain": "uo.com",
+   "category": "game"
+  },
+  {
+   "name": "Second Life",
+   "aliases": [
+    "セカンドライフ"
+   ],
+   "domain": "secondlife.com",
+   "category": "game"
+  },
+  {
+   "name": "VRChat Plus",
+   "aliases": [
+    "VRChat",
+    "VRChat+"
+   ],
+   "domain": "vrchat.com",
+   "category": "game"
+  },
+  {
+   "name": "Rec Room",
+   "aliases": [
+    "レックルーム",
+    "Rec Room Plus"
+   ],
+   "domain": "recroom.com",
+   "category": "game"
+  },
+  {
+   "name": "モンスターストライク",
+   "aliases": [
+    "モンスト",
+    "モンパス"
+   ],
+   "domain": "www.monster-strike.com",
+   "category": "game"
+  },
+  {
+   "name": "パズル&ドラゴンズ",
+   "aliases": [
+    "パズドラ"
+   ],
+   "domain": "pad.gungho.jp",
+   "category": "game"
+  },
+  {
+   "name": "ポケモンGO",
+   "aliases": [
+    "Pokémon GO",
+    "ポケGO"
+   ],
+   "domain": "pokemongo.com",
+   "category": "game"
+  },
+  {
+   "name": "Pokémon HOME",
+   "aliases": [
+    "ポケモンホーム",
+    "ポケモンHOME"
+   ],
+   "domain": "home.pokemon.com",
+   "category": "game"
+  },
+  {
+   "name": "ポケモンスリープ",
+   "aliases": [
+    "Pokémon Sleep",
+    "ポケスリ"
+   ],
+   "domain": "www.pokemonsleep.net",
+   "category": "game"
+  },
+  {
+   "name": "原神",
+   "aliases": [
+    "Genshin Impact",
+    "空月の祝福"
+   ],
+   "domain": "genshin.hoyoverse.com",
+   "category": "game"
+  },
+  {
+   "name": "崩壊：スターレイル",
+   "aliases": [
+    "スターレイル",
+    "スタレ",
+    "Honkai: Star Rail"
+   ],
+   "domain": "hsr.hoyoverse.com",
+   "category": "game"
+  },
+  {
+   "name": "ゼンレスゾーンゼロ",
+   "aliases": [
+    "ゼンゼロ",
+    "Zenless Zone Zero"
+   ],
+   "domain": "zenless.hoyoverse.com",
+   "category": "game"
+  },
+  {
+   "name": "ブルーアーカイブ",
+   "aliases": [
+    "ブルアカ",
+    "Blue Archive"
+   ],
+   "domain": "bluearchive.jp",
+   "category": "game"
+  },
+  {
+   "name": "ウマ娘 プリティーダービー",
+   "aliases": [
+    "ウマ娘"
+   ],
+   "domain": "umamusume.jp",
+   "category": "game"
+  },
+  {
+   "name": "プロジェクトセカイ",
+   "aliases": [
+    "プロセカ",
+    "カラフルパス"
+   ],
+   "domain": "pjsekai.sega.jp",
+   "category": "game"
+  },
+  {
+   "name": "e-amusement",
+   "aliases": [
+    "イーアミューズメント",
+    "e-amusement basic course"
+   ],
+   "domain": "p.eagate.573.jp",
+   "category": "game"
+  },
+  {
+   "name": "天鳳",
+   "aliases": [
+    "Tenhou",
+    "てんほう"
+   ],
+   "domain": "tenhou.net",
+   "category": "game"
+  },
+  {
+   "name": "Maru-Jan",
+   "aliases": [
+    "マルジャン"
+   ],
+   "domain": "www.maru-jan.com",
+   "category": "game"
+  },
+  {
+   "name": "将棋ウォーズ",
+   "aliases": [
+    "Shogi Wars"
+   ],
+   "domain": "shogiwars.heroz.jp",
+   "category": "game"
+  },
+  {
+   "name": "Chess.com",
+   "aliases": [
+    "チェスドットコム"
+   ],
+   "domain": "chess.com",
+   "category": "game"
+  },
+  {
+   "name": "Board Game Arena",
+   "aliases": [
+    "ボードゲームアリーナ",
+    "BGA"
+   ],
+   "domain": "boardgamearena.com",
+   "category": "game"
+  },
+  {
+   "name": "Roll20",
+   "aliases": [
+    "ロール20"
+   ],
+   "domain": "roll20.net",
+   "category": "game"
+  },
+  {
+   "name": "D&D Beyond",
+   "aliases": [
+    "DNDビヨンド"
+   ],
+   "domain": "dndbeyond.com",
+   "category": "game"
+  },
+  {
+   "name": "GameWith",
+   "aliases": [
+    "ゲームウィズ",
+    "GameWithプレミアム"
+   ],
+   "domain": "gamewith.jp",
+   "category": "game"
+  },
+  {
+   "name": "FACEIT",
+   "aliases": [
+    "フェイスイット"
+   ],
+   "domain": "faceit.com",
+   "category": "game"
+  },
+  {
+   "name": "Nexus Mods",
+   "aliases": [
+    "ネクサスモッズ"
+   ],
+   "domain": "nexusmods.com",
+   "category": "game"
+  },
+  {
+   "name": "コストコ",
+   "aliases": [
+    "Costco"
+   ],
+   "domain": "costco.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "Pontaパス",
+   "aliases": [
+    "ポンタパス",
+    "auスマートパスプレミアム"
+   ],
+   "domain": "pass.auone.jp",
+   "category": "other"
+  },
+  {
+   "name": "Wolt+",
+   "aliases": [
+    "ウォルトプラス",
+    "Wolt Plus"
+   ],
+   "domain": "wolt.com",
+   "category": "other"
+  },
+  {
+   "name": "Oisix",
+   "aliases": [
+    "オイシックス",
+    "Kit Oisix"
+   ],
+   "domain": "oisix.com",
+   "category": "other"
+  },
+  {
+   "name": "大地を守る会",
+   "aliases": [],
+   "domain": "takuhai.daichi-m.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "らでぃっしゅぼーや",
+   "aliases": [
+    "ラディッシュボーヤ"
+   ],
+   "domain": "www.radishbo-ya.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "パルシステム",
+   "aliases": [
+    "PAL SYSTEM"
+   ],
+   "domain": "www.pal-system.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "コープデリ",
+   "aliases": [
+    "CO-OPデリ"
+   ],
+   "domain": "www.coopdeli.jp",
+   "category": "other"
+  },
+  {
+   "name": "おうちコープ",
+   "aliases": [],
+   "domain": "www.ouchi.coop",
+   "category": "other"
+  },
+  {
+   "name": "生活クラブ",
+   "aliases": [
+    "生活クラブ生協"
+   ],
+   "domain": "seikatsuclub.coop",
+   "category": "other"
+  },
+  {
+   "name": "ヨシケイ",
+   "aliases": [
+    "Yoshikei"
+   ],
+   "domain": "yoshikei-dvlp.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ワタミの宅食",
+   "aliases": [
+    "ワタミ宅食"
+   ],
+   "domain": "www.watami-takushoku.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "三ツ星ファーム",
+   "aliases": [
+    "三つ星ファーム"
+   ],
+   "domain": "mitsuboshifarm.jp",
+   "category": "other"
+  },
+  {
+   "name": "マッスルデリ",
+   "aliases": [
+    "Muscle Deli"
+   ],
+   "domain": "muscledeli.jp",
+   "category": "other"
+  },
+  {
+   "name": "GREEN SPOON",
+   "aliases": [
+    "グリーンスプーン"
+   ],
+   "domain": "greenspoon.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "BASE FOOD",
+   "aliases": [
+    "ベースフード",
+    "BASE BREAD",
+    "ベースブレッド"
+   ],
+   "domain": "basefood.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "食宅便",
+   "aliases": [
+    "しょくたくびん"
+   ],
+   "domain": "www.shokutakubin.com",
+   "category": "other"
+  },
+  {
+   "name": "ウェルネスダイニング",
+   "aliases": [
+    "Wellness Dining"
+   ],
+   "domain": "www.wellness-dining.com",
+   "category": "other"
+  },
+  {
+   "name": "つくりおき.jp",
+   "aliases": [
+    "つくりおきjp"
+   ],
+   "domain": "tsukurioki.jp",
+   "category": "other"
+  },
+  {
+   "name": "坂ノ途中",
+   "aliases": [
+    "坂の途中"
+   ],
+   "domain": "www.on-the-slope.com",
+   "category": "other"
+  },
+  {
+   "name": "食べチョク",
+   "aliases": [
+    "Tabechoku"
+   ],
+   "domain": "www.tabechoku.com",
+   "category": "other"
+  },
+  {
+   "name": "ポケットマルシェ",
+   "aliases": [
+    "ポケマル"
+   ],
+   "domain": "poke-m.com",
+   "category": "other"
+  },
+  {
+   "name": "snaq.me",
+   "aliases": [
+    "スナックミー"
+   ],
+   "domain": "snaq.me",
+   "category": "other"
+  },
+  {
+   "name": "PostCoffee",
+   "aliases": [
+    "ポストコーヒー"
+   ],
+   "domain": "postcoffee.co",
+   "category": "other"
+  },
+  {
+   "name": "ブルーボトルコーヒー",
+   "aliases": [
+    "Blue Bottle Coffee"
+   ],
+   "domain": "store.bluebottlecoffee.jp",
+   "category": "other"
+  },
+  {
+   "name": "ネスプレッソ",
+   "aliases": [
+    "Nespresso"
+   ],
+   "domain": "www.nespresso.com",
+   "category": "other"
+  },
+  {
+   "name": "KIRIN HOME TAP",
+   "aliases": [
+    "キリンホームタップ",
+    "ホームタップ"
+   ],
+   "domain": "hometap.kirin.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "パンフォーユー",
+   "aliases": [
+    "Pan&",
+    "pan for you"
+   ],
+   "domain": "panforyou.jp",
+   "category": "other"
+  },
+  {
+   "name": "Huel",
+   "aliases": [
+    "ヒュエル"
+   ],
+   "domain": "huel.com",
+   "category": "other"
+  },
+  {
+   "name": "KURAND",
+   "aliases": [
+    "クランド"
+   ],
+   "domain": "kurand.jp",
+   "category": "other"
+  },
+  {
+   "name": "PETOKOTO FOODS",
+   "aliases": [
+    "ペトコトフーズ"
+   ],
+   "domain": "foods.petokoto.com",
+   "category": "other"
+  },
+  {
+   "name": "クックパッド",
+   "aliases": [
+    "cookpad",
+    "クックパッドプレミアム"
+   ],
+   "domain": "cookpad.com",
+   "category": "other"
+  },
+  {
+   "name": "DELISH KITCHEN",
+   "aliases": [
+    "デリッシュキッチン",
+    "デリッシュキッチンプレミアム"
+   ],
+   "domain": "delishkitchen.tv",
+   "category": "other"
+  },
+  {
+   "name": "クラシル",
+   "aliases": [
+    "kurashiru",
+    "クラシルプレミアム"
+   ],
+   "domain": "www.kurashiru.com",
+   "category": "other"
+  },
+  {
+   "name": "プレミアムウォーター",
+   "aliases": [
+    "PREMIUM WATER"
+   ],
+   "domain": "premium-water.net",
+   "category": "other"
+  },
+  {
+   "name": "コスモウォーター",
+   "aliases": [
+    "COSMO WATER"
+   ],
+   "domain": "www.cosmowater.com",
+   "category": "other"
+  },
+  {
+   "name": "フレシャス",
+   "aliases": [
+    "FRECIOUS",
+    "エブリィフレシャス"
+   ],
+   "domain": "www.frecious.jp",
+   "category": "other"
+  },
+  {
+   "name": "アクアクララ",
+   "aliases": [
+    "AQUACLARA"
+   ],
+   "domain": "www.aquaclara.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "クリクラ",
+   "aliases": [
+    "CreCla"
+   ],
+   "domain": "www.crecla.jp",
+   "category": "other"
+  },
+  {
+   "name": "アルピナウォーター",
+   "aliases": [],
+   "domain": "www.alpina-water.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ウォータースタンド",
+   "aliases": [
+    "WaterStand"
+   ],
+   "domain": "waterstand.jp",
+   "category": "other"
+  },
+  {
+   "name": "ハミングウォーター",
+   "aliases": [],
+   "domain": "humming-water.com",
+   "category": "other"
+  },
+  {
+   "name": "ワンウェイウォーター",
+   "aliases": [],
+   "domain": "onewaywater.com",
+   "category": "other"
+  },
+  {
+   "name": "エニタイムフィットネス",
+   "aliases": [
+    "Anytime Fitness"
+   ],
+   "domain": "www.anytimefitness.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "chocoZAP",
+   "aliases": [
+    "チョコザップ",
+    "ちょこざっぷ"
+   ],
+   "domain": "chocozap.jp",
+   "category": "other"
+  },
+  {
+   "name": "RIZAP",
+   "aliases": [
+    "ライザップ"
+   ],
+   "domain": "www.rizap.jp",
+   "category": "other"
+  },
+  {
+   "name": "ゴールドジム",
+   "aliases": [
+    "Gold's Gym"
+   ],
+   "domain": "www.goldsgym.jp",
+   "category": "other"
+  },
+  {
+   "name": "ティップネス",
+   "aliases": [
+    "TIPNESS"
+   ],
+   "domain": "tipness.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "セントラルスポーツ",
+   "aliases": [
+    "セントラルフィットネスクラブ"
+   ],
+   "domain": "www.central.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "スポーツクラブ ルネサンス",
+   "aliases": [
+    "ルネサンススポーツクラブ"
+   ],
+   "domain": "www.s-re.jp",
+   "category": "other"
+  },
+  {
+   "name": "JOYFIT",
+   "aliases": [
+    "ジョイフィット",
+    "JOYFIT24"
+   ],
+   "domain": "joyfit.jp",
+   "category": "other"
+  },
+  {
+   "name": "FIT365",
+   "aliases": [
+    "フィット365"
+   ],
+   "domain": "fit365.jp",
+   "category": "other"
+  },
+  {
+   "name": "ホットヨガスタジオLAVA",
+   "aliases": [
+    "ホットヨガLAVA",
+    "ヨガスタジオラバ"
+   ],
+   "domain": "yoga-lava.com",
+   "category": "other"
+  },
+  {
+   "name": "ホットヨガスタジオ カルド",
+   "aliases": [
+    "ホットヨガカルド"
+   ],
+   "domain": "hotyoga-caldo.com",
+   "category": "other"
+  },
+  {
+   "name": "FEELCYCLE",
+   "aliases": [
+    "フィールサイクル"
+   ],
+   "domain": "www.feelcycle.com",
+   "category": "other"
+  },
+  {
+   "name": "b-monster",
+   "aliases": [
+    "ビーモンスター"
+   ],
+   "domain": "www.b-monster.jp",
+   "category": "other"
+  },
+  {
+   "name": "メガロス",
+   "aliases": [
+    "MEGALOS"
+   ],
+   "domain": "www.megalos.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ジェクサー",
+   "aliases": [
+    "JEXER"
+   ],
+   "domain": "www.jexer.jp",
+   "category": "other"
+  },
+  {
+   "name": "スポーツクラブNAS",
+   "aliases": [
+    "NASスポーツクラブ"
+   ],
+   "domain": "www.nas-club.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "スタジオ・ヨギー",
+   "aliases": [
+    "studio yoggy",
+    "スタジオヨギー"
+   ],
+   "domain": "www.studio-yoggy.com",
+   "category": "other"
+  },
+  {
+   "name": "ピラティスK",
+   "aliases": [
+    "pilates K"
+   ],
+   "domain": "pilates-k.jp",
+   "category": "other"
+  },
+  {
+   "name": "Rintosull",
+   "aliases": [
+    "リントスル"
+   ],
+   "domain": "rintosull.jp",
+   "category": "other"
+  },
+  {
+   "name": "24/7Workout",
+   "aliases": [
+    "247ワークアウト"
+   ],
+   "domain": "247-sports.jp",
+   "category": "other"
+  },
+  {
+   "name": "ライザップゴルフ",
+   "aliases": [
+    "RIZAP GOLF"
+   ],
+   "domain": "www.rizap-golf.jp",
+   "category": "other"
+  },
+  {
+   "name": "ステップゴルフ",
+   "aliases": [
+    "STEP GOLF"
+   ],
+   "domain": "stepgolf.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "JUMP ONE",
+   "aliases": [
+    "ジャンプワン"
+   ],
+   "domain": "www.jumpone.jp",
+   "category": "other"
+  },
+  {
+   "name": "LEAN BODY",
+   "aliases": [
+    "リーンボディ"
+   ],
+   "domain": "lean-body.jp",
+   "category": "other"
+  },
+  {
+   "name": "SOELU",
+   "aliases": [
+    "ソエル"
+   ],
+   "domain": "soelu.com",
+   "category": "other"
+  },
+  {
+   "name": "BeatFit",
+   "aliases": [
+    "ビートフィット"
+   ],
+   "domain": "beatfit.jp",
+   "category": "other"
+  },
+  {
+   "name": "Apple Fitness+",
+   "aliases": [
+    "アップルフィットネスプラス"
+   ],
+   "domain": "apple.com",
+   "category": "other"
+  },
+  {
+   "name": "Zwift",
+   "aliases": [
+    "ズイフト"
+   ],
+   "domain": "zwift.com",
+   "category": "other"
+  },
+  {
+   "name": "FiNC",
+   "aliases": [
+    "フィンク",
+    "FiNCプレミアム"
+   ],
+   "domain": "finc.com",
+   "category": "other"
+  },
+  {
+   "name": "あすけん",
+   "aliases": [
+    "asken",
+    "あすけんプレミアム"
+   ],
+   "domain": "www.asken.jp",
+   "category": "other"
+  },
+  {
+   "name": "カロミル",
+   "aliases": [
+    "Calomeal"
+   ],
+   "domain": "calomeal.com",
+   "category": "other"
+  },
+  {
+   "name": "Noom",
+   "aliases": [
+    "ヌーム"
+   ],
+   "domain": "noom.com",
+   "category": "other"
+  },
+  {
+   "name": "MyFitnessPal",
+   "aliases": [
+    "マイフィットネスパル"
+   ],
+   "domain": "myfitnesspal.com",
+   "category": "other"
+  },
+  {
+   "name": "Fitbod",
+   "aliases": [
+    "フィットボッド"
+   ],
+   "domain": "fitbod.me",
+   "category": "other"
+  },
+  {
+   "name": "Freeletics",
+   "aliases": [
+    "フリーレティクス"
+   ],
+   "domain": "freeletics.com",
+   "category": "other"
+  },
+  {
+   "name": "Centr",
+   "aliases": [
+    "セントル"
+   ],
+   "domain": "centr.com",
+   "category": "other"
+  },
+  {
+   "name": "Oura",
+   "aliases": [
+    "オーラリング",
+    "Oura Ring"
+   ],
+   "domain": "ouraring.com",
+   "category": "other"
+  },
+  {
+   "name": "Garmin Connect+",
+   "aliases": [
+    "ガーミンコネクトプラス"
+   ],
+   "domain": "connect.garmin.com",
+   "category": "other"
+  },
+  {
+   "name": "TrainingPeaks",
+   "aliases": [
+    "トレーニングピークス"
+   ],
+   "domain": "trainingpeaks.com",
+   "category": "other"
+  },
+  {
+   "name": "Komoot",
+   "aliases": [
+    "コモート"
+   ],
+   "domain": "komoot.com",
+   "category": "other"
+  },
+  {
+   "name": "YAMAP",
+   "aliases": [
+    "ヤマップ",
+    "YAMAPプレミアム"
+   ],
+   "domain": "yamap.com",
+   "category": "other"
+  },
+  {
+   "name": "ヤマレコ",
+   "aliases": [
+    "Yamareco"
+   ],
+   "domain": "www.yamareco.com",
+   "category": "other"
+  },
+  {
+   "name": "Insight Timer",
+   "aliases": [
+    "インサイトタイマー"
+   ],
+   "domain": "insighttimer.com",
+   "category": "other"
+  },
+  {
+   "name": "Meditopia",
+   "aliases": [
+    "メディトピア"
+   ],
+   "domain": "meditopia.com",
+   "category": "other"
+  },
+  {
+   "name": "Awarefy",
+   "aliases": [
+    "アウェアファイ"
+   ],
+   "domain": "www.awarefy.com",
+   "category": "other"
+  },
+  {
+   "name": "ルナルナ",
+   "aliases": [
+    "LunaLuna"
+   ],
+   "domain": "sp.lnln.jp",
+   "category": "other"
+  },
+  {
+   "name": "Flo",
+   "aliases": [
+    "Flo Health"
+   ],
+   "domain": "flo.health",
+   "category": "other"
+  },
+  {
+   "name": "Yazio",
+   "aliases": [
+    "ヤジオ"
+   ],
+   "domain": "yazio.com",
+   "category": "other"
+  },
+  {
+   "name": "Lifesum",
+   "aliases": [
+    "ライフサム"
+   ],
+   "domain": "lifesum.com",
+   "category": "other"
+  },
+  {
+   "name": "Fastic",
+   "aliases": [
+    "ファスティック"
+   ],
+   "domain": "fastic.com",
+   "category": "other"
+  },
+  {
+   "name": "Withings+",
+   "aliases": [
+    "ウィジングズ",
+    "Withings"
+   ],
+   "domain": "withings.com",
+   "category": "other"
+  },
+  {
+   "name": "Runkeeper",
+   "aliases": [
+    "ランキーパー"
+   ],
+   "domain": "runkeeper.com",
+   "category": "other"
+  },
+  {
+   "name": "Rouvy",
+   "aliases": [
+    "ルーヴィ"
+   ],
+   "domain": "rouvy.com",
+   "category": "other"
+  },
+  {
+   "name": "TrainerRoad",
+   "aliases": [
+    "トレーナーロード"
+   ],
+   "domain": "trainerroad.com",
+   "category": "other"
+  },
+  {
+   "name": "MySwimPro",
+   "aliases": [
+    "マイスイムプロ"
+   ],
+   "domain": "myswimpro.com",
+   "category": "other"
+  },
+  {
+   "name": "Asana Rebel",
+   "aliases": [
+    "アサナレベル"
+   ],
+   "domain": "asanarebel.com",
+   "category": "other"
+  },
+  {
+   "name": "Runna",
+   "aliases": [],
+   "domain": "runna.com",
+   "category": "other"
+  },
+  {
+   "name": "cotree",
+   "aliases": [
+    "コトリー"
+   ],
+   "domain": "cotree.jp",
+   "category": "other"
+  },
+  {
+   "name": "Les Mills+",
+   "aliases": [
+    "レズミルズプラス"
+   ],
+   "domain": "lesmills.com",
+   "category": "other"
+  },
+  {
+   "name": "AllTrails",
+   "aliases": [
+    "オールトレイルズ"
+   ],
+   "domain": "alltrails.com",
+   "category": "other"
+  },
+  {
+   "name": "Sworkit",
+   "aliases": [
+    "スワーキット"
+   ],
+   "domain": "sworkit.com",
+   "category": "other"
+  },
+  {
+   "name": "JEFIT",
+   "aliases": [
+    "ジェフィット"
+   ],
+   "domain": "jefit.com",
+   "category": "other"
+  },
+  {
+   "name": "Hevy",
+   "aliases": [],
+   "domain": "hevyapp.com",
+   "category": "other"
+  },
+  {
+   "name": "Wahoo X",
+   "aliases": [
+    "ワフーX",
+    "Wahoo SYSTM"
+   ],
+   "domain": "wahoofitness.com",
+   "category": "other"
+  },
+  {
+   "name": "Cronometer",
+   "aliases": [
+    "クロノメーター"
+   ],
+   "domain": "cronometer.com",
+   "category": "other"
+  },
+  {
+   "name": "Carb Manager",
+   "aliases": [
+    "カーブマネージャー"
+   ],
+   "domain": "carbmanager.com",
+   "category": "other"
+  },
+  {
+   "name": "MapMyRun",
+   "aliases": [
+    "マップマイラン"
+   ],
+   "domain": "mapmyrun.com",
+   "category": "other"
+  },
+  {
+   "name": "Ride with GPS",
+   "aliases": [
+    "ライドウィズGPS"
+   ],
+   "domain": "ridewithgps.com",
+   "category": "other"
+  },
+  {
+   "name": "クリニックフォア",
+   "aliases": [
+    "CLINIC FOR",
+    "クリニックフォアグループ"
+   ],
+   "domain": "www.clinicfor.life",
+   "category": "other"
+  },
+  {
+   "name": "DMMオンラインクリニック",
+   "aliases": [
+    "DMMクリニック"
+   ],
+   "domain": "clinic.dmm.com",
+   "category": "other"
+  },
+  {
+   "name": "スマルナ",
+   "aliases": [
+    "smaluna"
+   ],
+   "domain": "smaluna.com",
+   "category": "other"
+  },
+  {
+   "name": "メデリピル",
+   "aliases": [
+    "Mederi Pill"
+   ],
+   "domain": "mederi.jp",
+   "category": "other"
+  },
+  {
+   "name": "タップル",
+   "aliases": [
+    "Tapple",
+    "タップル誕生"
+   ],
+   "domain": "tapple.me",
+   "category": "other"
+  },
+  {
+   "name": "マリッシュ",
+   "aliases": [
+    "marrish"
+   ],
+   "domain": "marrish.com",
+   "category": "other"
+  },
+  {
+   "name": "youbride",
+   "aliases": [
+    "ユーブライド"
+   ],
+   "domain": "youbride.jp",
+   "category": "other"
+  },
+  {
+   "name": "ブライダルネット",
+   "aliases": [
+    "Bridal Net"
+   ],
+   "domain": "www.bridalnet.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ツヴァイ",
+   "aliases": [
+    "ZWEI"
+   ],
+   "domain": "www.zwei.com",
+   "category": "other"
+  },
+  {
+   "name": "サンマリエ",
+   "aliases": [
+    "Sunmarie"
+   ],
+   "domain": "www.sunmarie.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "東カレデート",
+   "aliases": [
+    "東京カレンダーデート"
+   ],
+   "domain": "tokyo-calendar-date.jp",
+   "category": "other"
+  },
+  {
+   "name": "バチェラーデート",
+   "aliases": [
+    "Bachelor Date"
+   ],
+   "domain": "bachelorapp.net",
+   "category": "other"
+  },
+  {
+   "name": "naco-do",
+   "aliases": [
+    "ナコード"
+   ],
+   "domain": "naco-do.com",
+   "category": "other"
+  },
+  {
+   "name": "エン婚活エージェント",
+   "aliases": [
+    "エン婚活"
+   ],
+   "domain": "en-konkatsu.com",
+   "category": "other"
+  },
+  {
+   "name": "Match.com",
+   "aliases": [
+    "マッチドットコム"
+   ],
+   "domain": "jp.match.com",
+   "category": "other"
+  },
+  {
+   "name": "ノッツェ",
+   "aliases": [
+    "nozze"
+   ],
+   "domain": "www.nozze.com",
+   "category": "other"
+  },
+  {
+   "name": "Tantan",
+   "aliases": [
+    "タンタン"
+   ],
+   "domain": "thetantanapp.com",
+   "category": "other"
+  },
+  {
+   "name": "イヴイヴ",
+   "aliases": [
+    "Eveeve"
+   ],
+   "domain": "eveeve.jp",
+   "category": "other"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [
+    "バドゥ"
+   ],
+   "domain": "badoo.com",
+   "category": "other"
+  },
+  {
+   "name": "happn",
+   "aliases": [
+    "ハプン"
+   ],
+   "domain": "happn.com",
+   "category": "other"
+  },
+  {
+   "name": "OkCupid",
+   "aliases": [
+    "オーケーキューピッド"
+   ],
+   "domain": "okcupid.com",
+   "category": "other"
+  },
+  {
+   "name": "airCloset",
+   "aliases": [
+    "エアークローゼット",
+    "エアクロ"
+   ],
+   "domain": "www.air-closet.com",
+   "category": "other"
+  },
+  {
+   "name": "メチャカリ",
+   "aliases": [
+    "MECHAKARI"
+   ],
+   "domain": "mechakari.com",
+   "category": "other"
+  },
+  {
+   "name": "Laxus",
+   "aliases": [
+    "ラクサス"
+   ],
+   "domain": "laxus.co",
+   "category": "other"
+  },
+  {
+   "name": "Rcawaii",
+   "aliases": [
+    "アールカワイイ"
+   ],
+   "domain": "www.rcawaii.com",
+   "category": "other"
+  },
+  {
+   "name": "DROBE",
+   "aliases": [
+    "ドローブ"
+   ],
+   "domain": "drobe.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "KARITOKE",
+   "aliases": [
+    "カリトケ"
+   ],
+   "domain": "karitoke.jp",
+   "category": "other"
+  },
+  {
+   "name": "Bloomee",
+   "aliases": [
+    "ブルーミー",
+    "bloomee LIFE"
+   ],
+   "domain": "bloomeelife.com",
+   "category": "other"
+  },
+  {
+   "name": "RAXY",
+   "aliases": [
+    "ラクシー"
+   ],
+   "domain": "raxy.rakuten.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "BLOOMBOX",
+   "aliases": [
+    "ブルームボックス"
+   ],
+   "domain": "bloombox.jp",
+   "category": "other"
+  },
+  {
+   "name": "COLORIA",
+   "aliases": [
+    "カラリア"
+   ],
+   "domain": "coloria.jp",
+   "category": "other"
+  },
+  {
+   "name": "ブック放題",
+   "aliases": [
+    "ブックホーダイ"
+   ],
+   "domain": "www.bookhodai.jp",
+   "category": "other"
+  },
+  {
+   "name": "ブックパス",
+   "aliases": [
+    "auブックパス"
+   ],
+   "domain": "bookpass.auone.jp",
+   "category": "other"
+  },
+  {
+   "name": "コミックシーモア",
+   "aliases": [
+    "シーモア",
+    "シーモア読み放題"
+   ],
+   "domain": "www.cmoa.jp",
+   "category": "other"
+  },
+  {
+   "name": "まんが王国",
+   "aliases": [
+    "漫画王国"
+   ],
+   "domain": "comic.k-manga.jp",
+   "category": "other"
+  },
+  {
+   "name": "めちゃコミック",
+   "aliases": [
+    "めちゃコミ"
+   ],
+   "domain": "mechacomic.jp",
+   "category": "other"
+  },
+  {
+   "name": "BOOK☆WALKER",
+   "aliases": [
+    "ブックウォーカー",
+    "BOOK WALKER",
+    "BOOK☆WALKER読み放題"
+   ],
+   "domain": "bookwalker.jp",
+   "category": "other"
+  },
+  {
+   "name": "少年ジャンプ+",
+   "aliases": [
+    "ジャンプ+",
+    "ジャンプラ",
+    "少年ジャンププラス"
+   ],
+   "domain": "shonenjumpplus.com",
+   "category": "other"
+  },
+  {
+   "name": "コミックDAYS",
+   "aliases": [
+    "コミックデイズ"
+   ],
+   "domain": "comic-days.com",
+   "category": "other"
+  },
+  {
+   "name": "Scribd",
+   "aliases": [
+    "スクリブド"
+   ],
+   "domain": "scribd.com",
+   "category": "other"
+  },
+  {
+   "name": "Everand",
+   "aliases": [
+    "エヴァランド"
+   ],
+   "domain": "everand.com",
+   "category": "other"
+  },
+  {
+   "name": "Magzter",
+   "aliases": [
+    "マグスター"
+   ],
+   "domain": "magzter.com",
+   "category": "other"
+  },
+  {
+   "name": "Breethe",
+   "aliases": [],
+   "domain": "breethe.com",
+   "category": "other"
+  },
+  {
+   "name": "NTTドコモ",
+   "aliases": [
+    "ドコモ",
+    "docomo"
+   ],
+   "domain": "www.docomo.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "SoftBank",
+   "aliases": [
+    "ソフトバンク"
+   ],
+   "domain": "www.softbank.jp",
+   "category": "other"
+  },
+  {
+   "name": "楽天モバイル",
+   "aliases": [
+    "Rakuten Mobile",
+    "Rakuten最強プラン"
+   ],
+   "domain": "network.mobile.rakuten.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ahamo",
+   "aliases": [
+    "アハモ"
+   ],
+   "domain": "ahamo.com",
+   "category": "other"
+  },
+  {
+   "name": "povo",
+   "aliases": [
+    "ポヴォ",
+    "povo2.0"
+   ],
+   "domain": "povo.jp",
+   "category": "other"
+  },
+  {
+   "name": "LINEMO",
+   "aliases": [
+    "ラインモ"
+   ],
+   "domain": "www.linemo.jp",
+   "category": "other"
+  },
+  {
+   "name": "UQ mobile",
+   "aliases": [
+    "UQモバイル",
+    "ユーキューモバイル"
+   ],
+   "domain": "www.uqwimax.jp",
+   "category": "other"
+  },
+  {
+   "name": "Y!mobile",
+   "aliases": [
+    "ワイモバイル",
+    "ワイモバ",
+    "Ymobile"
+   ],
+   "domain": "www.ymobile.jp",
+   "category": "other"
+  },
+  {
+   "name": "IIJmio",
+   "aliases": [
+    "アイアイジェイミオ"
+   ],
+   "domain": "www.iijmio.jp",
+   "category": "other"
+  },
+  {
+   "name": "mineo",
+   "aliases": [
+    "マイネオ"
+   ],
+   "domain": "mineo.jp",
+   "category": "other"
+  },
+  {
+   "name": "日本通信SIM",
+   "aliases": [
+    "日本通信"
+   ],
+   "domain": "www.nihontsushin.com",
+   "category": "other"
+  },
+  {
+   "name": "HISモバイル",
+   "aliases": [
+    "エイチアイエスモバイル"
+   ],
+   "domain": "his-mobile.com",
+   "category": "other"
+  },
+  {
+   "name": "イオンモバイル",
+   "aliases": [
+    "AEON MOBILE"
+   ],
+   "domain": "aeonmobile.jp",
+   "category": "other"
+  },
+  {
+   "name": "NUROモバイル",
+   "aliases": [
+    "ニューロモバイル"
+   ],
+   "domain": "mobile.nuro.jp",
+   "category": "other"
+  },
+  {
+   "name": "QTmobile",
+   "aliases": [
+    "QTモバイル"
+   ],
+   "domain": "www.qtmobile.jp",
+   "category": "other"
+  },
+  {
+   "name": "LIBMO",
+   "aliases": [
+    "リブモ"
+   ],
+   "domain": "www.libmo.jp",
+   "category": "other"
+  },
+  {
+   "name": "LinksMate",
+   "aliases": [
+    "リンクスメイト"
+   ],
+   "domain": "linksmate.jp",
+   "category": "other"
+  },
+  {
+   "name": "トーンモバイル",
+   "aliases": [
+    "TONEモバイル",
+    "TONE mobile"
+   ],
+   "domain": "tone.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "y.u mobile",
+   "aliases": [
+    "ワイユーモバイル"
+   ],
+   "domain": "www.yumobile.jp",
+   "category": "other"
+  },
+  {
+   "name": "b-mobile",
+   "aliases": [
+    "ビーモバイル"
+   ],
+   "domain": "www.bmobile.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "エキサイトモバイル",
+   "aliases": [
+    "Exciteモバイル"
+   ],
+   "domain": "bb.excite.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "UQ WiMAX",
+   "aliases": [
+    "ユーキューワイマックス"
+   ],
+   "domain": "www.uqwimax.jp",
+   "category": "other"
+  },
+  {
+   "name": "Broad WiMAX",
+   "aliases": [
+    "ブロードワイマックス"
+   ],
+   "domain": "wimax-broad.jp",
+   "category": "other"
+  },
+  {
+   "name": "GMOとくとくBB",
+   "aliases": [
+    "とくとくBB",
+    "GMO WiMAX"
+   ],
+   "domain": "gmobb.jp",
+   "category": "other"
+  },
+  {
+   "name": "Starlink",
+   "aliases": [
+    "スターリンク"
+   ],
+   "domain": "www.starlink.com",
+   "category": "other"
+  },
+  {
+   "name": "Wi2 300",
+   "aliases": [
+    "ワイツー300"
+   ],
+   "domain": "wi2.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "NURO光",
+   "aliases": [
+    "ニューロ光"
+   ],
+   "domain": "www.nuro.jp",
+   "category": "other"
+  },
+  {
+   "name": "OCN",
+   "aliases": [
+    "OCN光",
+    "OCNインターネット"
+   ],
+   "domain": "www.ocn.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "BIGLOBE",
+   "aliases": [
+    "ビッグローブ",
+    "ビッグローブ光",
+    "BIGLOBE光"
+   ],
+   "domain": "www.biglobe.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "So-net",
+   "aliases": [
+    "ソネット",
+    "So-net光"
+   ],
+   "domain": "www.so-net.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "@nifty",
+   "aliases": [
+    "ニフティ",
+    "@nifty光"
+   ],
+   "domain": "www.nifty.com",
+   "category": "other"
+  },
+  {
+   "name": "eo光",
+   "aliases": [
+    "イオ光"
+   ],
+   "domain": "eonet.jp",
+   "category": "other"
+  },
+  {
+   "name": "コミュファ光",
+   "aliases": [
+    "commufa"
+   ],
+   "domain": "www.commufa.jp",
+   "category": "other"
+  },
+  {
+   "name": "BBIQ",
+   "aliases": [
+    "ビビック",
+    "BBIQ光"
+   ],
+   "domain": "www.bbiq.jp",
+   "category": "other"
+  },
+  {
+   "name": "ピカラ光",
+   "aliases": [
+    "ピカラ"
+   ],
+   "domain": "www.pikara.jp",
+   "category": "other"
+  },
+  {
+   "name": "enひかり",
+   "aliases": [
+    "エンひかり"
+   ],
+   "domain": "enhikari.jp",
+   "category": "other"
+  },
+  {
+   "name": "DTI",
+   "aliases": [
+    "DTI光"
+   ],
+   "domain": "dream.jp",
+   "category": "other"
+  },
+  {
+   "name": "ASAHIネット",
+   "aliases": [
+    "アサヒネット",
+    "ASAHIネット光"
+   ],
+   "domain": "asahi-net.jp",
+   "category": "other"
+  },
+  {
+   "name": "hi-ho",
+   "aliases": [
+    "ハイホー",
+    "hi-ho光"
+   ],
+   "domain": "hi-ho.jp",
+   "category": "other"
+  },
+  {
+   "name": "WAKWAK",
+   "aliases": [
+    "ワクワク光"
+   ],
+   "domain": "www.wakwak.com",
+   "category": "other"
+  },
+  {
+   "name": "インターリンク",
+   "aliases": [
+    "ZOOT NATIVE"
+   ],
+   "domain": "www.interlink.or.jp",
+   "category": "other"
+  },
+  {
+   "name": "@T COM",
+   "aliases": [
+    "アットティーコム",
+    "@TCOM光"
+   ],
+   "domain": "www.t-com.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "ぷらら",
+   "aliases": [
+    "plala"
+   ],
+   "domain": "www.plala.or.jp",
+   "category": "other"
+  },
+  {
+   "name": "ODN",
+   "aliases": [
+    "オーディーエヌ"
+   ],
+   "domain": "www.odn.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "イッツコム",
+   "aliases": [
+    "iTSCOM"
+   ],
+   "domain": "www.itscom.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ウェザーニュース",
+   "aliases": [
+    "Weathernews",
+    "ウェザーニュースプレミアム"
+   ],
+   "domain": "weathernews.jp",
+   "category": "other"
+  },
+  {
+   "name": "AccuWeather",
+   "aliases": [
+    "アキュウェザー"
+   ],
+   "domain": "www.accuweather.com",
+   "category": "other"
+  },
+  {
+   "name": "NAVITIME",
+   "aliases": [
+    "ナビタイム",
+    "乗換NAVITIME"
+   ],
+   "domain": "www.navitime.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "駅探",
+   "aliases": [
+    "えきたん",
+    "駅探プレミアム"
+   ],
+   "domain": "ekitan.com",
+   "category": "other"
+  },
+  {
+   "name": "駅すぱあと",
+   "aliases": [
+    "えきすぱあと",
+    "Ekispert"
+   ],
+   "domain": "ekiworld.net",
+   "category": "other"
+  },
+  {
+   "name": "MapFan",
+   "aliases": [
+    "マップファン"
+   ],
+   "domain": "mapfan.com",
+   "category": "other"
+  },
+  {
+   "name": "Gaia GPS",
+   "aliases": [
+    "ガイアGPS"
+   ],
+   "domain": "www.gaiagps.com",
+   "category": "other"
+  },
+  {
+   "name": "EX予約",
+   "aliases": [
+    "エクスプレス予約"
+   ],
+   "domain": "expy.jp",
+   "category": "other"
+  },
+  {
+   "name": "Flightradar24",
+   "aliases": [
+    "フライトレーダー24",
+    "フライトレーダー"
+   ],
+   "domain": "www.flightradar24.com",
+   "category": "other"
+  },
+  {
+   "name": "BeautyPlus",
+   "aliases": [
+    "ビューティープラス"
+   ],
+   "domain": "www.beautyplus.com",
+   "category": "other"
+  },
+  {
+   "name": "Meitu",
+   "aliases": [
+    "メイトゥ"
+   ],
+   "domain": "www.meitu.com",
+   "category": "other"
+  },
+  {
+   "name": "Facetune",
+   "aliases": [
+    "フェイスチューン"
+   ],
+   "domain": "www.facetuneapp.com",
+   "category": "other"
+  },
+  {
+   "name": "PhotoDirector",
+   "aliases": [
+    "フォトディレクター"
+   ],
+   "domain": "jp.cyberlink.com",
+   "category": "other"
+  },
+  {
+   "name": "Halide",
+   "aliases": [
+    "ハライド"
+   ],
+   "domain": "halide.cam",
+   "category": "other"
+  },
+  {
+   "name": "500px",
+   "aliases": [
+    "ファイブハンドレッドピクセルズ"
+   ],
+   "domain": "500px.com",
+   "category": "other"
+  },
+  {
+   "name": "Pixlr",
+   "aliases": [
+    "ピクセラー"
+   ],
+   "domain": "pixlr.com",
+   "category": "other"
+  },
+  {
+   "name": "PicCollage",
+   "aliases": [
+    "ピックコラージュ"
+   ],
+   "domain": "piccollage.com",
+   "category": "other"
+  },
+  {
+   "name": "CamScanner",
+   "aliases": [
+    "キャムスキャナー"
+   ],
+   "domain": "www.camscanner.com",
+   "category": "other"
+  },
+  {
+   "name": "InShot",
+   "aliases": [
+    "インショット"
+   ],
+   "domain": "inshot.com",
+   "category": "other"
+  },
+  {
+   "name": "Photomyne",
+   "aliases": [
+    "フォトマイン"
+   ],
+   "domain": "photomyne.com",
+   "category": "other"
+  },
+  {
+   "name": "Life360",
+   "aliases": [
+    "ライフ360"
+   ],
+   "domain": "www.life360.com",
+   "category": "other"
+  },
+  {
+   "name": "Arlo",
+   "aliases": [
+    "アーロ",
+    "Arlo Secure"
+   ],
+   "domain": "www.arlo.com",
+   "category": "other"
+  },
+  {
+   "name": "Qustodio",
+   "aliases": [
+    "カストディオ"
+   ],
+   "domain": "www.qustodio.com",
+   "category": "other"
+  },
+  {
+   "name": "ジョルテ",
+   "aliases": [
+    "Jorte"
+   ],
+   "domain": "www.jorte.com",
+   "category": "other"
+  },
+  {
+   "name": "Zaim",
+   "aliases": [
+    "ザイム",
+    "Zaimプレミアム"
+   ],
+   "domain": "zaim.net",
+   "category": "other"
+  },
+  {
+   "name": "Moneytree",
+   "aliases": [
+    "マネーツリー",
+    "Moneytree Grow"
+   ],
+   "domain": "getmoneytree.com",
+   "category": "other"
+  },
+  {
+   "name": "OsidOri",
+   "aliases": [
+    "オシドリ"
+   ],
+   "domain": "www.osidori.co",
+   "category": "other"
+  },
+  {
+   "name": "YNAB",
+   "aliases": [
+    "You Need A Budget"
+   ],
+   "domain": "www.ynab.com",
+   "category": "other"
+  },
+  {
+   "name": "Toshl Finance",
+   "aliases": [
+    "トシュル",
+    "Toshl"
+   ],
+   "domain": "toshl.com",
+   "category": "other"
+  },
+  {
+   "name": "Notability",
+   "aliases": [
+    "ノータビリティ"
+   ],
+   "domain": "notability.com",
+   "category": "other"
+  },
+  {
+   "name": "Noteshelf",
+   "aliases": [
+    "ノートシェルフ"
+   ],
+   "domain": "www.noteshelf.net",
+   "category": "other"
+  },
+  {
+   "name": "Standard Notes",
+   "aliases": [
+    "スタンダードノーツ"
+   ],
+   "domain": "standardnotes.com",
+   "category": "other"
+  },
+  {
+   "name": "Joplin",
+   "aliases": [
+    "ジョプリン",
+    "Joplin Cloud"
+   ],
+   "domain": "joplinapp.org",
+   "category": "other"
+  },
+  {
+   "name": "Flexcil",
+   "aliases": [
+    "フレクシル"
+   ],
+   "domain": "www.flexcil.com",
+   "category": "other"
+  },
+  {
+   "name": "Nebo",
+   "aliases": [
+    "ネボ"
+   ],
+   "domain": "www.myscript.com",
+   "category": "other"
+  },
+  {
+   "name": "WorkFlowy",
+   "aliases": [
+    "ワークフローウィ"
+   ],
+   "domain": "workflowy.com",
+   "category": "other"
+  },
+  {
+   "name": "Snapchat+",
+   "aliases": [
+    "スナップチャットプラス",
+    "Snapchat Plus"
+   ],
+   "domain": "www.snapchat.com",
+   "category": "other"
+  },
+  {
+   "name": "Reddit Premium",
+   "aliases": [
+    "レディットプレミアム",
+    "Reddit"
+   ],
+   "domain": "www.reddit.com",
+   "category": "other"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [
+    "タンブラー"
+   ],
+   "domain": "www.tumblr.com",
+   "category": "other"
+  },
+  {
+   "name": "pixivプレミアム",
+   "aliases": [
+    "ピクシブプレミアム"
+   ],
+   "domain": "www.pixiv.net",
+   "category": "other"
+  },
+  {
+   "name": "Simeji",
+   "aliases": [],
+   "domain": "simeji.me",
+   "category": "other"
+  },
+  {
+   "name": "JAF",
+   "aliases": [
+    "ジャフ",
+    "日本自動車連盟"
+   ],
+   "domain": "jaf.or.jp",
+   "category": "other"
+  },
+  {
+   "name": "HafH",
+   "aliases": [],
+   "domain": "www.hafh.com",
+   "category": "other"
+  },
+  {
+   "name": "KINTO",
+   "aliases": [
+    "キント",
+    "KINTO ONE"
+   ],
+   "domain": "kinto-jp.com",
+   "category": "other"
+  },
+  {
+   "name": "定額カルモくん",
+   "aliases": [
+    "カルモくん",
+    "カルモ"
+   ],
+   "domain": "carmo-kun.jp",
+   "category": "other"
+  },
+  {
+   "name": "NOREL",
+   "aliases": [
+    "ノレル"
+   ],
+   "domain": "norel.jp",
+   "category": "other"
+  },
+  {
+   "name": "ニコノリ",
+   "aliases": [
+    "定額ニコノリパック"
+   ],
+   "domain": "www.niconori.jp",
+   "category": "other"
+  },
+  {
+   "name": "タイムズカー",
+   "aliases": [
+    "タイムズカーシェア",
+    "Times Car"
+   ],
+   "domain": "share.timescar.jp",
+   "category": "other"
+  },
+  {
+   "name": "三井のカーシェアーズ",
+   "aliases": [
+    "カレコ",
+    "careco"
+   ],
+   "domain": "www.carshares.jp",
+   "category": "other"
+  },
+  {
+   "name": "オリックスカーシェア",
+   "aliases": [
+    "ORIXカーシェア"
+   ],
+   "domain": "www.orix-carshare.com",
+   "category": "other"
+  },
+  {
+   "name": "HELLO CYCLING",
+   "aliases": [
+    "ハローサイクリング"
+   ],
+   "domain": "www.hellocycling.jp",
+   "category": "other"
+  },
+  {
+   "name": "ドコモ・バイクシェア",
+   "aliases": [
+    "ドコモバイクシェア",
+    "docomo bike share"
+   ],
+   "domain": "docomo-cycle.jp",
+   "category": "other"
+  },
+  {
+   "name": "チャリチャリ",
+   "aliases": [
+    "Charichari"
+   ],
+   "domain": "charichari.bike",
+   "category": "other"
+  },
+  {
+   "name": "LUUP",
+   "aliases": [],
+   "domain": "luup.sc",
+   "category": "other"
+  },
+  {
+   "name": "COGICOGI",
+   "aliases": [
+    "コギコギ"
+   ],
+   "domain": "cogicogi.jp",
+   "category": "other"
+  },
+  {
+   "name": "e-Mobility Power",
+   "aliases": [
+    "イーモビリティパワー"
+   ],
+   "domain": "www.e-mobipower.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "akippa",
+   "aliases": [
+    "アキッパ"
+   ],
+   "domain": "www.akippa.com",
+   "category": "other"
+  },
+  {
+   "name": "B-Times",
+   "aliases": [
+    "タイムズのB",
+    "ビータイムズ"
+   ],
+   "domain": "btimes.jp",
+   "category": "other"
+  },
+  {
+   "name": "三井のリパーク",
+   "aliases": [
+    "リパーク"
+   ],
+   "domain": "www.repark.jp",
+   "category": "other"
+  },
+  {
+   "name": "Park Direct",
+   "aliases": [
+    "パークダイレクト"
+   ],
+   "domain": "www.park-direct.jp",
+   "category": "other"
+  },
+  {
+   "name": "軒先パーキング",
+   "aliases": [
+    "のきさきパーキング"
+   ],
+   "domain": "parking.nokisaki.com",
+   "category": "other"
+  },
+  {
+   "name": "CLAS",
+   "aliases": [],
+   "domain": "clas.style",
+   "category": "other"
+  },
+  {
+   "name": "subsclife",
+   "aliases": [
+    "サブスクライフ"
+   ],
+   "domain": "subsclife.com",
+   "category": "other"
+  },
+  {
+   "name": "Rentio",
+   "aliases": [
+    "レンティオ"
+   ],
+   "domain": "www.rentio.jp",
+   "category": "other"
+  },
+  {
+   "name": "airRoom",
+   "aliases": [
+    "エアールーム"
+   ],
+   "domain": "airroom.jp",
+   "category": "other"
+  },
+  {
+   "name": "GooPass",
+   "aliases": [
+    "グーパス"
+   ],
+   "domain": "goopass.jp",
+   "category": "other"
+  },
+  {
+   "name": "ベビレンタ",
+   "aliases": [
+    "Babyrenta"
+   ],
+   "domain": "www.babyrenta.com",
+   "category": "other"
+  },
+  {
+   "name": "トイサブ!",
+   "aliases": [
+    "トイサブ",
+    "toysub"
+   ],
+   "domain": "toysub.net",
+   "category": "other"
+  },
+  {
+   "name": "絵本ナビ",
+   "aliases": [
+    "えほんナビ",
+    "絵本ナビプレミアム"
+   ],
+   "domain": "www.ehonnavi.net",
+   "category": "other"
+  },
+  {
+   "name": "童話館ぶっくくらぶ",
+   "aliases": [
+    "童話館"
+   ],
+   "domain": "www.douwakan.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "手ぶら登園",
+   "aliases": [
+    "てぶら登園"
+   ],
+   "domain": "tebura-touen.com",
+   "category": "other"
+  },
+  {
+   "name": "ママリ",
+   "aliases": [
+    "ママリプレミアム",
+    "mamari"
+   ],
+   "domain": "mamari.jp",
+   "category": "other"
+  },
+  {
+   "name": "いぬのきもち",
+   "aliases": [
+    "犬のきもち"
+   ],
+   "domain": "dog.benesse.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "ねこのきもち",
+   "aliases": [
+    "猫のきもち"
+   ],
+   "domain": "cat.benesse.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "Tractive",
+   "aliases": [
+    "トラクティブ",
+    "Tractive GPS"
+   ],
+   "domain": "tractive.com",
+   "category": "other"
+  },
+  {
+   "name": "Furbo",
+   "aliases": [
+    "ファーボ",
+    "Furboドッグシッター"
+   ],
+   "domain": "furbo.com",
+   "category": "other"
+  },
+  {
+   "name": "CaSy",
+   "aliases": [
+    "カジー"
+   ],
+   "domain": "casy.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "タスカジ",
+   "aliases": [
+    "Taskaji"
+   ],
+   "domain": "taskaji.jp",
+   "category": "other"
+  },
+  {
+   "name": "ミニメイド",
+   "aliases": [
+    "ミニメイド・サービス"
+   ],
+   "domain": "www.minimaid.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ダスキン",
+   "aliases": [
+    "DUSKIN"
+   ],
+   "domain": "www.duskin.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "リネット",
+   "aliases": [
+    "Lenet",
+    "リネットプレミアム"
+   ],
+   "domain": "www.lenet.jp",
+   "category": "other"
+  },
+  {
+   "name": "せんたく便",
+   "aliases": [],
+   "domain": "www.sentakubin.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "カジタク",
+   "aliases": [
+    "Kajitaku"
+   ],
+   "domain": "www.kajitaku.com",
+   "category": "other"
+  },
+  {
+   "name": "リナビス",
+   "aliases": [
+    "Rinavis"
+   ],
+   "domain": "www.rinavis.com",
+   "category": "other"
+  },
+  {
+   "name": "サマリーポケット",
+   "aliases": [
+    "Sumally Pocket"
+   ],
+   "domain": "pocket.sumally.com",
+   "category": "other"
+  },
+  {
+   "name": "minikura",
+   "aliases": [
+    "ミニクラ"
+   ],
+   "domain": "minikura.com",
+   "category": "other"
+  },
+  {
+   "name": "キュラーズ",
+   "aliases": [
+    "Quraz"
+   ],
+   "domain": "www.quraz.com",
+   "category": "other"
+  },
+  {
+   "name": "アイカサ",
+   "aliases": [
+    "iKASA"
+   ],
+   "domain": "www.i-kasa.com",
+   "category": "other"
+  },
+  {
+   "name": "ChargeSPOT",
+   "aliases": [
+    "チャージスポット"
+   ],
+   "domain": "chargespot.jp",
+   "category": "other"
+  },
+  {
+   "name": "セコム",
+   "aliases": [
+    "SECOM",
+    "セコム・ホームセキュリティ"
+   ],
+   "domain": "www.secom.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ALSOK",
+   "aliases": [
+    "アルソック"
+   ],
+   "domain": "www.alsok.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "ロケットモバイル",
+   "aliases": [
+    "ロケモバ"
+   ],
+   "domain": "rokemoba.co.jp",
+   "category": "other"
+  },
+  {
+   "name": "エックスモバイル",
+   "aliases": [
+    "X-mobile"
+   ],
+   "domain": "www.xmobile.ne.jp",
+   "category": "other"
+  },
+  {
+   "name": "Alarmy",
+   "aliases": [
+    "アラーミー"
+   ],
+   "domain": "alar.my",
+   "category": "other"
+  },
+  {
+   "name": "MetaMoJi Note",
+   "aliases": [
+    "メタモジノート"
+   ],
+   "domain": "product.metamoji.com",
+   "category": "other"
+  },
+  {
+   "name": "Amplenote",
+   "aliases": [
+    "アンプルノート"
+   ],
+   "domain": "www.amplenote.com",
+   "category": "other"
+  },
+  {
+   "name": "Milanote",
+   "aliases": [
+    "ミラノート"
+   ],
+   "domain": "milanote.com",
+   "category": "other"
+  },
+  {
+   "name": "Lensa",
+   "aliases": [
+    "レンサ"
+   ],
+   "domain": "prisma-ai.com",
+   "category": "other"
+  },
+  {
+   "name": "Polarr",
+   "aliases": [
+    "ポラー"
+   ],
+   "domain": "www.polarr.com",
+   "category": "other"
+  },
+  {
+   "name": "ProCamera",
+   "aliases": [
+    "プロカメラ"
+   ],
+   "domain": "www.procamera-app.com",
+   "category": "other"
+  },
+  {
+   "name": "Scanbot",
+   "aliases": [
+    "スキャンボット"
+   ],
+   "domain": "scanbot.io",
+   "category": "other"
+  },
+  {
+   "name": "OsmAnd",
+   "aliases": [
+    "オスマンド"
+   ],
+   "domain": "osmand.net",
+   "category": "other"
+  },
+  {
+   "name": "ハローライト",
+   "aliases": [
+    "Hello Light"
+   ],
+   "domain": "hello.inc",
+   "category": "other"
+  },
+  {
+   "name": "LOVOT",
+   "aliases": [
+    "ラボット"
+   ],
+   "domain": "lovot.life",
+   "category": "other"
+  },
+  {
+   "name": "aibo",
+   "aliases": [
+    "アイボ",
+    "aiboベーシックプラン"
+   ],
+   "domain": "aibo.sony.jp",
+   "category": "other"
+  },
+  {
+   "name": "NICOBO",
+   "aliases": [
+    "ニコボ"
+   ],
+   "domain": "ec-plus.panasonic.jp",
    "category": "other"
   }
  ]
