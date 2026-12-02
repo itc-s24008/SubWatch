@@ -93,6 +93,8 @@ test.describe('S-05 の候補・案内（詳細_F-13 の手順3〜6）', () => {
       '候補：Box　公式サイト・カテゴリーを自動入力',
       '候補：Dropbox　公式サイト・カテゴリーを自動入力',
       '候補：Xbox Game Pass　公式サイト・カテゴリーを自動入力',
+      '候補：DramaBox　公式サイト・カテゴリーを自動入力',
+      '候補：KKBOX　公式サイト・カテゴリーを自動入力',
     ]);
     await serviceNameBox(page).fill('p');
     await expect(candidates).toHaveCount(5);
@@ -118,7 +120,11 @@ test.describe('S-05 の候補・案内（詳細_F-13 の手順3〜6）', () => {
 
     await serviceNameBox(page).fill('Drop'); // 辞書の完全一致ではない（候補に出るだけ）
     await expect(main.getByText(HINT)).toBeVisible();
-    await expect(main.getByRole('list', { name: '辞書の候補' }).getByRole('button')).toHaveText(['候補：Dropbox　公式サイト・カテゴリーを自動入力']);
+    await expect(main.getByRole('list', { name: '辞書の候補' }).getByRole('button')).toHaveText([
+      '候補：Dropbox　公式サイト・カテゴリーを自動入力',
+      '候補：Dropbox Sign　公式サイト・カテゴリーを自動入力',
+      '候補：Raindrop.io　公式サイト・カテゴリーを自動入力',
+    ]);
     await expect(serviceNameRow(page).locator('span[aria-hidden="true"]').first()).toHaveText('D');
 
     await serviceNameBox(page).fill('Netflix'); // ドメインは決まるが、読み込みに失敗する

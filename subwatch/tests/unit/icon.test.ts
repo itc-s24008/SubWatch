@@ -1,6 +1,10 @@
 // lib/icon.ts の単体テスト（05-07。F-13）。期待値は機能設計書 詳細_F-13（手順1〜5・テストの場面）・共通ロジック「ドメイン決定」、
-// 要件定義書 2.機能要件(F-13) の受入条件、テスト一覧 No.39・40
+// 要件定義書 2.機能要件(F-13) の受入条件、テスト一覧 No.39・40。辞書の件数と出どころは決まりの一覧 C-23
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import dictionary from '@/data/icon-dictionary.json';
+import sources from '@/data/icon-dictionary-sources.json';
 import {
   ICON_SERVICES,
   dictionaryMatch,
@@ -12,14 +16,45 @@ import {
 } from '@/lib/icon';
 
 describe('辞書（data/icon-dictionary.json）', () => {
-  it('150件。どれも name・aliases・domain・category を持つ', () => {
-    expect(ICON_SERVICES).toHaveLength(150);
+  it('1,000件以上で、件数は count と同じ。どれも name・aliases・domain・category を持つ（C-23）', () => {
+    expect(ICON_SERVICES.length).toBeGreaterThanOrEqual(1000);
+    expect(ICON_SERVICES).toHaveLength(dictionary.count);
     for (const service of ICON_SERVICES) {
       expect(typeof service.name).toBe('string');
       expect(Array.isArray(service.aliases)).toBe(true);
       expect(service.domain).toMatch(/^[a-z0-9.-]+\.[a-z]+$/);
       expect(['video', 'music', 'cloud', 'learning', 'ai', 'game', 'news', 'work', 'other']).toContain(service.category);
     }
+  });
+
+  it('正規化した name・別名は、辞書の中で1つのサービスにだけ付く（どのアイコンになるか1つに決まる。C-23）', () => {
+    const owners = new Map<string, string>();
+    const duplicates: string[] = [];
+    for (const service of ICON_SERVICES) {
+      for (const key of new Set([service.name, ...service.aliases].map(normalizeIconName))) {
+        expect(key).not.toBe('');
+        if (owners.has(key)) duplicates.push(`${key}（${owners.get(key)}・${service.name}）`);
+        else owners.set(key, service.name);
+      }
+    }
+    expect(duplicates).toEqual([]);
+  });
+
+  it('どのサービスも、出どころ（data/icon-dictionary-sources.json）に同じ name・domain の記録がある（C-23）', () => {
+    const records = new Map(sources.services.map((record) => [record.name, record]));
+    expect(sources.services).toHaveLength(ICON_SERVICES.length);
+    for (const service of ICON_SERVICES) {
+      const record = records.get(service.name);
+      expect(record, service.name).toBeDefined();
+      expect(record?.domain, service.name).toBe(service.domain);
+      expect(['site', 'site-moved', 'wikidata', 'appstore', 'pr22', 'human'], service.name).toContain(record?.evidence);
+      expect(record?.detail, service.name).not.toBe('');
+    }
+  });
+
+  it('出どころのファイルは、アプリ（lib/icon.ts）から読まない（ブラウザのプログラムに入れない）', () => {
+    const source = readFileSync(path.join(process.cwd(), 'lib/icon.ts'), 'utf8');
+    expect(source).not.toContain('icon-dictionary-sources');
   });
 });
 
@@ -75,6 +110,16 @@ describe('dictionaryMatch（手順2）：name・別名との完全一致だけ',
     expect(dictionaryMatch('Disney Plus')?.domain).toBe('disneyplus.com');
   });
 
+  it('よく使う呼び方の別名でも引ける（C-23 で足したもの）', () => {
+    expect(dictionaryMatch('アマプラ')?.domain).toBe('amazon.co.jp');
+    expect(dictionaryMatch('アマゾン')?.domain).toBe('amazon.co.jp');
+    expect(dictionaryMatch('amazon')?.domain).toBe('amazon.co.jp');
+    expect(dictionaryMatch('テラサ')?.domain).toBe('telasa.jp');
+    expect(dictionaryMatch('ドコモ')?.domain).toBe('www.docomo.ne.jp');
+    expect(dictionaryMatch('モンスト')?.domain).toBe('www.monster-strike.com');
+    expect(dictionaryMatch('道新')?.domain).toBe('www.hokkaido-np.co.jp');
+  });
+
   it('全角・大文字小文字・空白の違いは同じとみなす', () => {
     expect(dictionaryMatch('ＮＥＴＦＬＩＸ')?.domain).toBe('netflix.com');
     expect(dictionaryMatch('  netflix ')?.domain).toBe('netflix.com');
@@ -122,8 +167,8 @@ describe('iconCandidates（手順5）', () => {
   });
 
   it('前方一致の組を先、部分一致の組を後。組の中は辞書の順。表示は辞書の name', () => {
-    expect(iconCandidates('box').map((s) => s.name)).toEqual(['Box', 'Dropbox', 'Xbox Game Pass']);
-    expect(iconCandidates('Drop').map((s) => s.name)).toEqual(['Dropbox']);
+    expect(iconCandidates('box').map((s) => s.name)).toEqual(['Box', 'Dropbox', 'Xbox Game Pass', 'DramaBox', 'KKBOX']);
+    expect(iconCandidates('Drop').map((s) => s.name)).toEqual(['Dropbox', 'Dropbox Sign', 'Raindrop.io']);
   });
 
   it('最大5件', () => {
