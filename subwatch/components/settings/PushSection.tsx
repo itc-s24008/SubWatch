@@ -22,6 +22,13 @@ import {
 
 type Subscribed = boolean | null; // null は確かめている途中（「確認中…」）
 
+// ④を押してから終わるまでの間、④のすぐ下に出す文（決まりの一覧 C-22。スマホでは Push のサービスとサーバーへの通信で3〜5秒かかるため）。
+// スイッチは今までどおり、成功してから動かす（フロー図 F-12「成功 → オンに更新」）
+export const PUSH_WORKING_MESSAGES = {
+  on: '登録しています…（数秒かかることがあります）',
+  off: '解除しています…',
+} as const;
+
 // ⑤の状態と案内（画面設計書 S-09 ⑤）
 export function pushStatusTexts(support: PushSupport | null, permission: NotificationPermission, subscribed: Subscribed): { status: string; guides: string[] } {
   if (support === 'needsHomeScreen') {
@@ -65,6 +72,7 @@ export function PushSection() {
   const [subscribed, setSubscribed] = useState<Subscribed>(null);
   const [hint, setHint] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
+  const [working, setWorking] = useState<'on' | 'off' | null>(null); // 処理中の向き（④の下の文。C-22）
   const [message, setMessage] = useState<string | null>(null);
   const mounted = useRef(true);
 
@@ -102,6 +110,7 @@ export function PushSection() {
       return;
     }
     setBusy(true); // 処理中は押せない。表示は、成功してから「オン」にする（フロー図 F-12「成功 → オンに更新」）
+    setWorking('on');
     try {
       const result = await enablePush();
       if (!mounted.current) return;
@@ -119,12 +128,16 @@ export function PushSection() {
       if (isGateError(error)) return; // ゲートが画面を切り替える。文を出さない
       setMessage(PUSH_MESSAGES.registerFailed);
     } finally {
-      if (mounted.current) setBusy(false);
+      if (mounted.current) {
+        setBusy(false);
+        setWorking(null);
+      }
     }
   }
 
   async function turnOff() {
     setBusy(true); // 表示は、サーバーとブラウザの解除が済んでから「オフ」にする
+    setWorking('off');
     try {
       await disablePush();
       if (mounted.current) setSubscribed(false);
@@ -134,7 +147,10 @@ export function PushSection() {
       if (isGateError(error)) return;
       setMessage(PUSH_MESSAGES.unregisterFailed);
     } finally {
-      if (mounted.current) setBusy(false);
+      if (mounted.current) {
+        setBusy(false);
+        setWorking(null);
+      }
     }
   }
 
@@ -172,6 +188,11 @@ export function PushSection() {
           description="ブラウザの許可が必要です"
           disabled={busy || support === null || (support === 'supported' && subscribed === null)}
         />
+        {working && (
+          <p role="status" className="mt-2 text-sm text-gray-600" data-testid="push-working">
+            {PUSH_WORKING_MESSAGES[working]}
+          </p>
+        )}
         {switchMessage && (
           <p role="alert" className="mt-2 text-sm text-red-600">
             {switchMessage}
