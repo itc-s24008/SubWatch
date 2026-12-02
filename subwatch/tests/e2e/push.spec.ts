@@ -281,6 +281,38 @@ test.describe('S-09 ④ この端末で Push を受け取る', () => {
   });
 });
 
+test.describe('S-09 ④ 処理中の文（決まりの一覧 C-22）', () => {
+  test('オンにしている間は④の下に「登録しています…（数秒かかることがあります）」を出し、スイッチは成功してから動く。終わると文は消える', async ({ page }) => {
+    await installFakePush(page, { permission: 'granted' });
+    const user = await loginAsNewUser(page);
+    await mockApi(page, 'POST', '/api/push/subscribe', { data: { enabled: true }, delayMs: 1500 });
+    await openSettings(page, user.email, []);
+    await expect(pushStatus(page)).toHaveText(STATUS.off);
+    await pushSwitch(page).click();
+    const working = page.getByTestId('push-working');
+    await expect(working).toHaveText('登録しています…（数秒かかることがあります）');
+    await expect(working).toHaveAttribute('role', 'status');
+    await expect(pushSwitch(page)).toHaveAttribute('aria-checked', 'false'); // 成功するまでは動かさない
+    await expect(pushStatus(page)).toHaveText(STATUS.on);
+    await expect(pushSwitch(page)).toHaveAttribute('aria-checked', 'true');
+    await expect(working).toHaveCount(0);
+  });
+
+  test('オフにしている間は④の下に「解除しています…」を出し、スイッチは解除が済んでから動く。終わると文は消える', async ({ page }) => {
+    await installFakePush(page, { endpoint: ENDPOINT, permission: 'granted' });
+    const user = await loginAsNewUser(page);
+    await mockApi(page, 'DELETE', '/api/push/subscribe', { status: 204, delayMs: 1500 });
+    await openSettings(page, user.email, [sha256(ENDPOINT)]);
+    await expect(pushStatus(page)).toHaveText(STATUS.on);
+    await pushSwitch(page).click();
+    const working = page.getByTestId('push-working');
+    await expect(working).toHaveText('解除しています…');
+    await expect(pushSwitch(page)).toHaveAttribute('aria-checked', 'true');
+    await expect(pushStatus(page)).toHaveText(STATUS.off);
+    await expect(working).toHaveCount(0);
+  });
+});
+
 test.describe('Push 購読の後始末（No.63 の Push の部分・ログアウト）', () => {
   test('No.63 Push 購読のある端末で API が 401 UNAUTHENTICATED を返すと、偽の購読の解除が呼ばれ（サーバーの API は呼ばない）、S-02 に期限切れの文', async ({ page }) => {
     await installFakePush(page, { endpoint: ENDPOINT, permission: 'granted' });
