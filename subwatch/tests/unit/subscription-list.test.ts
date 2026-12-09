@@ -46,10 +46,10 @@ describe('No.58 検索（サービス名の部分一致。前後の空白・大�
     expect(matchesSearch('ﾈｯﾄﾌﾘｯｸｽ', 'ネット')).toBe(true); // 半角カナも全角カナと同じ
   });
 
-  it('No.58 検索語の途中の空白はそのまま比べる（「Adobe Creative」は合い、「Adobe  Creative」「AdobeCreative」は合わない）', () => {
-    expect(names(filterSubscriptions(TEST_DATA, { query: 'adobe creative' }))).toEqual(['Adobe Creative Cloud']);
-    expect(filterSubscriptions(TEST_DATA, { query: 'Adobe  Creative' })).toEqual([]);
-    expect(filterSubscriptions(TEST_DATA, { query: 'AdobeCreative' })).toEqual([]);
+  it('No.58 検索語の途中の空白は無視する（「Adobe Creative」「Adobe  Creative」「AdobeCreative」のどれでも合う。C-24）', () => {
+    for (const query of ['adobe creative', 'Adobe  Creative', 'AdobeCreative']) {
+      expect(names(filterSubscriptions(TEST_DATA, { query }))).toEqual(['Adobe Creative Cloud']);
+    }
   });
 
   it('No.58 空・空白だけ（全角を含む）の検索語は、絞り込まない（5件のまま）', () => {

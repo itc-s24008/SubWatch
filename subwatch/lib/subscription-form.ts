@@ -15,7 +15,7 @@
 import { isEndOfMonth, isValidDate, nextBillingDate } from '@/lib/billing';
 import { formatMonthDay, formatYen } from '@/lib/format';
 import type { BillingCycle, BillingDayMode, Category, CreateSubscriptionBody, DateString, SubscriptionDto, UpdateSubscriptionBody } from '@/lib/types';
-import { FIELD_MESSAGES, hasCardLikeNumber, hasHttpScheme } from '@/lib/validation';
+import { FIELD_MESSAGES, cleanText, hasCardLikeNumber, isHttpUrl } from '@/lib/validation';
 
 export interface FormValues {
   serviceName: string;
@@ -139,11 +139,23 @@ export function canChooseEndOfMonth(firstBillingDate: string): boolean {
   return isDateInRange(firstBillingDate) && isEndOfMonth(firstBillingDate);
 }
 
+// 保存する形（見えない文字を除く。サービス名は前後の空白も除く。任意の文字は空白だけなら空。保存の検証〔lib/validation.ts〕と同じ。C-24）
+function cleanedName(s: string): string {
+  return cleanText(s).trim();
+}
+function cleanedOptional(s: string, multiline = false): string {
+  const cleaned = cleanText(s, multiline);
+  return cleaned.trim() === '' ? '' : cleaned;
+}
+
 export function validateForm(values: FormValues): FormErrors {
   const errors: FormErrors = {};
-  const name = values.serviceName.trim();
+  const name = cleanedName(values.serviceName);
   if (lengthOf(name) < 1 || lengthOf(name) > 100) errors.serviceName = FORM_MESSAGES.serviceName;
-  if (lengthOf(values.planName) > 100) errors.planName = FORM_MESSAGES.planName;
+  else if (hasCardLikeNumber(name)) errors.serviceName = FORM_MESSAGES.cardLike;
+  const planName = cleanedOptional(values.planName);
+  if (lengthOf(planName) > 100) errors.planName = FORM_MESSAGES.planName;
+  else if (hasCardLikeNumber(planName)) errors.planName = FORM_MESSAGES.cardLike;
   if (parsePrice(values.price) === null) errors.price = FORM_MESSAGES.price;
   if (!BILLING_CYCLE_OPTIONS.includes(values.billingCycle as BillingCycle)) errors.billingCycle = FORM_MESSAGES.billingCycle;
   const firstValid = isDateInRange(values.firstBillingDate);
@@ -158,25 +170,28 @@ export function validateForm(values: FormValues): FormErrors {
   }
   for (const key of ['websiteUrl', 'cancelUrl'] as const) {
     const url = values[key];
-    if (url !== '' && (!hasHttpScheme(url) || lengthOf(url) > 2048)) errors[key] = FORM_MESSAGES.url;
+    if (url !== '' && (!isHttpUrl(url) || lengthOf(url) > 2048)) errors[key] = FORM_MESSAGES.url;
   }
   // 長さ → カード番号様の順（API共通仕様 B4）
-  if (lengthOf(values.paymentMethod) > 80) errors.paymentMethod = FORM_MESSAGES.paymentMethod;
-  else if (hasCardLikeNumber(values.paymentMethod)) errors.paymentMethod = FORM_MESSAGES.cardLike;
-  if (lengthOf(values.memo) > 1000) errors.memo = FORM_MESSAGES.memo;
-  else if (hasCardLikeNumber(values.memo)) errors.memo = FORM_MESSAGES.cardLike;
+  const paymentMethod = cleanedOptional(values.paymentMethod);
+  if (lengthOf(paymentMethod) > 80) errors.paymentMethod = FORM_MESSAGES.paymentMethod;
+  else if (hasCardLikeNumber(paymentMethod)) errors.paymentMethod = FORM_MESSAGES.cardLike;
+  const memo = cleanedOptional(values.memo, true);
+  if (lengthOf(memo) > 1000) errors.memo = FORM_MESSAGES.memo;
+  else if (hasCardLikeNumber(memo)) errors.memo = FORM_MESSAGES.cardLike;
   return errors;
 }
 
-// 任意の文字列は、空なら null（前後の空白は取り除かない。API共通仕様 B63）
-function optional(s: string): string | null {
-  return s === '' ? null : s;
+// 任意の文字列は、見えない文字を除き、空か空白だけなら null（前後の空白は取り除かない。API共通仕様 B63・C-24）
+function optional(s: string, multiline = false): string | null {
+  const cleaned = cleanedOptional(s, multiline);
+  return cleaned === '' ? null : cleaned;
 }
 
 // 検証を通った値から作る（検証の前に呼ばない）
 export function toCreateBody(values: FormValues): CreateSubscriptionBody {
   return {
-    serviceName: values.serviceName.trim(),
+    serviceName: cleanedName(values.serviceName),
     planName: optional(values.planName),
     price: parsePrice(values.price) ?? Number.NaN,
     billingCycle: values.billingCycle as BillingCycle,
@@ -188,7 +203,7 @@ export function toCreateBody(values: FormValues): CreateSubscriptionBody {
     websiteUrl: optional(values.websiteUrl),
     cancelUrl: optional(values.cancelUrl),
     paymentMethod: optional(values.paymentMethod),
-    memo: optional(values.memo),
+    memo: optional(values.memo, true),
     subscriptionNotificationEnabled: values.subscriptionNotificationEnabled,
   };
 }

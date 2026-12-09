@@ -225,3 +225,26 @@ describe('nextBillingPreview（⑧）', () => {
     expect(nextBillingPreview(netflixValues({ firstBillingDate: '2026-10-08', billingDayMode: 'endOfMonth' }), '2026-11-04')).toBe('―');
   });
 });
+
+describe('変な入力の検査（12/9 の精査。保存の検証と同じ。C-24）', () => {
+  it('サービス名が見えない文字だけなら「サービス名を入力してください」、カード番号様なら「カード番号は入力できません」', () => {
+    expect(validateForm(netflixValues({ serviceName: '​' })).serviceName).toBe('サービス名を入力してください');
+    expect(validateForm(netflixValues({ serviceName: '4111 1111 1111 1111' })).serviceName).toBe('カード番号は入力できません');
+    expect(validateForm(netflixValues({ planName: '4111111111111111' })).planName).toBe('カード番号は入力できません');
+  });
+
+  it('メモに並んだ日付は通し、全角のカード番号は拒否する', () => {
+    expect(validateForm(netflixValues({ memo: '契約 2025-12-01 2026-01-01' })).memo).toBeUndefined();
+    expect(validateForm(netflixValues({ memo: '４１１１１１１１１１１１１１１１' })).memo).toBe('カード番号は入力できません');
+  });
+
+  it('URL が「https://」だけ・空白入りなら URL の文', () => {
+    expect(validateForm(netflixValues({ websiteUrl: 'https://' })).websiteUrl).toBe('http:// か https:// から始まるURLを入力してください');
+    expect(validateForm(netflixValues({ cancelUrl: 'https://exa mple.com' })).cancelUrl).toBe('http:// か https:// から始まるURLを入力してください');
+  });
+
+  it('送る値：見えない文字を除き、空白だけの任意の項目は null', () => {
+    const body = toCreateBody(netflixValues({ serviceName: '​Netflix‮', planName: '   ', memo: '\n', paymentMethod: '​' }));
+    expect(body).toMatchObject({ serviceName: 'Netflix', planName: null, memo: null, paymentMethod: null });
+  });
+});
