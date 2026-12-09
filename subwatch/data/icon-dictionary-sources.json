@@ -5885,10 +5885,10 @@
   },
   {
    "name": "Zoho Mail",
-   "domain": "www.zoho.com",
-   "checkedAt": "2026-12-02",
+   "domain": "mail.zoho.com",
+   "checkedAt": "2026-12-09",
    "evidence": "wikidata",
-   "detail": "https://www.wikidata.org/wiki/Q24192975｜公式サイト https://www.zoho.com/"
+   "detail": "https://www.wikidata.org/wiki/Q24192975｜公式サイト https://www.zoho.com/。https://mail.zoho.com/ は同じサイトで開く（12/9）"
   },
   {
    "name": "エックスサーバー",
@@ -7489,10 +7489,10 @@
   },
   {
    "name": "ブック放題",
-   "domain": "www.bookhodai.jp",
-   "checkedAt": "2026-12-02",
-   "evidence": "appstore",
-   "detail": "https://apps.apple.com/jp/app/id1059317217（ブック放題）｜開発元のサイト https://bookhodai.jp/"
+   "domain": "bookhodai.jp",
+   "checkedAt": "2026-12-09",
+   "evidence": "site",
+   "detail": "https://bookhodai.jp/｜題「漫画無料読み放題ならブック放題 | 漫画65,000冊・雑誌800誌・旅行ガイド600冊 コスパ最強の漫画・雑誌サブスク」"
   },
   {
    "name": "ブックパス",
@@ -7583,10 +7583,10 @@
   },
   {
    "name": "SoftBank",
-   "domain": "www.softbank.jp",
-   "checkedAt": "2026-12-02",
+   "domain": "softbank.jp",
+   "checkedAt": "2026-12-09",
    "evidence": "site",
-   "detail": "https://www.softbank.jp/｜題「ソフトバンク | ソフトバンク」"
+   "detail": "https://softbank.jp/ → https://www.softbank.jp/｜題「ソフトバンク | ソフトバンク」"
   },
   {
    "name": "楽天モバイル",
