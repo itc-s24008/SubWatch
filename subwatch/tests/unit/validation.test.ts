@@ -1,9 +1,12 @@
 // lib/validation.ts の単体テスト（期待値は機能設計書「API共通仕様」と要件定義書「共通ルール」）
 import { describe, expect, it } from 'vitest';
 import {
+  checkSubscriptionField,
+  cleanText,
   duplicateKey,
   hasCardLikeNumber,
   hasHttpScheme,
+  isHttpUrl,
   isSubscriptionId,
   validateSubscriptionCrossFields,
   validateSubscriptionFields,
@@ -12,14 +15,23 @@ import {
 const VALID = { serviceName: 'Netflix', price: 1590, billingCycle: 'monthly', firstBillingDate: '2026-10-08', billingDayMode: 'fixedDay', category: 'video' };
 
 describe('部品', () => {
-  it('hasCardLikeNumber：半角数字13桁以上（間に半角空白・全角空白・半角ハイフンが1つまで）', () => {
+  it('hasCardLikeNumber：数字13桁以上（全角もそろえる。間に空白・ハイフン・ダッシュ・点・スラッシュ・下線が2つまで。C-24）', () => {
     expect(hasCardLikeNumber('4111111111111')).toBe(true); // 13桁
     expect(hasCardLikeNumber('411111111111')).toBe(false); // 12桁
     expect(hasCardLikeNumber('4111-1111-1111-1111')).toBe(true);
     expect(hasCardLikeNumber('4111 1111　1111 1111')).toBe(true);
-    expect(hasCardLikeNumber('4111--1111-1111-1111')).toBe(false); // 間に2つ
+    expect(hasCardLikeNumber('4111--1111-1111-1111')).toBe(true); // 間に2つまで（C-24）
+    expect(hasCardLikeNumber('4111  1111  1111  1111')).toBe(true);
+    expect(hasCardLikeNumber('4111---1111---1111---1111')).toBe(false); // 間に3つ
     expect(hasCardLikeNumber('1000円 2000円')).toBe(false);
-    expect(hasCardLikeNumber('４１１１１１１１１１１１１')).toBe(false); // 全角数字は対象外
+    expect(hasCardLikeNumber('４１１１１１１１１１１１１')).toBe(true); // 全角数字もそろえて調べる（C-24）
+    expect(hasCardLikeNumber('4111.1111.1111.1111')).toBe(true);
+    expect(hasCardLikeNumber('4111/1111/1111/1111')).toBe(true);
+    expect(hasCardLikeNumber('4111_1111_1111_1111')).toBe(true);
+    expect(hasCardLikeNumber('4111−1111–1111―1111')).toBe(true); // マイナス記号・ダッシュ
+    expect(hasCardLikeNumber('2025-12-01 2026-01-01')).toBe(false); // 日付は除いてから調べる（C-24）
+    expect(hasCardLikeNumber('2025/12/01 2026/1/1')).toBe(false);
+    expect(hasCardLikeNumber('090-1234-5678 0120-123-456')).toBe(false); // 0 で始まる電話番号も除く
     expect(hasCardLikeNumber('12345678901234567890123')).toBe(true); // 20桁以上も拒否
   });
 
@@ -42,7 +54,38 @@ describe('部品', () => {
     expect(duplicateKey('Ｕ－ＮＥＸＴ')).toBe(duplicateKey('U-NEXT'));
     expect(duplicateKey('ＤＡＺＮ２')).toBe('dazn2');
     expect(duplicateKey('ﾈｯﾄﾌﾘｯｸｽ')).toBe(duplicateKey('ネットフリックス'));
-    expect(duplicateKey('Net flix')).not.toBe(duplicateKey('Netflix')); // 途中の空白は残す
+  });
+
+  it('duplicateKey：見えない文字・途中の空白を除き、ダッシュをそろえる（C-24）', () => {
+    expect(duplicateKey('Net flix')).toBe(duplicateKey('Netflix'));
+    expect(duplicateKey('Net\u200Bflix')).toBe(duplicateKey('Netflix'));
+    expect(duplicateKey('\u202ENetflix')).toBe(duplicateKey('Netflix'));
+    expect(duplicateKey('U―NEXT')).toBe(duplicateKey('U-NEXT'));
+    expect(duplicateKey('U−NEXT')).toBe(duplicateKey('U-NEXT'));
+    expect(duplicateKey('Net\nflix')).toBe(duplicateKey('Netflix'));
+  });
+
+  it('cleanText：見えない文字を除き、制御文字を空白にする（multiline では改行とタブを残す。絵文字の接合子は残す。C-24）', () => {
+    expect(cleanText('\u200B')).toBe('');
+    expect(cleanText('A\u0000B')).toBe('A B');
+    expect(cleanText('Net\nflix')).toBe('Net flix');
+    expect(cleanText('\u202Etxet')).toBe('txet');
+    expect(cleanText('\uFEFFNetflix\u2060')).toBe('Netflix');
+    expect(cleanText('👨‍👩‍👧')).toBe('👨‍👩‍👧');
+    expect(cleanText('1行目\n2行目\t終わり\u0007', true)).toBe('1行目\n2行目\t終わり');
+  });
+
+  it('isHttpUrl：http(s) で始まり、空白・制御文字が無く、URL として読めてホスト名がある（C-24）', () => {
+    expect(isHttpUrl('https://www.netflix.com/jp')).toBe(true);
+    expect(isHttpUrl('HTTPS://EXAMPLE.COM')).toBe(true);
+    expect(isHttpUrl('https://例え.jp')).toBe(true);
+    expect(isHttpUrl('https://')).toBe(false);
+    expect(isHttpUrl('https:// ')).toBe(false);
+    expect(isHttpUrl('https://exa mple.com')).toBe(false);
+    expect(isHttpUrl('https://a.com\nb')).toBe(false);
+    expect(isHttpUrl('https://a.com\u200B')).toBe(false);
+    expect(isHttpUrl('javascript:alert(1)')).toBe(false);
+    expect(isHttpUrl('www.netflix.com')).toBe(false);
   });
 
   it('isSubscriptionId：英数字20文字', () => {
@@ -140,3 +183,43 @@ describe('validateSubscriptionCrossFields（項目の間）', () => {
     ).toEqual(['billingDayMode', 'trialEndDate']);
   });
 });
+
+describe('変な入力の検査（12/9 の精査。C-24）', () => {
+  it('サービス名：見えない文字だけは「サービス名を入力してください」。制御文字は空白にし、向きを変える文字は除いて保存する', () => {
+    expect(checkSubscriptionField('serviceName', '\u200B')).toMatchObject({ ok: false, error: { field: 'serviceName', message: 'サービス名を入力してください' } });
+    expect(checkSubscriptionField('serviceName', '\u200B\uFEFF\u2060')).toMatchObject({ ok: false });
+    expect(checkSubscriptionField('serviceName', 'Net\nflix')).toEqual({ ok: true, value: 'Net flix' });
+    expect(checkSubscriptionField('serviceName', 'A\u0000B')).toEqual({ ok: true, value: 'A B' });
+    expect(checkSubscriptionField('serviceName', '\u202Exilften')).toEqual({ ok: true, value: 'xilften' });
+    expect(checkSubscriptionField('serviceName', '👨‍👩‍👧‍👦')).toEqual({ ok: true, value: '👨‍👩‍👧‍👦' });
+  });
+
+  it('サービス名・プラン名のカード番号様の数字は 400 CARD_LIKE_VALUE', () => {
+    expect(checkSubscriptionField('serviceName', '4111 1111 1111 1111')).toMatchObject({ ok: false, error: { code: 'CARD_LIKE_VALUE', message: 'カード番号は入力できません' } });
+    expect(checkSubscriptionField('planName', '4111111111111111')).toMatchObject({ ok: false, error: { code: 'CARD_LIKE_VALUE' } });
+    expect(checkSubscriptionField('serviceName', 'DAZN 2025')).toMatchObject({ ok: true });
+  });
+
+  it('メモ・支払方法：全角・点区切りのカード番号は拒否。並んだ日付・電話番号は通す', () => {
+    expect(checkSubscriptionField('memo', '４１１１ １１１１ １１１１ １１１１')).toMatchObject({ ok: false, error: { code: 'CARD_LIKE_VALUE' } });
+    expect(checkSubscriptionField('paymentMethod', '4111.1111.1111.1111')).toMatchObject({ ok: false, error: { code: 'CARD_LIKE_VALUE' } });
+    expect(checkSubscriptionField('memo', '契約 2025-12-01 2026-01-01')).toEqual({ ok: true, value: '契約 2025-12-01 2026-01-01' });
+    expect(checkSubscriptionField('memo', '連絡先 090-1234-5678 0120-123-456')).toMatchObject({ ok: true });
+  });
+
+  it('任意の文字：空白だけ・見えない文字だけは null。メモの改行は残す', () => {
+    expect(checkSubscriptionField('planName', '   ')).toEqual({ ok: true, value: null });
+    expect(checkSubscriptionField('paymentMethod', '\u200B')).toEqual({ ok: true, value: null });
+    expect(checkSubscriptionField('memo', '\n\n')).toEqual({ ok: true, value: null });
+    expect(checkSubscriptionField('memo', '1行目\n2行目')).toEqual({ ok: true, value: '1行目\n2行目' });
+    expect(checkSubscriptionField('planName', ' プレミアム ')).toEqual({ ok: true, value: ' プレミアム ' }); // 前後の空白は取り除かない（B63）
+  });
+
+  it('URL：「https://」だけ・空白入りは「http:// か https:// から始まるURLを入力してください」', () => {
+    for (const url of ['https://', 'https://exa mple.com', 'https://a.com\nb']) {
+      expect(checkSubscriptionField('websiteUrl', url)).toMatchObject({ ok: false, error: { message: 'http:// か https:// から始まるURLを入力してください' } });
+    }
+    expect(checkSubscriptionField('cancelUrl', 'https://www.netflix.com/cancelplan')).toMatchObject({ ok: true });
+  });
+});
+

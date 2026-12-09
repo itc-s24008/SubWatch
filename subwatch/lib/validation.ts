@@ -1,10 +1,13 @@
 // サブスクの入力の検証（04-07。ブラウザからも使うので firebase を import しない）
 // 規則は機能設計書「API共通仕様」（B5・B15〜B20・B57〜B60・B63）と、要件定義書「共通ルール」の入力項目の表
 //
-//   hasCardLikeNumber(s)：カード番号様の数字（半角数字13桁以上。数字の間に半角空白・全角空白・半角ハイフンが1つまで）を含むか
-//   hasHttpScheme(s)：http:// か https:// で始まるか（URL としての解釈はしない。保存の検証、S-05 の入力、S-06 のリンクで同じものを使う）
+//   hasCardLikeNumber(s)：カード番号様の数字を含むか。全角・半角をそろえ（NFKC）、日付（2025-12-01 など）と 0 で始まる電話番号
+//     （090-1234-5678 など）を除いてから、数字が13桁以上並ぶか調べる（数字の間に空白・ハイフン・ダッシュ・点・スラッシュ・下線が2つまで。決まりの一覧 C-24）
+//   hasHttpScheme(s)：http:// か https:// で始まるか（URL としての解釈はしない。S-06 がリンクにするかの判定に使う）
+//   isHttpUrl(s)：保存してよい URL か（http(s) で始まり、空白・制御文字が無く、URL として読めて、ホスト名がある。C-24）
+//   cleanText(s, multiline)：見えない文字（ゼロ幅スペース・向きを変える制御文字など）を除き、制御文字を空白にする（multiline では改行・タブは残す。C-24）
 //   duplicateKey(name)：同名の判定と S-04 の検索に使う形（全角・半角をそろえ〔Unicode の NFKC。全角英数字は半角に、半角カナは全角に〕、
-//     前後の空白〔全角を含む〕を除き、英字 A-Z を小文字にする。決まりの一覧 C-17）
+//     見えない文字を除き、ダッシュをハイフンにそろえ、空白〔全角を含む〕をすべて除き、英字 A-Z を小文字にする。決まりの一覧 C-17・C-24）
 //   isSubscriptionId(s)：Firestore の自動 ID（英数字20文字）の形か
 //   validateSubscriptionFields(body, mode)：項目ごとの検証（誤りを全部集める。1項目1件。型 → 長さ → カード番号様の順）
 //   validateSubscriptionCrossFields(values)：項目の間の検証（項目ごとの誤りが無いときだけ呼ぶ）
@@ -13,8 +16,25 @@ import type { ApiFieldError, BillingCycle, BillingDayMode, Category, DateString 
 
 // ---- 部品（共通部品の形にある名前） ----
 
+// 見えない文字：ソフトハイフン・モンゴル語の母音区切り・ゼロ幅スペース・単語結合子・BOM・向きを変える制御文字（埋め込み・上書き・分離・LRM・RLM・ALM）。
+// ゼロ幅接合子（U+200D。絵文字の組み合わせに使う）と非接合子（U+200C）は残す
+const INVISIBLE_CHARS = /[\u00AD\u061C\u180E\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/g;
+const HAS_INVISIBLE_CHAR = new RegExp(INVISIBLE_CHARS.source); // g なし（test で lastIndex が残らないように）
+const CONTROL_CHARS = /[\u0000-\u001F\u007F-\u009F]/g;
+const CONTROL_CHARS_EXCEPT_NEWLINE = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F]/g;
+
+export function cleanText(s: string, multiline = false): string {
+  const visible = s.replace(INVISIBLE_CHARS, '');
+  return multiline ? visible.replace(CONTROL_CHARS_EXCEPT_NEWLINE, '') : visible.replace(CONTROL_CHARS, ' ');
+}
+
+const DASHES = /[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g;
+const DATE_LIKE = /(?<!\d)\d{4}[-/.](?:0?[1-9]|1[0-2])[-/.](?:0?[1-9]|[12]\d|3[01])(?!\d)/g;
+const PHONE_LIKE = /(?<!\d)0\d{1,4}-\d{1,4}-\d{3,4}(?!\d)/g;
+
 export function hasCardLikeNumber(s: string): boolean {
-  return /\d(?:[ 　-]?\d){12,}/.test(s);
+  const text = s.normalize('NFKC').replace(DASHES, '-').replace(DATE_LIKE, ' / ').replace(PHONE_LIKE, ' / ');
+  return /\d(?:[\s\-./_]{0,2}\d){12,}/.test(text);
 }
 
 export function hasHttpScheme(s: string): boolean {
@@ -22,7 +42,19 @@ export function hasHttpScheme(s: string): boolean {
 }
 
 export function duplicateKey(name: string): string {
-  return name.normalize('NFKC').trim().replace(/[A-Z]/g, (c) => c.toLowerCase());
+  return cleanText(name.normalize('NFKC'))
+    .replace(DASHES, '-')
+    .replace(/\s/g, '')
+    .replace(/[A-Z]/g, (c) => c.toLowerCase());
+}
+
+export function isHttpUrl(s: string): boolean {
+  if (!hasHttpScheme(s) || /[\s\u0000-\u001F\u007F-\u009F]/.test(s) || HAS_INVISIBLE_CHAR.test(s)) return false;
+  try {
+    return new URL(s).hostname !== '';
+  } catch {
+    return false;
+  }
 }
 
 export function isSubscriptionId(s: unknown): s is string {
@@ -119,18 +151,20 @@ function checkDate(field: string, value: unknown): Check<DateString> {
   return { ok: true, value };
 }
 
-// 任意の文字列（null・空文字は null。前後の空白は取り除かない）
-function checkOptionalText(field: string, value: unknown, max: number, message: string, cardCheck: boolean): Check<string | null> {
+// 任意の文字列（null・空文字は null。見えない文字を除き〔cleanText〕、空白だけになったら null。前後の空白は取り除かない。C-24）
+function checkOptionalText(field: string, value: unknown, max: number, message: string, cardCheck: boolean, multiline = false): Check<string | null> {
   if (value === null || value === '') return { ok: true, value: null };
   if (typeof value !== 'string') return fail(field, message);
-  if (length(value) > max) return fail(field, message);
-  if (cardCheck && hasCardLikeNumber(value)) return fail(field, FIELD_MESSAGES.cardLike, 'CARD_LIKE_VALUE');
-  return { ok: true, value };
+  const cleaned = cleanText(value, multiline);
+  if (cleaned.trim() === '') return { ok: true, value: null };
+  if (length(cleaned) > max) return fail(field, message);
+  if (cardCheck && hasCardLikeNumber(cleaned)) return fail(field, FIELD_MESSAGES.cardLike, 'CARD_LIKE_VALUE');
+  return { ok: true, value: cleaned };
 }
 
 function checkOptionalUrl(field: string, value: unknown): Check<string | null> {
   if (value === null || value === '') return { ok: true, value: null };
-  if (typeof value !== 'string' || length(value) > 2048 || !hasHttpScheme(value)) return fail(field, FIELD_MESSAGES.url);
+  if (typeof value !== 'string' || length(value) > 2048 || !isHttpUrl(value)) return fail(field, FIELD_MESSAGES.url);
   return { ok: true, value };
 }
 
@@ -144,12 +178,13 @@ export function checkSubscriptionField(field: string, value: unknown): Check<unk
   switch (field) {
     case 'serviceName': {
       if (typeof value !== 'string') return fail(field, FIELD_MESSAGES.serviceName);
-      const trimmed = value.trim();
+      const trimmed = cleanText(value).trim();
       if (length(trimmed) < 1 || length(trimmed) > 100) return fail(field, FIELD_MESSAGES.serviceName);
+      if (hasCardLikeNumber(trimmed)) return fail(field, FIELD_MESSAGES.cardLike, 'CARD_LIKE_VALUE');
       return { ok: true, value: trimmed };
     }
     case 'planName':
-      return checkOptionalText(field, value, 100, FIELD_MESSAGES.planName, false);
+      return checkOptionalText(field, value, 100, FIELD_MESSAGES.planName, true);
     case 'price':
       if (typeof value !== 'number' || !Number.isInteger(value) || value < 0 || value > MAX_PRICE) return fail(field, FIELD_MESSAGES.price);
       return { ok: true, value };
@@ -177,7 +212,7 @@ export function checkSubscriptionField(field: string, value: unknown): Check<unk
     case 'paymentMethod':
       return checkOptionalText(field, value, 80, FIELD_MESSAGES.paymentMethod, true);
     case 'memo':
-      return checkOptionalText(field, value, 1000, FIELD_MESSAGES.memo, true);
+      return checkOptionalText(field, value, 1000, FIELD_MESSAGES.memo, true, true);
     default:
       return fail(field, FIELD_MESSAGES.other);
   }

@@ -152,8 +152,13 @@ export function resetMockData(): void {
 }
 
 function duplicateKey(name: string): string {
-  // lib/validation.ts の duplicateKey と同じ判定（全角・半角をそろえる。決まりの一覧 C-17）
-  return name.normalize('NFKC').replace(/^[\s　]+|[\s　]+$/g, '').replace(/[A-Z]/g, (c) => c.toLowerCase());
+  // lib/validation.ts の duplicateKey と同じ判定（全角・半角をそろえ、見えない文字と空白を除き、ダッシュをそろえる。決まりの一覧 C-17・C-24）
+  return name
+    .normalize('NFKC')
+    .replace(/[\u00AD\u061C\u180E\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/g, '')
+    .replace(/[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g, '-')
+    .replace(/[\s\u0000-\u001F\u007F-\u009F]/g, '')
+    .replace(/[A-Z]/g, (c) => c.toLowerCase());
 }
 
 // ---- 04-01 が置いた仮データ：アカウント（API一覧 No.1・2） ----
